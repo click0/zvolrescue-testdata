@@ -1,0 +1,74 @@
+Dataset mos [META], ID 0, cr_txg 4, 2.37M, 269 objects
+Dataset sat-cryptoff/encpw/disk-off@s1 [ZVOL], ID 301, cr_txg 381, 16.2M, 2 objects
+Dataset sat-cryptoff/encpw/disk-off@s2 [ZVOL], ID 552, cr_txg 539, 16.2M, 2 objects
+Dataset sat-cryptoff/encpw/disk-off@s0 [ZVOL], ID 113, cr_txg 224, 16.2M, 2 objects
+Dataset sat-cryptoff/encpw/disk-off [ZVOL], ID 69, cr_txg 26, 16.2M, 2 objects
+Dataset sat-cryptoff/encpw@s0 [ZPL], ID 111, cr_txg 224, 213K, 6 objects
+Dataset sat-cryptoff/encpw@s1 [ZPL], ID 299, cr_txg 381, 213K, 6 objects
+Dataset sat-cryptoff/encpw@s2 [ZPL], ID 550, cr_txg 539, 213K, 6 objects
+Dataset sat-cryptoff/encpw [ZPL], ID 404, cr_txg 18, 213K, 6 objects
+Dataset sat-cryptoff/enc/disk-off-lz4@s0 [ZVOL], ID 117, cr_txg 224, 10.4M, 2 objects
+Dataset sat-cryptoff/enc/disk-off-lz4@s1 [ZVOL], ID 305, cr_txg 381, 10.4M, 2 objects
+Dataset sat-cryptoff/enc/disk-off-lz4@s2 [ZVOL], ID 556, cr_txg 539, 10.4M, 2 objects
+Dataset sat-cryptoff/enc/disk-off-lz4 [ZVOL], ID 421, cr_txg 22, 10.4M, 2 objects
+Dataset sat-cryptoff/enc/disk-noparity@s2 [ZVOL], ID 558, cr_txg 539, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-noparity@s1 [ZVOL], ID 307, cr_txg 381, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-noparity@s0 [ZVOL], ID 119, cr_txg 224, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-noparity [ZVOL], ID 437, cr_txg 30, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-off@s1 [ZVOL], ID 309, cr_txg 381, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-off@s2 [ZVOL], ID 560, cr_txg 539, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-off@s0 [ZVOL], ID 121, cr_txg 224, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-off [ZVOL], ID 412, cr_txg 20, 16.2M, 2 objects
+Dataset sat-cryptoff/enc/disk-gang@s1 [ZVOL], ID 311, cr_txg 381, 21.0M, 2 objects
+Dataset sat-cryptoff/enc/disk-gang@s2 [ZVOL], ID 562, cr_txg 539, 21.0M, 2 objects
+Dataset sat-cryptoff/enc/disk-gang@s0 [ZVOL], ID 123, cr_txg 224, 20.9M, 2 objects
+Dataset sat-cryptoff/enc/disk-gang [ZVOL], ID 428, cr_txg 24, 21.0M, 2 objects
+Dataset sat-cryptoff/enc/fs-off@s0 [ZPL], ID 125, cr_txg 224, 5.06M, 23 objects
+Dataset sat-cryptoff/enc/fs-off@s2 [ZPL], ID 564, cr_txg 539, 5.66M, 25 objects
+Dataset sat-cryptoff/enc/fs-off@s1 [ZPL], ID 313, cr_txg 381, 5.36M, 24 objects
+Dataset sat-cryptoff/enc/fs-off [ZPL], ID 77, cr_txg 28, 5.96M, 26 objects
+Dataset sat-cryptoff/enc@s0 [ZPL], ID 115, cr_txg 224, 223K, 7 objects
+Dataset sat-cryptoff/enc@s2 [ZPL], ID 554, cr_txg 539, 223K, 7 objects
+Dataset sat-cryptoff/enc@s1 [ZPL], ID 303, cr_txg 381, 223K, 7 objects
+Dataset sat-cryptoff/enc [ZPL], ID 395, cr_txg 16, 223K, 7 objects
+Dataset sat-cryptoff/fs@s2 [ZPL], ID 566, cr_txg 539, 1.18M, 61 objects
+Dataset sat-cryptoff/fs@s1 [ZPL], ID 315, cr_txg 381, 1.16M, 57 objects
+Dataset sat-cryptoff/fs@s0 [ZPL], ID 127, cr_txg 224, 1.13M, 53 objects
+Dataset sat-cryptoff/fs [ZPL], ID 154, cr_txg 15, 1.18M, 61 objects
+Dataset sat-cryptoff/vm/disk-8k@s2 [ZVOL], ID 570, cr_txg 539, 10.7M, 2 objects
+Dataset sat-cryptoff/vm/disk-8k@s1 [ZVOL], ID 319, cr_txg 381, 10.8M, 2 objects
+Dataset sat-cryptoff/vm/disk-8k@s0 [ZVOL], ID 515, cr_txg 224, 10.8M, 2 objects
+Dataset sat-cryptoff/vm/disk-8k [ZVOL], ID 387, cr_txg 11, 10.7M, 2 objects
+Dataset sat-cryptoff/vm/disk-16k@s0 [ZVOL], ID 517, cr_txg 224, 16.1M, 2 objects
+Dataset sat-cryptoff/vm/disk-16k@s2 [ZVOL], ID 572, cr_txg 539, 16.1M, 2 objects
+Dataset sat-cryptoff/vm/disk-16k@s1 [ZVOL], ID 321, cr_txg 381, 16.1M, 2 objects
+Dataset sat-cryptoff/vm/disk-16k [ZVOL], ID 267, cr_txg 13, 16.1M, 2 objects
+Dataset sat-cryptoff/vm@s0 [ZPL], ID 513, cr_txg 224, 112K, 6 objects
+Dataset sat-cryptoff/vm@s1 [ZPL], ID 317, cr_txg 381, 112K, 6 objects
+Dataset sat-cryptoff/vm@s2 [ZPL], ID 568, cr_txg 539, 112K, 6 objects
+Dataset sat-cryptoff/vm [ZPL], ID 259, cr_txg 10, 112K, 6 objects
+Dataset sat-cryptoff@s0 [ZPL], ID 109, cr_txg 224, 121K, 10 objects
+Dataset sat-cryptoff@s2 [ZPL], ID 548, cr_txg 539, 121K, 10 objects
+Dataset sat-cryptoff@s1 [ZPL], ID 297, cr_txg 381, 121K, 10 objects
+Dataset sat-cryptoff [ZPL], ID 54, cr_txg 1, 121K, 10 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 24 is correct
+Verified encryption feature refcount of 32 is correct
+Verified project_quota feature refcount of 24 is correct
+Verified redaction_bookmarks feature refcount of 0 is correct
+Verified redacted_datasets feature refcount of 0 is correct
+Verified bookmark_written feature refcount of 0 is correct
+Verified livelist feature refcount of 0 is correct
+Verified zstd_compress feature refcount of 0 is correct
+Verified zilsaxattr feature refcount of 0 is correct
+Verified blake3 feature refcount of 0 is correct
+Verified redaction_list_spill feature refcount of 0 is correct
+Verified longname feature refcount of 0 is correct
+Verified large_microzap feature refcount of 0 is correct
+Verified physical_rewrite feature refcount of 0 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

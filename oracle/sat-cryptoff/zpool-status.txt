@@ -1,0 +1,15 @@
+  pool: sat-cryptoff
+ state: ONLINE
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-cryptoff                            ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	  raidz1-1                              ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-0.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-1.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-2.img   ONLINE       0     0     0
+
+errors: No known data errors

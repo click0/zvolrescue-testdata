@@ -1,0 +1,666 @@
+[
+ {
+  "id": "control-sat-cryptoff",
+  "description": "Nothing damaged and nothing told, on the satellite of encrypted datasets with their checksums off: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/enc/fs-off@s0": "ok",
+    "sat-cryptoff/enc/fs-off@s1": "ok",
+    "sat-cryptoff/enc/fs-off@s2": "ok",
+    "sat-cryptoff/enc/fs-off@s3": "ok",
+    "sat-cryptoff/enc@s0": "ok",
+    "sat-cryptoff/enc@s1": "ok",
+    "sat-cryptoff/enc@s2": "ok",
+    "sat-cryptoff/enc@s3": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/encpw@s0": "ok",
+    "sat-cryptoff/encpw@s1": "ok",
+    "sat-cryptoff/encpw@s2": "ok",
+    "sat-cryptoff/encpw@s3": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/fs@s0": "ok",
+    "sat-cryptoff/fs@s1": "ok",
+    "sat-cryptoff/fs@s2": "ok",
+    "sat-cryptoff/fs@s3": "ok",
+    "sat-cryptoff/vm": "ok",
+    "sat-cryptoff/vm@s0": "ok",
+    "sat-cryptoff/vm@s1": "ok",
+    "sat-cryptoff/vm@s2": "ok",
+    "sat-cryptoff/vm@s3": "ok",
+    "sat-cryptoff@s0": "ok",
+    "sat-cryptoff@s1": "ok",
+    "sat-cryptoff@s2": "ok",
+    "sat-cryptoff@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 709": "ok",
+    "txg 709 features": "ok",
+    "txg 700": "ok",
+    "txg 700 features": "ok",
+    "txg 697": "ok",
+    "txg 697 features": "ok",
+    "txg 696": "ok",
+    "txg 696 features": "ok",
+    "txg 693": "ok",
+    "txg 693 features": "ok",
+    "txg 689": "ok",
+    "txg 689 features": "ok",
+    "txg 685": "ok",
+    "txg 685 features": "ok",
+    "txg 678": "ok",
+    "txg 678 features": "ok",
+    "txg 671": "ok",
+    "txg 671 features": "ok",
+    "txg 666": "ok",
+    "txg 666 features": "ok",
+    "txg 658": "ok",
+    "txg 658 features": "ok",
+    "txg 650": "ok",
+    "txg 650 features": "ok",
+    "txg 643": "ok",
+    "txg 643 features": "ok",
+    "txg 642": "ok",
+    "txg 642 features": "ok",
+    "txg 635": "ok",
+    "txg 635 features": "ok",
+    "txg 631": "ok",
+    "txg 631 features": "ok",
+    "txg 627": "ok",
+    "txg 627 features": "ok",
+    "txg 623": "ok",
+    "txg 623 features": "ok",
+    "txg 620": "ok",
+    "txg 620 features": "ok",
+    "txg 616": "ok",
+    "txg 616 features": "ok",
+    "txg 612": "ok",
+    "txg 612 features": "ok",
+    "txg 596": "ok",
+    "txg 596 features": "ok",
+    "txg 592": "ok",
+    "txg 592 features": "ok"
+   },
+   "txgs": [
+    592,
+    596,
+    612,
+    616,
+    620,
+    623,
+    627,
+    631,
+    635,
+    642,
+    643,
+    650,
+    658,
+    666,
+    671,
+    678,
+    685,
+    689,
+    693,
+    696,
+    697,
+    700,
+    709,
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff/vm/disk-16k": "ok",
+    "sat-cryptoff/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-cryptoff/vm/disk-16k": [
+     "c0032, born at txg 665"
+    ],
+    "sat-cryptoff/vm/disk-8k": [
+     "c0031, born at txg 661"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-every-piece",
+  "description": "Every piece of one data block of an encrypted volume with no checksum overwritten: both halves of the mirror, and nothing left that opens under the MAC",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "incomplete (blocks written as zeros)",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-first-mirror-side",
+  "description": "The written space of the mirror's first member overwritten with garbage: every block of the encrypted, checksumless datasets there read first from the side that is not it, the pieces of gang blocks among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-one-of-each",
+  "description": "The written space of the mirror's first member and of one raidz1 member overwritten with garbage at once: one loss in each top-level vdev",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-one-piece-mirror",
+  "description": "The first half of one mirrored data block of an encrypted volume with no checksum overwritten: its pointer names no checksum, and its MAC is what tells the two halves apart",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-one-piece-raidz",
+  "description": "One data column of one raidz1 data block of an encrypted volume with no checksum overwritten: parity rebuilds it, and the MAC is what says it has to",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ },
+ {
+  "id": "data-sat-cryptoff-one-raidz-member",
+  "description": "The written space of one raidz1 member overwritten with garbage: a column of every block there that reads and is not the block's, the pieces of gang blocks among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-cryptoff/vm/disk-8k": "ok",
+   "sat-cryptoff/vm/disk-16k": "ok",
+   "sat-cryptoff/enc/disk-off": "ok",
+   "sat-cryptoff/enc/disk-off-lz4": "ok",
+   "sat-cryptoff/enc/disk-gang": "ok",
+   "sat-cryptoff/encpw/disk-off": "ok",
+   "sat-cryptoff/enc/disk-noparity": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-cryptoff": "ok",
+    "sat-cryptoff/enc": "ok",
+    "sat-cryptoff/enc/fs-off": "ok",
+    "sat-cryptoff/encpw": "ok",
+    "sat-cryptoff/fs": "ok",
+    "sat-cryptoff/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    718
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 700": "ok",
+    "uberblock txg 718": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-cryptoff-v1"
+ }
+]

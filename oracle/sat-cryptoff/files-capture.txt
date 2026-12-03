@@ -1,0 +1,92 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1018-aws x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-cryptoff
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-cryptoff
+ state: ONLINE
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-cryptoff                            ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	  raidz1-1                              ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-0.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-1.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-2.img   ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                               MOUNTED  MOUNTPOINT                                     USED  REFER
+sat-cryptoff                       no       /var/tmp/sat/altroot/sat-cryptoff              142M   121K
+sat-cryptoff@s0                    -        -                                                0B   121K
+sat-cryptoff@s1                    -        -                                                0B   121K
+sat-cryptoff@s2                    -        -                                                0B   121K
+sat-cryptoff@s3                    -        -                                                0B   121K
+sat-cryptoff/enc                   no       /var/tmp/sat/altroot/sat-cryptoff/enc         85.0M   223K
+sat-cryptoff/enc@s0                -        -                                                0B   223K
+sat-cryptoff/enc@s1                -        -                                                0B   223K
+sat-cryptoff/enc@s2                -        -                                                0B   223K
+sat-cryptoff/enc@s3                -        -                                                0B   223K
+sat-cryptoff/enc/disk-gang         -        -                                             25.4M  21.0M
+sat-cryptoff/enc/disk-gang@s0      -        -                                             1.46M  20.9M
+sat-cryptoff/enc/disk-gang@s1      -        -                                              228K  21.0M
+sat-cryptoff/enc/disk-gang@s2      -        -                                              228K  21.0M
+sat-cryptoff/enc/disk-gang@s3      -        -                                                0B  21.0M
+sat-cryptoff/enc/disk-noparity     -        -                                             19.7M  16.2M
+sat-cryptoff/enc/disk-noparity@s0  -        -                                             1.18M  16.2M
+sat-cryptoff/enc/disk-noparity@s1  -        -                                              184K  16.2M
+sat-cryptoff/enc/disk-noparity@s2  -        -                                              184K  16.2M
+sat-cryptoff/enc/disk-noparity@s3  -        -                                                0B  16.2M
+sat-cryptoff/enc/disk-off          -        -                                             19.7M  16.2M
+sat-cryptoff/enc/disk-off@s0       -        -                                             1.18M  16.2M
+sat-cryptoff/enc/disk-off@s1       -        -                                              184K  16.2M
+sat-cryptoff/enc/disk-off@s2       -        -                                              184K  16.2M
+sat-cryptoff/enc/disk-off@s3       -        -                                                0B  16.2M
+sat-cryptoff/enc/disk-off-lz4      -        -                                             13.1M  10.4M
+sat-cryptoff/enc/disk-off-lz4@s0   -        -                                              962K  10.4M
+sat-cryptoff/enc/disk-off-lz4@s1   -        -                                              280K  10.4M
+sat-cryptoff/enc/disk-off-lz4@s2   -        -                                              280K  10.4M
+sat-cryptoff/enc/disk-off-lz4@s3   -        -                                                0B  10.4M
+sat-cryptoff/enc/fs-off            no       /var/tmp/sat/altroot/sat-cryptoff/enc/fs-off  6.87M  6.26M
+sat-cryptoff/enc/fs-off@s0         -        -                                              157K  5.06M
+sat-cryptoff/enc/fs-off@s1         -        -                                              125K  5.36M
+sat-cryptoff/enc/fs-off@s2         -        -                                              157K  5.66M
+sat-cryptoff/enc/fs-off@s3         -        -                                              125K  5.96M
+sat-cryptoff/encpw                 no       /var/tmp/sat/altroot/sat-cryptoff/encpw       19.9M   213K
+sat-cryptoff/encpw@s0              -        -                                                0B   213K
+sat-cryptoff/encpw@s1              -        -                                                0B   213K
+sat-cryptoff/encpw@s2              -        -                                                0B   213K
+sat-cryptoff/encpw@s3              -        -                                                0B   213K
+sat-cryptoff/encpw/disk-off        -        -                                             19.7M  16.2M
+sat-cryptoff/encpw/disk-off@s0     -        -                                             1.18M  16.2M
+sat-cryptoff/encpw/disk-off@s1     -        -                                              184K  16.2M
+sat-cryptoff/encpw/disk-off@s2     -        -                                              184K  16.2M
+sat-cryptoff/encpw/disk-off@s3     -        -                                                0B  16.2M
+sat-cryptoff/fs                    no       /var/tmp/sat/altroot/sat-cryptoff/fs          1.50M  1.21M
+sat-cryptoff/fs@s0                 -        -                                              103K  1.13M
+sat-cryptoff/fs@s1                 -        -                                             93.3K  1.16M
+sat-cryptoff/fs@s2                 -        -                                             93.3K  1.18M
+sat-cryptoff/fs@s3                 -        -                                                0B  1.21M
+sat-cryptoff/vm                    no       /var/tmp/sat/altroot/sat-cryptoff/vm          33.1M   112K
+sat-cryptoff/vm@s0                 -        -                                                0B   112K
+sat-cryptoff/vm@s1                 -        -                                                0B   112K
+sat-cryptoff/vm@s2                 -        -                                                0B   112K
+sat-cryptoff/vm@s3                 -        -                                                0B   112K
+sat-cryptoff/vm/disk-16k           -        -                                             19.6M  16.1M
+sat-cryptoff/vm/disk-16k@s0        -        -                                             1.15M  16.1M
+sat-cryptoff/vm/disk-16k@s1        -        -                                              157K  16.1M
+sat-cryptoff/vm/disk-16k@s2        -        -                                              157K  16.1M
+sat-cryptoff/vm/disk-16k@s3        -        -                                                0B  16.1M
+sat-cryptoff/vm/disk-8k            -        -                                             13.4M  10.7M
+sat-cryptoff/vm/disk-8k@s0         -        -                                              922K  10.8M
+sat-cryptoff/vm/disk-8k@s1         -        -                                              249K  10.8M
+sat-cryptoff/vm/disk-8k@s2         -        -                                              249K  10.7M
+sat-cryptoff/vm/disk-8k@s3         -        -                                                0B  10.7M
+members: unchanged after the export (their sums against members.sha256)

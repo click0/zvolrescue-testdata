@@ -1,0 +1,9 @@
+sat-cryptoff-v1 pass       control-sat-cryptoff             expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-every-piece    expected refused | partial actual partial  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-first-mirror-side expected bit-exact | reconstructed actual reconstructed  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-one-of-each    expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-one-piece-mirror expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-one-piece-raidz expected bit-exact | reconstructed actual reconstructed  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1 pass       data-sat-cryptoff-one-raidz-member expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-cryptoff-v1: 124 manifest(s) written for another pool, not run here
+sat-cryptoff-v1: 7 pass

@@ -1,0 +1,83 @@
+{
+ "pool": "sat-cryptoff",
+ "image_tag": "sat-cryptoff-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "mirror",
+   "members": [
+    "t0-mirror-0",
+    "t0-mirror-1"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "kind": "raidz1",
+   "members": [
+    "t1-raidz1-0",
+    "t1-raidz1-1",
+    "t1-raidz1-2"
+   ],
+   "groups": [
+    {
+     "kind": "raidz1",
+     "nparity": 1,
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-mirror-0": {
+   "file": "mirror-0a.img",
+   "guid": "12029004383299312759",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t0-mirror-1": {
+   "file": "mirror-0b.img",
+   "guid": "16183657228180565732",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  },
+  "t1-raidz1-0": {
+   "file": "raidz1-0.img",
+   "guid": "2543879346682754270",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 0
+  },
+  "t1-raidz1-1": {
+   "file": "raidz1-1.img",
+   "guid": "4644597711337420765",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 1
+  },
+  "t1-raidz1-2": {
+   "file": "raidz1-2.img",
+   "guid": "7781055200808797851",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 2
+  }
+ }
+}

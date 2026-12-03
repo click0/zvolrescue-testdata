@@ -1,0 +1,322 @@
+History for 'sat-cryptoff':
+2026-12-03.10:28:02 [txg:4] create pool version 5000; software version 1c702dd-dist; uts ip-10-0-130-246 7.0.0-1018-aws #19-Ubuntu SMP PREEMPT Tue Nov 10 20:30:58 UTC 2026 x86_64 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set ashift=12 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set autotrim=0 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@async_destroy=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@empty_bpobj=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@lz4_compress=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@multi_vdev_crash_dump=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@spacemap_histogram=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@enabled_txg=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@hole_birth=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@extensible_dataset=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@embedded_data=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@bookmarks=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@filesystem_limits=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@large_blocks=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@large_dnode=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@sha512=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@skein=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@edonr=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@userobj_accounting=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@encryption=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@project_quota=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@device_removal=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@obsolete_counts=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@zpool_checkpoint=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@spacemap_v2=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@allocation_classes=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@resilver_defer=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@bookmark_v2=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@redaction_bookmarks=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@redacted_datasets=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@bookmark_written=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@log_spacemap=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@livelist=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@device_rebuild=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@zstd_compress=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@draid=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@zilsaxattr=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@head_errlog=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@blake3=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@block_cloning=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@vdev_zaps_v2=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@redaction_list_spill=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@raidz_expansion=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@fast_dedup=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@longname=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@large_microzap=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@dynamic_gang_header=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@block_cloning_endian=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:4] set feature@physical_rewrite=enabled [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:5] set sat-cryptoff (54) snapdev=1 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:6] set sat-cryptoff (54) compression=15 [on ip-10-0-130-246]
+2026-12-03.10:28:02 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-cryptoff mirror /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0b.img raidz1 /var/tmp/sat/members/raidz1-0.img /var/tmp/sat/members/raidz1-1.img /var/tmp/sat/members/raidz1-2.img [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:10] create sat-cryptoff/vm (259)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 (3ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create sat-cryptoff/vm [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:11] create sat-cryptoff/vm/disk-8k (387)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:12] set sat-cryptoff/vm/disk-8k (387) checksum=7 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:12] set sat-cryptoff/vm/disk-8k (387) compression=15 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (7ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-cryptoff/vm/disk-8k [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:13] create sat-cryptoff/vm/disk-16k (267)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:14] set sat-cryptoff/vm/disk-16k (267) checksum=8 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:14] set sat-cryptoff/vm/disk-16k (267) compression=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (6ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-cryptoff/vm/disk-16k [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:15] create sat-cryptoff/fs (154)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create sat-cryptoff/fs [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:16] create sat-cryptoff/enc (395)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:17] set sat-cryptoff/enc (395) keylocation=file:///var/tmp/sat/oracle/keys/raw.key [on ip-10-0-130-246]
+2026-12-03.10:28:02 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+            encryption: 8
+            keyformat: 1
+            keylocation: 'file:///var/tmp/sat/oracle/keys/raw.key'
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -o encryption=aes-256-gcm -o keyformat=raw -o keylocation=file:///var/tmp/sat/oracle/keys/raw.key sat-cryptoff/enc [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:18] create sat-cryptoff/encpw (404)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:19] set sat-cryptoff/encpw (404) keylocation=file:///var/tmp/sat/oracle/keys/passphrase.txt [on ip-10-0-130-246]
+2026-12-03.10:28:02 (7ms) ioctl create
+    input:
+        type: 2
+        props:
+            encryption: 5
+            keyformat: 3
+            keylocation: 'file:///var/tmp/sat/oracle/keys/passphrase.txt'
+            pbkdf2salt: 13093740845664678694
+            pbkdf2iters: 350000
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -o encryption=aes-256-ccm -o keyformat=passphrase -o keylocation=file:///var/tmp/sat/oracle/keys/passphrase.txt sat-cryptoff/encpw [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:20] create sat-cryptoff/enc/disk-off (412)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:21] set sat-cryptoff/enc/disk-off (412) checksum=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:21] set sat-cryptoff/enc/disk-off (412) compression=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (11ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 2
+            compression: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 16K -o checksum=off -o compression=off sat-cryptoff/enc/disk-off [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:22] create sat-cryptoff/enc/disk-off-lz4 (421)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:23] set sat-cryptoff/enc/disk-off-lz4 (421) checksum=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:23] set sat-cryptoff/enc/disk-off-lz4 (421) compression=15 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (7ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 2
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 8K -o checksum=off -o compression=lz4 sat-cryptoff/enc/disk-off-lz4 [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:24] create sat-cryptoff/enc/disk-gang (428)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:25] set sat-cryptoff/enc/disk-gang (428) checksum=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:25] set sat-cryptoff/enc/disk-gang (428) compression=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (7ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 2
+            compression: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 16K -o checksum=off -o compression=off sat-cryptoff/enc/disk-gang [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:26] create sat-cryptoff/encpw/disk-off (69)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:27] set sat-cryptoff/encpw/disk-off (69) checksum=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:27] set sat-cryptoff/encpw/disk-off (69) compression=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (7ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 2
+            compression: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 16K -o checksum=off -o compression=off sat-cryptoff/encpw/disk-off [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:28] create sat-cryptoff/enc/fs-off (77)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:29] set sat-cryptoff/enc/fs-off (77) checksum=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+            checksum: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -o checksum=off sat-cryptoff/enc/fs-off [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 [txg:30] create sat-cryptoff/enc/disk-noparity (437)   [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:31] set sat-cryptoff/enc/disk-noparity (437) checksum=10 [on ip-10-0-130-246]
+2026-12-03.10:28:02 [txg:31] set sat-cryptoff/enc/disk-noparity (437) compression=2 [on ip-10-0-130-246]
+2026-12-03.10:28:02 (8ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 10
+            compression: 2
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:02 zfs create -s -V 24M -b 16K -o checksum=noparity -o compression=off sat-cryptoff/enc/disk-noparity [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff@s0 (109)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/encpw@s0 (111)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/encpw/disk-off@s0 (113)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc@s0 (115)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc/disk-off-lz4@s0 (117)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc/disk-noparity@s0 (119)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc/disk-off@s0 (121)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc/disk-gang@s0 (123)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/enc/fs-off@s0 (125)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/fs@s0 (127)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/vm@s0 (513)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/vm/disk-8k@s0 (515)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 [txg:224] snapshot sat-cryptoff/vm/disk-16k@s0 (517)   [on ip-10-0-130-246]
+2026-12-03.10:28:05 (24ms) ioctl snapshot
+    input:
+        snaps:
+            sat-cryptoff@s0
+            sat-cryptoff/encpw@s0
+            sat-cryptoff/encpw/disk-off@s0
+            sat-cryptoff/enc@s0
+            sat-cryptoff/enc/disk-off-lz4@s0
+            sat-cryptoff/enc/disk-noparity@s0
+            sat-cryptoff/enc/disk-off@s0
+            sat-cryptoff/enc/disk-gang@s0
+            sat-cryptoff/enc/fs-off@s0
+            sat-cryptoff/fs@s0
+            sat-cryptoff/vm@s0
+            sat-cryptoff/vm/disk-8k@s0
+            sat-cryptoff/vm/disk-16k@s0
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:05 zfs snapshot -r sat-cryptoff@s0 [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff@s1 (297)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/encpw@s1 (299)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/encpw/disk-off@s1 (301)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc@s1 (303)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc/disk-off-lz4@s1 (305)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc/disk-noparity@s1 (307)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc/disk-off@s1 (309)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc/disk-gang@s1 (311)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/enc/fs-off@s1 (313)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/fs@s1 (315)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/vm@s1 (317)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/vm/disk-8k@s1 (319)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 [txg:381] snapshot sat-cryptoff/vm/disk-16k@s1 (321)   [on ip-10-0-130-246]
+2026-12-03.10:28:06 (23ms) ioctl snapshot
+    input:
+        snaps:
+            sat-cryptoff@s1
+            sat-cryptoff/encpw@s1
+            sat-cryptoff/encpw/disk-off@s1
+            sat-cryptoff/enc@s1
+            sat-cryptoff/enc/disk-off-lz4@s1
+            sat-cryptoff/enc/disk-noparity@s1
+            sat-cryptoff/enc/disk-off@s1
+            sat-cryptoff/enc/disk-gang@s1
+            sat-cryptoff/enc/fs-off@s1
+            sat-cryptoff/fs@s1
+            sat-cryptoff/vm@s1
+            sat-cryptoff/vm/disk-8k@s1
+            sat-cryptoff/vm/disk-16k@s1
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:06 zfs snapshot -r sat-cryptoff@s1 [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff@s2 (548)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/encpw@s2 (550)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/encpw/disk-off@s2 (552)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc@s2 (554)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc/disk-off-lz4@s2 (556)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc/disk-noparity@s2 (558)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc/disk-off@s2 (560)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc/disk-gang@s2 (562)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/enc/fs-off@s2 (564)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/fs@s2 (566)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/vm@s2 (568)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/vm/disk-8k@s2 (570)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 [txg:539] snapshot sat-cryptoff/vm/disk-16k@s2 (572)   [on ip-10-0-130-246]
+2026-12-03.10:28:07 (23ms) ioctl snapshot
+    input:
+        snaps:
+            sat-cryptoff@s2
+            sat-cryptoff/encpw@s2
+            sat-cryptoff/encpw/disk-off@s2
+            sat-cryptoff/enc@s2
+            sat-cryptoff/enc/disk-off-lz4@s2
+            sat-cryptoff/enc/disk-noparity@s2
+            sat-cryptoff/enc/disk-off@s2
+            sat-cryptoff/enc/disk-gang@s2
+            sat-cryptoff/enc/fs-off@s2
+            sat-cryptoff/fs@s2
+            sat-cryptoff/vm@s2
+            sat-cryptoff/vm/disk-8k@s2
+            sat-cryptoff/vm/disk-16k@s2
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:07 zfs snapshot -r sat-cryptoff@s2 [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff@s3 (590)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/encpw@s3 (592)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/encpw/disk-off@s3 (594)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc@s3 (596)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc/disk-off-lz4@s3 (598)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc/disk-noparity@s3 (600)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc/disk-off@s3 (602)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc/disk-gang@s3 (604)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/enc/fs-off@s3 (606)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/fs@s3 (608)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/vm@s3 (610)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/vm/disk-8k@s3 (612)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 [txg:696] snapshot sat-cryptoff/vm/disk-16k@s3 (614)   [on ip-10-0-130-246]
+2026-12-03.10:28:08 (33ms) ioctl snapshot
+    input:
+        snaps:
+            sat-cryptoff@s3
+            sat-cryptoff/encpw@s3
+            sat-cryptoff/encpw/disk-off@s3
+            sat-cryptoff/enc@s3
+            sat-cryptoff/enc/disk-off-lz4@s3
+            sat-cryptoff/enc/disk-noparity@s3
+            sat-cryptoff/enc/disk-off@s3
+            sat-cryptoff/enc/disk-gang@s3
+            sat-cryptoff/enc/fs-off@s3
+            sat-cryptoff/fs@s3
+            sat-cryptoff/vm@s3
+            sat-cryptoff/vm/disk-8k@s3
+            sat-cryptoff/vm/disk-16k@s3
+        props:
+ [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:08 zfs snapshot -r sat-cryptoff@s3 [user 0 (root) on ip-10-0-130-246:linux]
+2026-12-03.10:28:13 zpool export sat-cryptoff [user 0 (root) on ip-10-0-130-246:linux]
+

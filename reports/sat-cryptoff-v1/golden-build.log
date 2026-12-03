@@ -1,0 +1,44 @@
+== sat-cryptoff (sat-cryptoff-v1)
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+== initial fill
+== oracle
+== export
+split-capture: 7 MiB in 67 files, the largest mos (0 MiB)
+== enc/disk-gang: 521 gang block(s) among its data blocks, enc/disk-off: 0
+== files and history, the pool imported read-only
+sat-cryptoff: 5 entries
+sat-cryptoff@s0: 5 entries, the same as sat-cryptoff
+sat-cryptoff@s1: 5 entries, the same as sat-cryptoff
+sat-cryptoff@s2: 5 entries, the same as sat-cryptoff
+sat-cryptoff@s3: 5 entries, the same as sat-cryptoff
+sat-cryptoff/enc: 2 entries
+sat-cryptoff/enc@s0: 2 entries, the same as sat-cryptoff/enc
+sat-cryptoff/enc@s1: 2 entries, the same as sat-cryptoff/enc
+sat-cryptoff/enc@s2: 2 entries, the same as sat-cryptoff/enc
+sat-cryptoff/enc@s3: 2 entries, the same as sat-cryptoff/enc
+sat-cryptoff/enc/fs-off: 22 entries
+sat-cryptoff/enc/fs-off@s0: 18 entries
+sat-cryptoff/enc/fs-off@s1: 19 entries
+sat-cryptoff/enc/fs-off@s2: 20 entries
+sat-cryptoff/enc/fs-off@s3: 21 entries
+sat-cryptoff/encpw: 1 entries
+sat-cryptoff/encpw@s0: 1 entries, the same as sat-cryptoff/encpw
+sat-cryptoff/encpw@s1: 1 entries, the same as sat-cryptoff/encpw
+sat-cryptoff/encpw@s2: 1 entries, the same as sat-cryptoff/encpw
+sat-cryptoff/encpw@s3: 1 entries, the same as sat-cryptoff/encpw
+sat-cryptoff/fs: 61 entries
+sat-cryptoff/fs@s0: 49 entries
+sat-cryptoff/fs@s1: 53 entries
+sat-cryptoff/fs@s2: 57 entries
+sat-cryptoff/fs@s3: 61 entries, the same as sat-cryptoff/fs
+sat-cryptoff/vm: 1 entries
+sat-cryptoff/vm@s0: 1 entries, the same as sat-cryptoff/vm
+sat-cryptoff/vm@s1: 1 entries, the same as sat-cryptoff/vm
+sat-cryptoff/vm@s2: 1 entries, the same as sat-cryptoff/vm
+sat-cryptoff/vm@s3: 1 entries, the same as sat-cryptoff/vm
+30 filesystems and snapshots, 294 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md
