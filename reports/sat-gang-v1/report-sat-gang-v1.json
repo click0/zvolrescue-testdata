@@ -1,0 +1,579 @@
+[
+ {
+  "id": "combo-sat-gang-one-gone-one-overwritten",
+  "description": "One member of the raidz2 absent and the written space of another overwritten with garbage: a column that is not there and a column that is not the block's, under every block",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "ok",
+   "sat-gang/vm/disk-16k": "ok",
+   "sat-gang/gang/disk-16k": "ok",
+   "sat-gang/gang/disk-128k": "ok",
+   "sat-gang/gang/disk-deep": "ok",
+   "sat-gang/enc/disk-gang": "ok",
+   "sat-gang/enc/disk-gang-128k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "ok",
+    "sat-gang/fs": "ok",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "ok",
+    "sat-gang/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-0": "ok",
+    "label t0-raidz2-1": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-0": "ok",
+    "rings t0-raidz2-1": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ },
+ {
+  "id": "control-sat-gang",
+  "description": "Nothing damaged and nothing told, on the satellite of gang blocks on one raidz2: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "ok",
+   "sat-gang/vm/disk-16k": "ok",
+   "sat-gang/gang/disk-16k": "ok",
+   "sat-gang/gang/disk-128k": "ok",
+   "sat-gang/gang/disk-deep": "ok",
+   "sat-gang/enc/disk-gang": "ok",
+   "sat-gang/enc/disk-gang-128k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "ok",
+    "sat-gang/enc@s0": "ok",
+    "sat-gang/enc@s1": "ok",
+    "sat-gang/enc@s2": "ok",
+    "sat-gang/enc@s3": "ok",
+    "sat-gang/fs": "ok",
+    "sat-gang/fs@s0": "ok",
+    "sat-gang/fs@s1": "ok",
+    "sat-gang/fs@s2": "ok",
+    "sat-gang/fs@s3": "ok",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "ok",
+    "sat-gang/gang/fs@s0": "ok",
+    "sat-gang/gang/fs@s1": "ok",
+    "sat-gang/gang/fs@s2": "ok",
+    "sat-gang/gang/fs@s3": "ok",
+    "sat-gang/gang@s0": "ok",
+    "sat-gang/gang@s1": "ok",
+    "sat-gang/gang@s2": "ok",
+    "sat-gang/gang@s3": "ok",
+    "sat-gang/vm": "ok",
+    "sat-gang/vm@s0": "ok",
+    "sat-gang/vm@s1": "ok",
+    "sat-gang/vm@s2": "ok",
+    "sat-gang/vm@s3": "ok",
+    "sat-gang@s0": "ok",
+    "sat-gang@s1": "ok",
+    "sat-gang@s2": "ok",
+    "sat-gang@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 1231": "ok",
+    "txg 1231 features": "ok",
+    "txg 1219": "ok",
+    "txg 1219 features": "ok",
+    "txg 1213": "ok",
+    "txg 1213 features": "ok",
+    "txg 1212": "ok",
+    "txg 1212 features": "ok",
+    "txg 1209": "ok",
+    "txg 1209 features": "ok",
+    "txg 1202": "ok",
+    "txg 1202 features": "ok",
+    "txg 1201": "ok",
+    "txg 1201 features": "ok",
+    "txg 1191": "ok",
+    "txg 1191 features": "ok",
+    "txg 1190": "ok",
+    "txg 1190 features": "ok",
+    "txg 1179": "ok",
+    "txg 1179 features": "ok",
+    "txg 1168": "ok",
+    "txg 1168 features": "ok",
+    "txg 1157": "ok",
+    "txg 1157 features": "ok",
+    "txg 1150": "ok",
+    "txg 1150 features": "ok",
+    "txg 1146": "ok",
+    "txg 1146 features": "ok",
+    "txg 1143": "ok",
+    "txg 1143 features": "ok",
+    "txg 1134": "ok",
+    "txg 1134 features": "ok",
+    "txg 1122": "ok",
+    "txg 1122 features": "ok"
+   },
+   "txgs": [
+    1122,
+    1134,
+    1143,
+    1146,
+    1150,
+    1157,
+    1168,
+    1179,
+    1190,
+    1191,
+    1201,
+    1202,
+    1209,
+    1212,
+    1213,
+    1219,
+    1231,
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang/gang/disk-128k": "ok",
+    "sat-gang/gang/disk-16k": "ok",
+    "sat-gang/gang/disk-deep": "ok",
+    "sat-gang/vm/disk-16k": "ok",
+    "sat-gang/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-gang/gang/disk-128k": [
+     "c0041, born at txg 1168"
+    ],
+    "sat-gang/gang/disk-16k": [
+     "c0040, born at txg 1157"
+    ],
+    "sat-gang/gang/disk-deep": [
+     "c0042, born at txg 1179"
+    ],
+    "sat-gang/vm/disk-16k": [
+     "c0059, born at txg 1150"
+    ],
+    "sat-gang/vm/disk-8k": [
+     "c0039, born at txg 1146"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-0": "ok",
+    "label t0-raidz2-1": "ok",
+    "label t0-raidz2-2": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-0": "ok",
+    "rings t0-raidz2-1": "ok",
+    "rings t0-raidz2-2": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ },
+ {
+  "id": "data-sat-gang-one-member",
+  "description": "The written space of one raidz2 member overwritten with garbage: a column of every block there that reads and is not the block's, gang headers and the pieces of gang blocks among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "ok",
+   "sat-gang/vm/disk-16k": "ok",
+   "sat-gang/gang/disk-16k": "ok",
+   "sat-gang/gang/disk-128k": "ok",
+   "sat-gang/gang/disk-deep": "ok",
+   "sat-gang/enc/disk-gang": "ok",
+   "sat-gang/enc/disk-gang-128k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "ok",
+    "sat-gang/fs": "ok",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "ok",
+    "sat-gang/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-0": "ok",
+    "label t0-raidz2-1": "ok",
+    "label t0-raidz2-2": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-0": "ok",
+    "rings t0-raidz2-1": "ok",
+    "rings t0-raidz2-2": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ },
+ {
+  "id": "data-sat-gang-three-members",
+  "description": "The written space of three raidz2 members overwritten with garbage at once",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-gang/vm/disk-16k": "incomplete (blocks written as zeros)",
+   "sat-gang/gang/disk-16k": "incomplete (blocks written as zeros)",
+   "sat-gang/gang/disk-128k": "incomplete (blocks written as zeros)",
+   "sat-gang/gang/disk-deep": "incomplete (blocks written as zeros)",
+   "sat-gang/enc/disk-gang": "refused",
+   "refused_detail": {
+    "sat-gang/enc/disk-gang": "exit 3: zvolrescue: dataset \"sat-gang/enc/disk-gang\" is named at txg 1240 but does not read there (every copy failed its checksum); readable at none of 32 verified TXG(s)",
+    "sat-gang/enc/disk-gang-128k": "exit 3: zvolrescue: dataset \"sat-gang/enc/disk-gang-128k\" is named at txg 1240 but does not read there (every copy failed its checksum); readable at none of 32 verified TXG(s)"
+   },
+   "sat-gang/enc/disk-gang-128k": "refused"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "refused",
+    "sat-gang/fs": "incomplete (entries said not whole)",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "incomplete (entries said not whole)",
+    "sat-gang/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-0": "ok",
+    "label t0-raidz2-1": "ok",
+    "label t0-raidz2-2": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-0": "ok",
+    "rings t0-raidz2-1": "ok",
+    "rings t0-raidz2-2": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ },
+ {
+  "id": "data-sat-gang-two-members",
+  "description": "The written space of two raidz2 members overwritten with garbage at once: two columns of every block there that read and are not the block's, a gang header's column and the parity that would rebuild it among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "ok",
+   "sat-gang/vm/disk-16k": "ok",
+   "sat-gang/gang/disk-16k": "ok",
+   "sat-gang/gang/disk-128k": "ok",
+   "sat-gang/gang/disk-deep": "ok",
+   "sat-gang/enc/disk-gang": "ok",
+   "sat-gang/enc/disk-gang-128k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "ok",
+    "sat-gang/fs": "ok",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "ok",
+    "sat-gang/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-0": "ok",
+    "label t0-raidz2-1": "ok",
+    "label t0-raidz2-2": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-0": "ok",
+    "rings t0-raidz2-1": "ok",
+    "rings t0-raidz2-2": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ },
+ {
+  "id": "member-sat-gang-two-gone",
+  "description": "Two members of the raidz2 absent: every gang header and every piece of a gang block read through parity",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-gang/vm/disk-8k": "ok",
+   "sat-gang/vm/disk-16k": "ok",
+   "sat-gang/gang/disk-16k": "ok",
+   "sat-gang/gang/disk-128k": "ok",
+   "sat-gang/gang/disk-deep": "ok",
+   "sat-gang/enc/disk-gang": "ok",
+   "sat-gang/enc/disk-gang-128k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-gang": "ok",
+    "sat-gang/enc": "ok",
+    "sat-gang/fs": "ok",
+    "sat-gang/gang": "ok",
+    "sat-gang/gang/fs": "ok",
+    "sat-gang/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    1240
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz2-2": "ok",
+    "label t0-raidz2-3": "ok",
+    "label t0-raidz2-4": "ok",
+    "uberblock txg 1219": "ok",
+    "uberblock txg 1240": "ok",
+    "rings t0-raidz2-2": "ok",
+    "rings t0-raidz2-3": "ok",
+    "rings t0-raidz2-4": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-gang-v1"
+ }
+]

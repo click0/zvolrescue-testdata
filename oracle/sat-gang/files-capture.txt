@@ -1,0 +1,91 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1020-azure x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-gang
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-gang
+ state: ONLINE
+config:
+
+	NAME                                   STATE     READ WRITE CKSUM
+	sat-gang                               ONLINE       0     0     0
+	  raidz2-0                             ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-0.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-1.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-2.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-3.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-4.img  ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                            MOUNTED  MOUNTPOINT                              USED  REFER
+sat-gang                        no       /var/tmp/sat/altroot/sat-gang           212M   185K
+sat-gang@s0                     -        -                                         0B   185K
+sat-gang@s1                     -        -                                         0B   185K
+sat-gang@s2                     -        -                                         0B   185K
+sat-gang@s3                     -        -                                         0B   185K
+sat-gang/enc                    no       /var/tmp/sat/altroot/sat-gang/enc      57.0M   312K
+sat-gang/enc@s0                 -        -                                         0B   312K
+sat-gang/enc@s1                 -        -                                         0B   312K
+sat-gang/enc@s2                 -        -                                         0B   312K
+sat-gang/enc@s3                 -        -                                         0B   312K
+sat-gang/enc/disk-gang          -        -                                      34.7M  28.7M
+sat-gang/enc/disk-gang@s0       -        -                                      2.08M  28.6M
+sat-gang/enc/disk-gang@s1       -        -                                       241K  28.5M
+sat-gang/enc/disk-gang@s2       -        -                                       256K  28.6M
+sat-gang/enc/disk-gang@s3       -        -                                         0B  28.7M
+sat-gang/enc/disk-gang-128k     -        -                                      22.0M  18.1M
+sat-gang/enc/disk-gang-128k@s0  -        -                                      1.28M  18.0M
+sat-gang/enc/disk-gang-128k@s1  -        -                                       170K  18.0M
+sat-gang/enc/disk-gang-128k@s2  -        -                                       170K  18.1M
+sat-gang/enc/disk-gang-128k@s3  -        -                                         0B  18.1M
+sat-gang/fs                     no       /var/tmp/sat/altroot/sat-gang/fs       1.87M  1.39M
+sat-gang/fs@s0                  -        -                                       156K  1.29M
+sat-gang/fs@s1                  -        -                                       156K  1.32M
+sat-gang/fs@s2                  -        -                                       156K  1.36M
+sat-gang/fs@s3                  -        -                                         0B  1.39M
+sat-gang/gang                   no       /var/tmp/sat/altroot/sat-gang/gang      106M   170K
+sat-gang/gang@s0                -        -                                         0B   170K
+sat-gang/gang@s1                -        -                                         0B   170K
+sat-gang/gang@s2                -        -                                         0B   170K
+sat-gang/gang@s3                -        -                                         0B   170K
+sat-gang/gang/disk-128k         -        -                                      39.1M  31.9M
+sat-gang/gang/disk-128k@s0      -        -                                      2.40M  35.4M
+sat-gang/gang/disk-128k@s1      -        -                                       128K  34.2M
+sat-gang/gang/disk-128k@s2      -        -                                       128K  33.1M
+sat-gang/gang/disk-128k@s3      -        -                                         0B  31.9M
+sat-gang/gang/disk-16k          -        -                                      34.3M  28.3M
+sat-gang/gang/disk-16k@s0       -        -                                      1.87M  28.3M
+sat-gang/gang/disk-16k@s1       -        -                                       256K  28.5M
+sat-gang/gang/disk-16k@s2       -        -                                       227K  28.4M
+sat-gang/gang/disk-16k@s3       -        -                                         0B  28.3M
+sat-gang/gang/disk-deep         -        -                                      25.0M  20.8M
+sat-gang/gang/disk-deep@s0      -        -                                      1.41M  20.7M
+sat-gang/gang/disk-deep@s1      -        -                                       142K  20.7M
+sat-gang/gang/disk-deep@s2      -        -                                       142K  20.7M
+sat-gang/gang/disk-deep@s3      -        -                                         0B  20.8M
+sat-gang/gang/fs                no       /var/tmp/sat/altroot/sat-gang/gang/fs  6.98M  6.53M
+sat-gang/gang/fs@s0             -        -                                      99.4K  4.15M
+sat-gang/gang/fs@s1             -        -                                       114K  4.75M
+sat-gang/gang/fs@s2             -        -                                       114K  5.35M
+sat-gang/gang/fs@s3             -        -                                       128K  5.94M
+sat-gang/vm                     no       /var/tmp/sat/altroot/sat-gang/vm       44.3M   170K
+sat-gang/vm@s0                  -        -                                         0B   170K
+sat-gang/vm@s1                  -        -                                         0B   170K
+sat-gang/vm@s2                  -        -                                         0B   170K
+sat-gang/vm@s3                  -        -                                         0B   170K
+sat-gang/vm/disk-16k            -        -                                      26.1M  21.5M
+sat-gang/vm/disk-16k@s0         -        -                                      1.53M  21.5M
+sat-gang/vm/disk-16k@s1         -        -                                       199K  21.5M
+sat-gang/vm/disk-16k@s2         -        -                                       199K  21.5M
+sat-gang/vm/disk-16k@s3         -        -                                         0B  21.5M
+sat-gang/vm/disk-8k             -        -                                      18.0M  14.5M
+sat-gang/vm/disk-8k@s0          -        -                                      1.18M  14.5M
+sat-gang/vm/disk-8k@s1          -        -                                       298K  14.5M
+sat-gang/vm/disk-8k@s2          -        -                                       298K  14.5M
+sat-gang/vm/disk-8k@s3          -        -                                         0B  14.5M
+members: unchanged after the export (their sums against members.sha256)

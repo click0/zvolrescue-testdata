@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-131 manifests; not counted, their pool having no oracle here: combo-sat-gang-one-gone-one-overwritten, control-sat-gang, data-sat-gang-one-member, data-sat-gang-three-members, data-sat-gang-two-members, member-sat-gang-two-gone.
+137 manifests.
 
 ## Top-level vdevs, by class and position
 
@@ -32,13 +32,13 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | partition | past | — | — | — | — | — | — | — |
 | partition | ? | — | — | — | — | — | — | 3 |
 | data | none | — | — | — | — | — | — | — |
-| data | within | — | — | — | — | — | — | 7 |
-| data | at | 1 | — | 4 | — | — | 4 | 2 |
-| data | past | 1 | — | 1 | — | — | 1 | — |
+| data | within | — | — | — | — | — | — | 8 |
+| data | at | 1 | — | 4 | — | — | 4 | 3 |
+| data | past | 1 | — | 1 | — | — | 1 | 1 |
 | data | ? | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — |
 | member | within | — | — | — | — | — | — | 1 |
-| member | at | — | — | 7 | — | 1 | 5 | 3 |
+| member | at | — | — | 7 | — | 1 | 5 | 4 |
 | member | past | — | 2 | 1 | 1 | 1 | — | 1 |
 | member | ? | — | — | — | — | — | — | 2 |
 | older-self | none | — | — | — | — | — | — | — |
@@ -48,7 +48,7 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | older-self | ? | 1 | — | 2 | — | — | — | 1 |
 | combo | none | — | — | — | — | — | — | 2 |
 | combo | within | — | — | — | — | — | — | 12 |
-| combo | at | — | — | 1 | — | — | — | 4 |
+| combo | at | — | — | 1 | — | — | — | 5 |
 | combo | past | 1 | — | — | — | — | — | — |
 | combo | ? | — | — | — | — | — | — | 5 |
 
@@ -68,8 +68,8 @@ the pool at all).
 | labels | 17 | — | — | — | — | 2 |
 | partition | 2 | — | — | — | 3 | 2 |
 | metadata | 2 | — | — | — | 10 | 0 |
-| data | — | 7 | 10 | 3 | 10 | 20 |
-| member | 3 | 1 | 14 | 3 | 2 | 21 |
+| data | — | 8 | 11 | 4 | 10 | 23 |
+| member | 3 | 1 | 15 | 3 | 2 | 22 |
 | older-self | — | — | — | — | 4 | 0 |
-| combo | 2 | 8 | 5 | 1 | 8 | 6 |
-| control | 16 | — | — | — | — | 0 |
+| combo | 2 | 8 | 6 | 1 | 8 | 7 |
+| control | 17 | — | — | — | — | 0 |

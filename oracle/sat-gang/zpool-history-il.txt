@@ -1,0 +1,310 @@
+History for 'sat-gang':
+2026-12-03.19:25:57 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervm5g69j 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set ashift=12 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set autotrim=0 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@async_destroy=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@empty_bpobj=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@lz4_compress=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@spacemap_histogram=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@enabled_txg=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@hole_birth=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@extensible_dataset=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@embedded_data=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@bookmarks=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@filesystem_limits=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@large_blocks=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@large_dnode=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@sha512=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@skein=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@edonr=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@userobj_accounting=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@encryption=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@project_quota=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@device_removal=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@obsolete_counts=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@zpool_checkpoint=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@spacemap_v2=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@allocation_classes=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@resilver_defer=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@bookmark_v2=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@redaction_bookmarks=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@redacted_datasets=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@bookmark_written=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@log_spacemap=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@livelist=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@device_rebuild=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@zstd_compress=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@draid=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@zilsaxattr=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@head_errlog=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@blake3=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@block_cloning=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@redaction_list_spill=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@raidz_expansion=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@fast_dedup=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@longname=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@large_microzap=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@dynamic_gang_header=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@block_cloning_endian=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:4] set feature@physical_rewrite=enabled [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:5] set sat-gang (54) snapdev=1 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:6] set sat-gang (54) compression=15 [on runnervm5g69j]
+2026-12-03.19:25:57 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-gang raidz2 /var/tmp/sat/members/raidz2-0.img /var/tmp/sat/members/raidz2-1.img /var/tmp/sat/members/raidz2-2.img /var/tmp/sat/members/raidz2-3.img /var/tmp/sat/members/raidz2-4.img [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:10] create sat-gang/vm (259)   [on runnervm5g69j]
+2026-12-03.19:25:57 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create sat-gang/vm [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:11] create sat-gang/vm/disk-8k (387)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:12] set sat-gang/vm/disk-8k (387) checksum=7 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:12] set sat-gang/vm/disk-8k (387) compression=15 [on runnervm5g69j]
+2026-12-03.19:25:57 (14ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-gang/vm/disk-8k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:13] create sat-gang/vm/disk-16k (149)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:14] set sat-gang/vm/disk-16k (149) checksum=8 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:14] set sat-gang/vm/disk-16k (149) compression=2 [on runnervm5g69j]
+2026-12-03.19:25:57 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-gang/vm/disk-16k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:15] create sat-gang/fs (269)   [on runnervm5g69j]
+2026-12-03.19:25:57 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create sat-gang/fs [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:16] create sat-gang/enc (276)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:17] set sat-gang/enc (276) keylocation=file:///var/tmp/sat/oracle/keys/raw.key [on runnervm5g69j]
+2026-12-03.19:25:57 (12ms) ioctl create
+    input:
+        type: 2
+        props:
+            encryption: 8
+            keyformat: 1
+            keylocation: 'file:///var/tmp/sat/oracle/keys/raw.key'
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -o encryption=aes-256-gcm -o keyformat=raw -o keylocation=file:///var/tmp/sat/oracle/keys/raw.key sat-gang/enc [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:18] create sat-gang/gang (285)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:19] set sat-gang/gang (285) compression=2 [on runnervm5g69j]
+2026-12-03.19:25:57 (10ms) ioctl create
+    input:
+        type: 2
+        props:
+            compression: 2
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -o compression=off sat-gang/gang [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:20] create sat-gang/gang/disk-16k (394)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:21] set sat-gang/gang/disk-16k (394) checksum=7 [on runnervm5g69j]
+2026-12-03.19:25:57 (18ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 7
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 16K -o checksum=fletcher4 sat-gang/gang/disk-16k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:22] create sat-gang/gang/disk-128k (293)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:23] set sat-gang/gang/disk-128k (293) checksum=8 [on runnervm5g69j]
+2026-12-03.19:25:57 (16ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 8
+            volblocksize: 131072
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 128K -o checksum=sha256 sat-gang/gang/disk-128k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:24] create sat-gang/gang/disk-deep (401)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:25] set sat-gang/gang/disk-deep (401) checksum=7 [on runnervm5g69j]
+2026-12-03.19:25:57 (22ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            volblocksize: 131072
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 128K -o checksum=fletcher4 sat-gang/gang/disk-deep [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:26] create sat-gang/gang/fs (157)   [on runnervm5g69j]
+2026-12-03.19:25:57 (7ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create sat-gang/gang/fs [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:27] create sat-gang/enc/disk-gang (70)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:28] set sat-gang/enc/disk-gang (70) checksum=2 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:28] set sat-gang/enc/disk-gang (70) compression=2 [on runnervm5g69j]
+2026-12-03.19:25:57 (17ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 2
+            compression: 2
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 16K -o checksum=off -o compression=off sat-gang/enc/disk-gang [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 [txg:29] create sat-gang/enc/disk-gang-128k (164)   [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:30] set sat-gang/enc/disk-gang-128k (164) checksum=2 [on runnervm5g69j]
+2026-12-03.19:25:57 [txg:30] set sat-gang/enc/disk-gang-128k (164) compression=2 [on runnervm5g69j]
+2026-12-03.19:25:57 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 2
+            compression: 2
+            volblocksize: 131072
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:25:57 zfs create -s -V 24M -b 128K -o checksum=off -o compression=off sat-gang/enc/disk-gang-128k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang@s0 (182)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/gang@s0 (184)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/gang/disk-128k@s0 (186)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/gang/disk-16k@s0 (188)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/gang/disk-deep@s0 (190)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/gang/fs@s0 (192)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/vm@s0 (194)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/vm/disk-8k@s0 (196)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/vm/disk-16k@s0 (198)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/fs@s0 (200)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/enc@s0 (202)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/enc/disk-gang-128k@s0 (204)   [on runnervm5g69j]
+2026-12-03.19:26:02 [txg:361] snapshot sat-gang/enc/disk-gang@s0 (206)   [on runnervm5g69j]
+2026-12-03.19:26:02 (46ms) ioctl snapshot
+    input:
+        snaps:
+            sat-gang@s0
+            sat-gang/gang@s0
+            sat-gang/gang/disk-128k@s0
+            sat-gang/gang/disk-16k@s0
+            sat-gang/gang/disk-deep@s0
+            sat-gang/gang/fs@s0
+            sat-gang/vm@s0
+            sat-gang/vm/disk-8k@s0
+            sat-gang/vm/disk-16k@s0
+            sat-gang/fs@s0
+            sat-gang/enc@s0
+            sat-gang/enc/disk-gang-128k@s0
+            sat-gang/enc/disk-gang@s0
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:02 zfs snapshot -r sat-gang@s0 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang@s1 (225)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/gang@s1 (227)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/gang/disk-128k@s1 (229)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/gang/disk-16k@s1 (231)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/gang/disk-deep@s1 (233)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/gang/fs@s1 (235)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/vm@s1 (237)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/vm/disk-8k@s1 (239)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/vm/disk-16k@s1 (241)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/fs@s1 (243)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/enc@s1 (245)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/enc/disk-gang-128k@s1 (247)   [on runnervm5g69j]
+2026-12-03.19:26:03 [txg:644] snapshot sat-gang/enc/disk-gang@s1 (249)   [on runnervm5g69j]
+2026-12-03.19:26:03 (35ms) ioctl snapshot
+    input:
+        snaps:
+            sat-gang@s1
+            sat-gang/gang@s1
+            sat-gang/gang/disk-128k@s1
+            sat-gang/gang/disk-16k@s1
+            sat-gang/gang/disk-deep@s1
+            sat-gang/gang/fs@s1
+            sat-gang/vm@s1
+            sat-gang/vm/disk-8k@s1
+            sat-gang/vm/disk-16k@s1
+            sat-gang/fs@s1
+            sat-gang/enc@s1
+            sat-gang/enc/disk-gang-128k@s1
+            sat-gang/enc/disk-gang@s1
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:03 zfs snapshot -r sat-gang@s1 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang@s2 (455)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/gang@s2 (457)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/gang/disk-128k@s2 (459)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/gang/disk-16k@s2 (461)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/gang/disk-deep@s2 (463)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/gang/fs@s2 (465)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/vm@s2 (467)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/vm/disk-8k@s2 (469)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/vm/disk-16k@s2 (471)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/fs@s2 (473)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/enc@s2 (475)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/enc/disk-gang-128k@s2 (477)   [on runnervm5g69j]
+2026-12-03.19:26:04 [txg:928] snapshot sat-gang/enc/disk-gang@s2 (479)   [on runnervm5g69j]
+2026-12-03.19:26:04 (37ms) ioctl snapshot
+    input:
+        snaps:
+            sat-gang@s2
+            sat-gang/gang@s2
+            sat-gang/gang/disk-128k@s2
+            sat-gang/gang/disk-16k@s2
+            sat-gang/gang/disk-deep@s2
+            sat-gang/gang/fs@s2
+            sat-gang/vm@s2
+            sat-gang/vm/disk-8k@s2
+            sat-gang/vm/disk-16k@s2
+            sat-gang/fs@s2
+            sat-gang/enc@s2
+            sat-gang/enc/disk-gang-128k@s2
+            sat-gang/enc/disk-gang@s2
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:04 zfs snapshot -r sat-gang@s2 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang@s3 (345)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/gang@s3 (347)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/gang/disk-128k@s3 (349)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/gang/disk-16k@s3 (351)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/gang/disk-deep@s3 (353)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/gang/fs@s3 (355)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/vm@s3 (357)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/vm/disk-8k@s3 (359)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/vm/disk-16k@s3 (361)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/fs@s3 (363)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/enc@s3 (365)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/enc/disk-gang-128k@s3 (367)   [on runnervm5g69j]
+2026-12-03.19:26:05 [txg:1212] snapshot sat-gang/enc/disk-gang@s3 (369)   [on runnervm5g69j]
+2026-12-03.19:26:05 (39ms) ioctl snapshot
+    input:
+        snaps:
+            sat-gang@s3
+            sat-gang/gang@s3
+            sat-gang/gang/disk-128k@s3
+            sat-gang/gang/disk-16k@s3
+            sat-gang/gang/disk-deep@s3
+            sat-gang/gang/fs@s3
+            sat-gang/vm@s3
+            sat-gang/vm/disk-8k@s3
+            sat-gang/vm/disk-16k@s3
+            sat-gang/fs@s3
+            sat-gang/enc@s3
+            sat-gang/enc/disk-gang-128k@s3
+            sat-gang/enc/disk-gang@s3
+        props:
+ [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:05 zfs snapshot -r sat-gang@s3 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.19:26:10 zpool export sat-gang [user 0 (root) on runnervm5g69j:linux]
+

@@ -1,0 +1,48 @@
+== sat-gang (sat-gang-v1)
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+== initial fill
+== feature@dynamic_gang_header: active
+== oracle
+== export
+split-capture: 5 MiB in 67 files, the largest mos (0 MiB)
+== gang/disk-16k: 488 gang block(s) among its data blocks
+== gang/disk-128k: 128 gang block(s) among its data blocks
+== gang/disk-deep: 126 gang block(s) among its data blocks
+== enc/disk-gang: 514 gang block(s) among its data blocks
+== enc/disk-gang-128k: 128 gang block(s) among its data blocks
+== vm/disk-16k: 0 gang block(s) among its data blocks
+== files and history, the pool imported read-only
+sat-gang: 5 entries
+sat-gang@s0: 5 entries, the same as sat-gang
+sat-gang@s1: 5 entries, the same as sat-gang
+sat-gang@s2: 5 entries, the same as sat-gang
+sat-gang@s3: 5 entries, the same as sat-gang
+sat-gang/enc: 1 entries
+sat-gang/enc@s0: 1 entries, the same as sat-gang/enc
+sat-gang/enc@s1: 1 entries, the same as sat-gang/enc
+sat-gang/enc@s2: 1 entries, the same as sat-gang/enc
+sat-gang/enc@s3: 1 entries, the same as sat-gang/enc
+sat-gang/fs: 61 entries
+sat-gang/fs@s0: 49 entries
+sat-gang/fs@s1: 53 entries
+sat-gang/fs@s2: 57 entries
+sat-gang/fs@s3: 61 entries, the same as sat-gang/fs
+sat-gang/gang: 2 entries
+sat-gang/gang@s0: 2 entries, the same as sat-gang/gang
+sat-gang/gang@s1: 2 entries, the same as sat-gang/gang
+sat-gang/gang@s2: 2 entries, the same as sat-gang/gang
+sat-gang/gang@s3: 2 entries, the same as sat-gang/gang
+sat-gang/gang/fs: 11 entries
+sat-gang/gang/fs@s0: 7 entries
+sat-gang/gang/fs@s1: 8 entries
+sat-gang/gang/fs@s2: 9 entries
+sat-gang/gang/fs@s3: 10 entries
+sat-gang/vm: 1 entries
+sat-gang/vm@s0: 1 entries, the same as sat-gang/vm
+sat-gang/vm@s1: 1 entries, the same as sat-gang/vm
+sat-gang/vm@s2: 1 entries, the same as sat-gang/vm
+sat-gang/vm@s3: 1 entries, the same as sat-gang/vm
+30 filesystems and snapshots, 244 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

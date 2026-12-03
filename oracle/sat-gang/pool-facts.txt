@@ -1,0 +1,4 @@
+        version: 5000
+        txg: 47
+        pool_guid: 12760343558714548532
+                ashift: 12

@@ -1,0 +1,71 @@
+{
+ "pool": "sat-gang",
+ "image_tag": "sat-gang-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "raidz2",
+   "members": [
+    "t0-raidz2-0",
+    "t0-raidz2-1",
+    "t0-raidz2-2",
+    "t0-raidz2-3",
+    "t0-raidz2-4"
+   ],
+   "groups": [
+    {
+     "kind": "raidz2",
+     "nparity": 2,
+     "count": 5
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-raidz2-0": {
+   "file": "raidz2-0.img",
+   "guid": "1231854292588631243",
+   "top": 0,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 0
+  },
+  "t0-raidz2-1": {
+   "file": "raidz2-1.img",
+   "guid": "17920636281799852228",
+   "top": 0,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 1
+  },
+  "t0-raidz2-2": {
+   "file": "raidz2-2.img",
+   "guid": "8551605247954883286",
+   "top": 0,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 2
+  },
+  "t0-raidz2-3": {
+   "file": "raidz2-3.img",
+   "guid": "15713009360394251582",
+   "top": 0,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 3
+  },
+  "t0-raidz2-4": {
+   "file": "raidz2-4.img",
+   "guid": "10560647628878062053",
+   "top": 0,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 4
+  }
+ }
+}

@@ -1,0 +1,244 @@
+Dataset sat-gang/gang@s3 [ZPL], ID 347, cr_txg 1212, 170K, 7 objects, rootbp DVA[0]=<0:525000:3000> DVA[1]=<0:8522000:3000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=27L/27P fill=7 cksum=0000000d31d394de:0000248c5c07124d:0036174b788bc914:38a9fb202525d584
+
+    Deadlist: 0 (0/0 comp), 4 entries
+
+    mintxg 0 -> obj 262: object 262, 0 blkptrs, 0
+
+    mintxg 1 -> obj 262: object 262, 0 blkptrs, 0
+
+    mintxg 361 -> obj 262: object 262, 0 blkptrs, 0
+
+    mintxg 644 -> obj 262: object 262, 0 blkptrs, 0
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         0    6   128K    16K  99.5K     512    32K   10.94  DMU dnode (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 1
+Indirect blocks:
+               0 L5      0:51f000:3000 0:851c000:3000 20000L/1000P F=7 B=27/27 cksum=000000880a247372:0001f4f891661cb5:039d081ad860960e:75e7f502e3c6ea7a
+               0  L4     0:51c000:3000 0:8519000:3000 20000L/1000P F=7 B=27/27 cksum=00000087e6a0b446:0001f46ce97651da:039bf53e6f868403:747ef53da27bb297
+               0   L3    0:519000:3000 0:8516000:3000 20000L/1000P F=7 B=27/27 cksum=00000086965f9624:0001ef440fa4af4c:0391d06d67bb3675:672ffc282286c093
+               0    L2   0:516000:3000 0:8513000:3000 20000L/1000P F=7 B=27/27 cksum=0000008759a8c427:0001f24699ac41e4:0397c218e22e78cb:6f05511034c423fb
+               0     L1  0:513000:3000 0:8510000:3000 20000L/1000P F=7 B=27/27 cksum=0000008b48b4f813:0001fb8432d6e49c:039f70e95a3e42d7:6d4c4ede643290e5
+               0      L0 0:50d000:3000 0:850a000:3000 4000L/1000P F=2 B=27/27 cksum=0000001e64df89b0:0000737259b2ddf1:00db98d64052f552:16e8e7cb62cb8d3b
+            4000      L0 0:510000:3000 0:850d000:3000 4000L/1000P F=5 B=27/27 cksum=0000002980eb2fb2:000095ff81f4953e:010fea4b9c0ef6fb:49addfa602c1727e
+
+		segment [0000000000000200, 0000000000000600) size    1K
+		segment [0000000000004000, 0000000000004a00) size 2.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -1    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 1024 
+		obj-0 = 2 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=27
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -2    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 1024 
+		obj-0 = 2 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=27
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -3    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 1024 
+		obj-0 = 2 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=27
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         1    1   128K     1K    14K     512     1K  100.00  ZFS master node (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 1024 bytes, 13 entries
+
+		defaultprojectquota = 0 
+		defaultgroupobjquota = 0 
+		defaultprojectobjquota = 0 
+		SA_ATTRS = 32 
+		normalization = 0 
+		utf8only = 0 
+		defaultuserquota = 0 
+		DELETE_QUEUE = 33 
+		casesensitivity = 0 
+		VERSION = 5 
+		defaultuserobjquota = 0 
+		defaultgroupquota = 0 
+		ROOT = 34 
+Indirect blocks:
+               0 L0 0:32d000:3000 0:832a000:3000 400L/400P F=1 B=18/18 cksum=00000012eddf409e:00000b526f8655ed:0003c8f9455782af:00ea97f184e2e277
+
+		segment [0000000000000000, 0000000000000400) size    1K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         2    1   128K    512      0     512    512  100.00  ZFS directory (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/fs
+	uid     0
+	gid     0
+	atime	Thu Dec  3 19:25:57 2026
+	mtime	Thu Dec  3 19:25:57 2026
+	ctime	Thu Dec  3 19:25:57 2026
+	crtime	Thu Dec  3 19:25:57 2026
+	gen	27
+	mode	40755
+	size	2
+	parent	34
+	links	2
+	pflags	840800000144
+	projid	0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/1dP B=27
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        32    1   128K    512      0     512    512  100.00  SA master node (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		REGISTRY = 35 
+		LAYOUTS = 36 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/41P B=18
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        33    1   128K    512      0     512    512  100.00  ZFS delete queue (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/1cP B=18
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        34    1   128K    512      0     512    512  100.00  ZFS directory (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/
+	uid     0
+	gid     0
+	atime	Thu Dec  3 19:25:57 2026
+	mtime	Thu Dec  3 19:25:57 2026
+	ctime	Thu Dec  3 19:25:57 2026
+	crtime	Thu Dec  3 19:25:57 2026
+	gen	18
+	mode	40755
+	size	3
+	parent	34
+	links	3
+	pflags	840800000144
+	projid	0
+	microzap: 512 bytes, 1 entries
+
+		fs = 2 (type: Directory)
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/2dP B=27
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        35    1   128K  1.50K    14K     512  1.50K  100.00  SA attr registration (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 1536 bytes, 22 entries
+
+		ZPL_PARENT =  8000007 : [8:0:7]
+		ZPL_PROJID =  8000015 : [8:0:21]
+		ZPL_UID =  800000c : [8:0:12]
+		ZPL_XATTR =  8000009 : [8:0:9]
+		ZPL_DACL_COUNT =  8000010 : [8:0:16]
+		ZPL_MTIME =  10000001 : [16:0:1]
+		ZPL_CTIME =  10000002 : [16:0:2]
+		ZPL_GEN =  8000004 : [8:0:4]
+		ZPL_SIZE =  8000006 : [8:0:6]
+		ZPL_CRTIME =  10000003 : [16:0:3]
+		ZPL_MODE =  8000005 : [8:0:5]
+		ZPL_FLAGS =  800000b : [8:0:11]
+		ZPL_DACL_ACES =  40013 : [0:4:19]
+		ZPL_DXATTR =  30014 : [0:3:20]
+		ZPL_GID =  800000d : [8:0:13]
+		ZPL_SYMLINK =  30011 : [0:3:17]
+		ZPL_ZNODE_ACL =  5803000f : [88:3:15]
+		ZPL_SCANSTAMP =  20030012 : [32:3:18]
+		ZPL_RDEV =  800000a : [8:0:10]
+		ZPL_LINKS =  8000008 : [8:0:8]
+		ZPL_ATIME =  10000000 : [16:0:0]
+		ZPL_PAD =  2000000e : [32:0:14]
+Indirect blocks:
+               0 L0 0:330000:3000 0:832d000:3000 600L/600P F=1 B=18/18 cksum=00000012b34de45c:00000e3db7f255d4:0007334aa4f60640:02c7ee1642f4ac9c
+
+		segment [0000000000000000, 0000000000000600) size 1.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        36    1   128K    16K  28.5K     512    32K  100.00  SA attr layouts (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 1
+	Fat ZAP stats:
+		Pointer table:
+			1024 elements
+			zt_blk: 0
+			zt_numblks: 0
+			zt_shift: 10
+			zt_blks_copied: 0
+			zt_nextblk: 0
+		ZAP entries: 1
+		Leaf blocks: 1
+		Total blocks: 2
+		zap_block_type: 0x8000000000000001
+		zap_magic: 0x2f52ab2ab
+		zap_salt: 0x900931c9
+		Leafs with 2^n pointers:
+			  9:      1 *
+		Blocks with n*5 entries:
+			  0:      1 *
+		Blocks n/10 full:
+			  1:      1 *
+		Entries with n chunks:
+			  4:      1 *
+		Buckets with n entries:
+			  0:    511 ****************************************
+			  1:      1 *
+
+		2 = [ 5  6  4  12  13  7  11  0  1  2  3  8  21  16  19 ]
+Indirect blocks:
+               0 L0 0:327000:3000 0:8324000:3000 4000L/1000P F=1 B=18/18 cksum=00000011818ecee2:000044c977f1c96a:008748b74ff4f79a:b18fb0947842fecb
+            4000 L0 0:32a000:3000 0:8327000:3000 4000L/1000P F=1 B=18/18 cksum=0000007218a0ec1f:00011209b3d55cb0:0176c1c4cdb2c724:7589c756583b34f1
+
+		segment [0000000000000000, 0000000000008000) size   32K
+
+    Dnode slots:
+	Total used:             7
+	Max used:              36
+	Percent empty:  80.555556
+

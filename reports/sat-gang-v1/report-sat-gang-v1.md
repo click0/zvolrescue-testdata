@@ -1,0 +1,10 @@
+# Damage matrix: sat-gang-v1
+
+| Manifest | Expected | Actual | Files | Timeline | Datasets | Scan | Report | Carve | Verdict | Inputs unchanged | Detail |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `combo-sat-gang-one-gone-one-overwritten` | bit-exact \| reconstructed | reconstructed | reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes |  |
+| `control-sat-gang` | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | pass | yes |  |
+| `data-sat-gang-one-member` | bit-exact \| reconstructed | reconstructed | reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes |  |
+| `data-sat-gang-three-members` | refused \| partial | partial | partial | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes | sat-gang/vm/disk-8k: incomplete (blocks written as zeros); sat-gang/vm/disk-16k: incomplete (blocks written as zeros); sat-gang/gang/disk-16k: incomplete (blocks written as zeros); sat-gang/gang/disk-128k: incomplete (blocks written as zeros); sat-gang/gang/disk-deep: incomplete (blocks written as zeros); sat-gang/enc/disk-gang: refused; refused_detail: {'sat-gang/enc/disk-gang': 'exit 3: zvolrescue: dataset "sat-gang/enc/disk-gang" is named at txg 1240 but does not read there (every copy failed its checksum); readable at none of 32 verified TXG(s)', 'sat-gang/enc/disk-gang-128k': 'exit 3: zvolrescue: dataset "sat-gang/enc/disk-gang-128k" is named at txg 1240 but does not read there (every copy failed its checksum); readable at none of 32 verified TXG(s)'}; sat-gang/enc/disk-gang-128k: refused; files sat-gang/enc: refused; files sat-gang/fs: incomplete (entries said not whole); files sat-gang/gang/fs: incomplete (entries said not whole) |
+| `data-sat-gang-two-members` | bit-exact \| reconstructed | reconstructed | reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes |  |
+| `member-sat-gang-two-gone` | bit-exact \| reconstructed | reconstructed | reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes |  |

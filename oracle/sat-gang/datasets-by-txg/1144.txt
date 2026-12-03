@@ -1,0 +1,74 @@
+Dataset mos [META], ID 0, cr_txg 4, 2.98M, 253 objects
+Dataset sat-gang/gang/disk-128k@s1 [ZVOL], ID 229, cr_txg 644, 34.2M, 2 objects
+Dataset sat-gang/gang/disk-128k@s2 [ZVOL], ID 459, cr_txg 928, 33.1M, 2 objects
+Dataset sat-gang/gang/disk-128k@s0 [ZVOL], ID 186, cr_txg 361, 35.4M, 2 objects
+Dataset sat-gang/gang/disk-128k [ZVOL], ID 293, cr_txg 22, 32.2M, 2 objects
+Dataset sat-gang/gang/disk-16k@s0 [ZVOL], ID 188, cr_txg 361, 28.3M, 2 objects
+Dataset sat-gang/gang/disk-16k@s2 [ZVOL], ID 461, cr_txg 928, 28.4M, 2 objects
+Dataset sat-gang/gang/disk-16k@s1 [ZVOL], ID 231, cr_txg 644, 28.5M, 2 objects
+Dataset sat-gang/gang/disk-16k [ZVOL], ID 394, cr_txg 20, 28.4M, 2 objects
+Dataset sat-gang/gang/disk-deep@s0 [ZVOL], ID 190, cr_txg 361, 20.7M, 2 objects
+Dataset sat-gang/gang/disk-deep@s1 [ZVOL], ID 233, cr_txg 644, 20.7M, 2 objects
+Dataset sat-gang/gang/disk-deep@s2 [ZVOL], ID 463, cr_txg 928, 20.7M, 2 objects
+Dataset sat-gang/gang/disk-deep [ZVOL], ID 401, cr_txg 24, 20.8M, 2 objects
+Dataset sat-gang/gang/fs@s0 [ZPL], ID 192, cr_txg 361, 4.15M, 12 objects
+Dataset sat-gang/gang/fs@s1 [ZPL], ID 235, cr_txg 644, 4.75M, 13 objects
+Dataset sat-gang/gang/fs@s2 [ZPL], ID 465, cr_txg 928, 5.35M, 14 objects
+Dataset sat-gang/gang/fs [ZPL], ID 157, cr_txg 26, 5.94M, 15 objects
+Dataset sat-gang/gang@s0 [ZPL], ID 184, cr_txg 361, 170K, 7 objects
+Dataset sat-gang/gang@s1 [ZPL], ID 227, cr_txg 644, 170K, 7 objects
+Dataset sat-gang/gang@s2 [ZPL], ID 457, cr_txg 928, 170K, 7 objects
+Dataset sat-gang/gang [ZPL], ID 285, cr_txg 18, 170K, 7 objects
+Dataset sat-gang/vm/disk-8k@s1 [ZVOL], ID 239, cr_txg 644, 14.5M, 2 objects
+Dataset sat-gang/vm/disk-8k@s2 [ZVOL], ID 469, cr_txg 928, 14.5M, 2 objects
+Dataset sat-gang/vm/disk-8k@s0 [ZVOL], ID 196, cr_txg 361, 14.5M, 2 objects
+Dataset sat-gang/vm/disk-8k [ZVOL], ID 387, cr_txg 11, 14.5M, 2 objects
+Dataset sat-gang/vm/disk-16k@s0 [ZVOL], ID 198, cr_txg 361, 21.5M, 2 objects
+Dataset sat-gang/vm/disk-16k@s1 [ZVOL], ID 241, cr_txg 644, 21.5M, 2 objects
+Dataset sat-gang/vm/disk-16k@s2 [ZVOL], ID 471, cr_txg 928, 21.5M, 2 objects
+Dataset sat-gang/vm/disk-16k [ZVOL], ID 149, cr_txg 13, 21.5M, 2 objects
+Dataset sat-gang/vm@s1 [ZPL], ID 237, cr_txg 644, 170K, 6 objects
+Dataset sat-gang/vm@s2 [ZPL], ID 467, cr_txg 928, 170K, 6 objects
+Dataset sat-gang/vm@s0 [ZPL], ID 194, cr_txg 361, 170K, 6 objects
+Dataset sat-gang/vm [ZPL], ID 259, cr_txg 10, 170K, 6 objects
+Dataset sat-gang/fs@s0 [ZPL], ID 200, cr_txg 361, 1.29M, 53 objects
+Dataset sat-gang/fs@s2 [ZPL], ID 473, cr_txg 928, 1.36M, 61 objects
+Dataset sat-gang/fs@s1 [ZPL], ID 243, cr_txg 644, 1.32M, 57 objects
+Dataset sat-gang/fs [ZPL], ID 269, cr_txg 15, 1.39M, 64 objects
+Dataset sat-gang/enc/disk-gang-128k@s1 [ZVOL], ID 247, cr_txg 644, 18.0M, 2 objects
+Dataset sat-gang/enc/disk-gang-128k@s2 [ZVOL], ID 477, cr_txg 928, 18.1M, 2 objects
+Dataset sat-gang/enc/disk-gang-128k@s0 [ZVOL], ID 204, cr_txg 361, 18.0M, 2 objects
+Dataset sat-gang/enc/disk-gang-128k [ZVOL], ID 164, cr_txg 29, 18.1M, 2 objects
+Dataset sat-gang/enc/disk-gang@s0 [ZVOL], ID 206, cr_txg 361, 28.6M, 2 objects
+Dataset sat-gang/enc/disk-gang@s2 [ZVOL], ID 479, cr_txg 928, 28.6M, 2 objects
+Dataset sat-gang/enc/disk-gang@s1 [ZVOL], ID 249, cr_txg 644, 28.5M, 2 objects
+Dataset sat-gang/enc/disk-gang [ZVOL], ID 70, cr_txg 27, 28.7M, 2 objects
+Dataset sat-gang/enc@s0 [ZPL], ID 202, cr_txg 361, 312K, 6 objects
+Dataset sat-gang/enc@s2 [ZPL], ID 475, cr_txg 928, 312K, 6 objects
+Dataset sat-gang/enc@s1 [ZPL], ID 245, cr_txg 644, 312K, 6 objects
+Dataset sat-gang/enc [ZPL], ID 276, cr_txg 16, 312K, 6 objects
+Dataset sat-gang@s0 [ZPL], ID 182, cr_txg 361, 185K, 10 objects
+Dataset sat-gang@s2 [ZPL], ID 455, cr_txg 928, 185K, 10 objects
+Dataset sat-gang@s1 [ZPL], ID 225, cr_txg 644, 185K, 10 objects
+Dataset sat-gang [ZPL], ID 54, cr_txg 1, 185K, 10 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 24 is correct
+Verified encryption feature refcount of 12 is correct
+Verified project_quota feature refcount of 24 is correct
+Verified redaction_bookmarks feature refcount of 0 is correct
+Verified redacted_datasets feature refcount of 0 is correct
+Verified bookmark_written feature refcount of 0 is correct
+Verified livelist feature refcount of 0 is correct
+Verified zstd_compress feature refcount of 0 is correct
+Verified zilsaxattr feature refcount of 0 is correct
+Verified blake3 feature refcount of 0 is correct
+Verified redaction_list_spill feature refcount of 0 is correct
+Verified longname feature refcount of 0 is correct
+Verified large_microzap feature refcount of 0 is correct
+Verified physical_rewrite feature refcount of 0 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct
