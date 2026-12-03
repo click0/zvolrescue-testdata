@@ -19,7 +19,11 @@ range = "data:0%.."
 pattern = "random"
 
 [expect]
-# Three columns of five: past a raidz2's two for every block wider than
-# two columns, and the pool's metadata is such blocks.
+# Three columns of five. A block of one sector has three columns, the
+# sector and its two parities, on three neighbouring members, and these
+# three are not neighbours: such a block always keeps one, and the
+# pool's small metadata reads. A block of three sectors or more has a
+# column on every member and has lost three of them — past a raidz2's
+# two — and every volume has such blocks.
 outcome = "refused"
 volumes = "all"

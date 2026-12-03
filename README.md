@@ -72,7 +72,15 @@ of `checksum=off` under a raw key (aes-256-gcm) and under a passphrase
 (aes-256-ccm), one of `checksum=noparity`, one written with ganging
 forced (521 of its blocks are gang blocks, whose pieces have neither a
 checksum nor a MAC of their own), and a filesystem — 262 MB, 7
-manifests, 7 passed.
+manifests, 7 passed. And `sat-gang` (2026-12-03), one raidz2 and
+nothing beside it, with gang blocks, whose headers have both their
+copies on that one vdev: volumes of 16K blocks with half of them forced
+into gang blocks and of 128K blocks with every one, checksummed and,
+under a raw key, encrypted with `checksum=off`; one written with every
+allocation of 8K or more forced, the pieces of a block among them; and
+a filesystem. Headers of both sizes, 512 bytes and 4,096, and gang
+blocks within gang blocks, three headers deep — 290 MB, 6 manifests, 6
+passed.
 
 **`image-v1`**, the first kernel-built golden image: one pool, `golden`, with
 mirror-2, raidz2-4 and draid1 top-level vdevs at `ashift` 12, eleven

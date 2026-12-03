@@ -271,6 +271,27 @@ case rather than answering wrongly.
   block, every piece of a block, and the written space of a member of
   each top-level vdev and of both — 7 passed at the first build.
   Published as `sat-cryptoff-v1`, 262 MB, and judged with the others.
+* *Done* (2026-12-03), and not on the plan: **gang blocks on one
+  raidz2**, `sat-gang`. Every gang block the images here held had the
+  second copy of its header on another top-level vdev than the first —
+  `sat-cryptoff`'s trace showed 131 headers lost on its raidz and each
+  read through the mirror — so nothing said what a reader does where
+  there is no other vdev, or where two members hold other bytes at
+  once, which a raidz2 can stand. One raidz2 of five members; volumes
+  of 16K and of 128K blocks written with ganging forced, checksummed
+  and encrypted with no checksum, one with every allocation of 8K or
+  more forced, and a filesystem. What OpenZFS 2.4.1 made of it: 488 and
+  514 gang blocks of 1,024 in the volumes of 16K blocks, 128 of 128 and
+  126 of 128 in those of 128K; headers of 512 bytes and of 4,096; gang
+  blocks within gang blocks, three headers deep. 6 manifests, stated
+  from the raidz2's parity — the written space of one member, of two
+  and of three overwritten, two members absent, one absent beside one
+  overwritten — 6 passed at the first build, with the reader as it had
+  been made the same day. The reader before that, given the image with
+  two members overwritten, lost 20 of 1,024 blocks, 18 and 2 of 128,
+  and of the encrypted volumes 318 of 1,024 and 100 of 128 — within the
+  raidz2's parity, every one. Published as `sat-gang-v1`, 290 MB, and
+  judged with the others.
 
 ## Stage 4 — coverage, stated
 
