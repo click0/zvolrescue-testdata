@@ -258,6 +258,19 @@ case rather than answering wrongly.
   and were destroyed after it). 3 manifests, 3 passed — the 10 GiB carve
   among them — at the first build to run its matrix, and 850 MB, `held`
   like the other.
+* *Done* (2026-12-03), and not on the plan: **encrypted datasets with
+  their checksums off**, `sat-cryptoff`. zvolrescue v0.9.19 came to tell
+  such a block from its copies by its MAC — a pool `ztest` made had
+  shown it refusing one with a whole copy beside the damaged one — and
+  no image here held such a dataset, so the published matrix could say
+  nothing of that path. A mirror beside a raidz1, the two kinds of
+  redundancy with a choice to make; volumes of `checksum=off` under a
+  raw key and under a passphrase, one of `checksum=noparity`, one whose
+  writes were ganged by force, and a filesystem. 7 manifests, stated
+  from ZFS redundancy — a half of a mirrored block, a column of a raidz
+  block, every piece of a block, and the written space of a member of
+  each top-level vdev and of both — 7 passed at the first build.
+  Published as `sat-cryptoff-v1`, 262 MB, and judged with the others.
 
 ## Stage 4 — coverage, stated
 

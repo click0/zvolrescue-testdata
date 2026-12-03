@@ -64,7 +64,15 @@ installer lays them out, the members whole disks — 45 MB, 4 manifests,
 snapshots, its history wrapped — 90 MB, 2 manifests, both held out
 (`only: published-held-out`), 2 passed. And `sat-large`, a volume of
 10 GiB of 8K blocks, over 1.3 million of them, every one past 4 GiB in
-its members — 850 MB, 3 manifests, held out, 3 passed.
+its members — 850 MB, 3 manifests, held out, 3 passed. And
+`sat-cryptoff` (2026-12-03), a mirror beside a raidz1 with datasets
+that are encrypted and have no checksum, where the MAC in a block's
+pointer is all that tells one copy of the block from another: volumes
+of `checksum=off` under a raw key (aes-256-gcm) and under a passphrase
+(aes-256-ccm), one of `checksum=noparity`, one written with ganging
+forced (521 of its blocks are gang blocks, whose pieces have neither a
+checksum nor a MAC of their own), and a filesystem — 262 MB, 7
+manifests, 7 passed.
 
 **`image-v1`**, the first kernel-built golden image: one pool, `golden`, with
 mirror-2, raidz2-4 and draid1 top-level vdevs at `ashift` 12, eleven
