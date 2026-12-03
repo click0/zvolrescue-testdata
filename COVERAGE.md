@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-131 manifests.
+131 manifests; not counted, their pool having no oracle here: combo-sat-gang-one-gone-one-overwritten, control-sat-gang, data-sat-gang-one-member, data-sat-gang-three-members, data-sat-gang-two-members, member-sat-gang-two-gone.
 
 ## Top-level vdevs, by class and position
 

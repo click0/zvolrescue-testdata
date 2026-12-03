@@ -1,0 +1,12 @@
+id = "control-sat-gang"
+image = "sat-gang"
+description = "Nothing damaged and nothing told, on the satellite of gang blocks on one raidz2: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+# Gang blocks of one piece and of many, checksummed and told by their
+# MAC alone, and nothing wrong: every header verifies as it comes.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

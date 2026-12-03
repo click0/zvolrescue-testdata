@@ -1,0 +1,25 @@
+id = "data-sat-gang-three-members"
+image = "sat-gang"
+description = "The written space of three raidz2 members overwritten with garbage at once"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz2-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz2-2"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz2-4"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Three columns of five: past a raidz2's two for every block wider than
+# two columns, and the pool's metadata is such blocks.
+outcome = "refused"
+volumes = "all"

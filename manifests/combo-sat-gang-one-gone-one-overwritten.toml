@@ -1,0 +1,22 @@
+id = "combo-sat-gang-one-gone-one-overwritten"
+image = "sat-gang"
+description = "One member of the raidz2 absent and the written space of another overwritten with garbage: a column that is not there and a column that is not the block's, under every block"
+classes = ["member", "data"]
+
+[[damage]]
+member = "t0-raidz2-2"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz2-4"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two losses of two kinds: at a raidz2's parity. The absent column is
+# known to be lost; the other has to be found out, with one parity left
+# to find it by.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

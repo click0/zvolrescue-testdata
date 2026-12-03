@@ -1,0 +1,18 @@
+id = "data-sat-gang-one-member"
+image = "sat-gang"
+description = "The written space of one raidz2 member overwritten with garbage: a column of every block there that reads and is not the block's, gang headers and the pieces of gang blocks among them"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz2-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One member of a raidz2: within its parity, for every block. A gang
+# header has two copies and both are on this raidz — the pool has no
+# other vdev — so a header is as safe as the parity is, and no safer.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

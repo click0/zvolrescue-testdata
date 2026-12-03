@@ -1,0 +1,24 @@
+id = "data-sat-gang-two-members"
+image = "sat-gang"
+description = "The written space of two raidz2 members overwritten with garbage at once: two columns of every block there that read and are not the block's, a gang header's column and the parity that would rebuild it among them"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz2-1"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz2-3"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two members of a raidz2: at its parity, and not past it, for every
+# block — a gang header, each piece of a gang block, and a piece whose
+# pointer names no checksum, where the MAC of the whole block is all
+# that says two columns are wrong.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
