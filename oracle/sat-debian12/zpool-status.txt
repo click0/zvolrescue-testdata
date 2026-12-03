@@ -1,0 +1,16 @@
+  pool: sat-debian12
+ state: ONLINE
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-debian12                            ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	  raidz2-1                              ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-0.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-1.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-2.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-3.img   ONLINE       0     0     0
+
+errors: No known data errors

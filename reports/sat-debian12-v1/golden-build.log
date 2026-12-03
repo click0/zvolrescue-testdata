@@ -1,0 +1,39 @@
+Warning: Permanently added '[127.0.0.1]:2222' (ED25519) to the list of known hosts.
+== sat-debian12 (sat-debian12-v1)
+Warning: volblocksize (8192) is much less than the minimum allocation
+unit (16384), which wastes at least 50% of space. To reduce wasted space,
+use a larger volblocksize (16384 is recommended), fewer dRAID data disks
+per group, or smaller sector size (ashift).
+Warning: volblocksize (8192) is much less than the minimum allocation
+unit (16384), which wastes at least 50% of space. To reduce wasted space,
+use a larger volblocksize (16384 is recommended), fewer dRAID data disks
+per group, or smaller sector size (ashift).
+== initial fill
+== oracle
+== export
+split-capture: 5 MiB in 47 files, the largest mos (0 MiB)
+== gang block pointers in the pool, as zdb -bb counts them: 66
+== files and history, the pool imported read-only
+sat-debian12: 4 entries
+sat-debian12@s0: 4 entries, the same as sat-debian12
+sat-debian12@s1: 4 entries, the same as sat-debian12
+sat-debian12@s2: 4 entries, the same as sat-debian12
+sat-debian12@s3: 4 entries, the same as sat-debian12
+sat-debian12/enc: 1 entries
+sat-debian12/enc@s0: 1 entries, the same as sat-debian12/enc
+sat-debian12/enc@s1: 1 entries, the same as sat-debian12/enc
+sat-debian12/enc@s2: 1 entries, the same as sat-debian12/enc
+sat-debian12/enc@s3: 1 entries, the same as sat-debian12/enc
+sat-debian12/fs: 61 entries
+sat-debian12/fs@s0: 49 entries
+sat-debian12/fs@s1: 53 entries
+sat-debian12/fs@s2: 57 entries
+sat-debian12/fs@s3: 61 entries, the same as sat-debian12/fs
+sat-debian12/vm: 1 entries
+sat-debian12/vm@s0: 1 entries, the same as sat-debian12/vm
+sat-debian12/vm@s1: 1 entries, the same as sat-debian12/vm
+sat-debian12/vm@s2: 1 entries, the same as sat-debian12/vm
+sat-debian12/vm@s3: 1 entries, the same as sat-debian12/vm
+20 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

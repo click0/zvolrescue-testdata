@@ -1,0 +1,40 @@
+------------------------------------
+LABEL 0
+------------------------------------
+    version: 5000
+    name: 'sat-debian12'
+    state: 1
+    txg: 467
+    pool_guid: 16168894891380916898
+    errata: 0
+    hostid: 1357732801
+    hostname: 'sat'
+    top_guid: 14092503561364181012
+    guid: 11429653246074095507
+    vdev_children: 2
+    vdev_tree:
+        type: 'mirror'
+        id: 0
+        guid: 14092503561364181012
+        metaslab_array: 138
+        metaslab_shift: 24
+        ashift: 12
+        asize: 263716864
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 11429653246074095507
+            path: '/var/tmp/sat/members/mirror-0a.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 3097230775636512045
+            path: '/var/tmp/sat/members/mirror-0b.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+    labels = 0 1 2 3 

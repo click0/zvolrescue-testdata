@@ -1,0 +1,52 @@
+Dataset mos [META], ID 0, cr_txg 4, 1.65M, 221 objects
+Dataset sat-debian12/enc/disk@s1 [ZVOL], ID 384, cr_txg 253, 17.2M, 2 objects
+Dataset sat-debian12/enc/disk@s2 [ZVOL], ID 420, cr_txg 350, 17.2M, 2 objects
+Dataset sat-debian12/enc/disk@s0 [ZVOL], ID 226, cr_txg 152, 17.3M, 2 objects
+Dataset sat-debian12/enc/disk [ZVOL], ID 88, cr_txg 19, 17.2M, 2 objects
+Dataset sat-debian12/enc@s2 [ZPL], ID 418, cr_txg 350, 224K, 6 objects
+Dataset sat-debian12/enc@s1 [ZPL], ID 254, cr_txg 253, 224K, 6 objects
+Dataset sat-debian12/enc@s0 [ZPL], ID 224, cr_txg 152, 224K, 6 objects
+Dataset sat-debian12/enc [ZPL], ID 176, cr_txg 17, 224K, 6 objects
+Dataset sat-debian12/fs@s2 [ZPL], ID 422, cr_txg 350, 1.17M, 61 objects
+Dataset sat-debian12/fs@s1 [ZPL], ID 386, cr_txg 253, 1.15M, 57 objects
+Dataset sat-debian12/fs@s0 [ZPL], ID 228, cr_txg 152, 1.13M, 53 objects
+Dataset sat-debian12/fs [ZPL], ID 79, cr_txg 16, 1.18M, 62 objects
+Dataset sat-debian12/vm/disk-gang@s0 [ZVOL], ID 232, cr_txg 152, 17.9M, 2 objects
+Dataset sat-debian12/vm/disk-gang@s2 [ZVOL], ID 426, cr_txg 350, 17.9M, 2 objects
+Dataset sat-debian12/vm/disk-gang@s1 [ZVOL], ID 390, cr_txg 253, 17.9M, 2 objects
+Dataset sat-debian12/vm/disk-gang [ZVOL], ID 191, cr_txg 26, 17.9M, 2 objects
+Dataset sat-debian12/vm/disk-8k@s0 [ZVOL], ID 234, cr_txg 152, 10.9M, 2 objects
+Dataset sat-debian12/vm/disk-8k@s2 [ZVOL], ID 428, cr_txg 350, 11.0M, 2 objects
+Dataset sat-debian12/vm/disk-8k@s1 [ZVOL], ID 392, cr_txg 253, 11.0M, 2 objects
+Dataset sat-debian12/vm/disk-8k [ZVOL], ID 162, cr_txg 10, 11.0M, 2 objects
+Dataset sat-debian12/vm/disk-16k@s0 [ZVOL], ID 236, cr_txg 152, 17.0M, 2 objects
+Dataset sat-debian12/vm/disk-16k@s1 [ZVOL], ID 394, cr_txg 253, 17.1M, 2 objects
+Dataset sat-debian12/vm/disk-16k@s2 [ZVOL], ID 430, cr_txg 350, 17.1M, 2 objects
+Dataset sat-debian12/vm/disk-16k [ZVOL], ID 169, cr_txg 13, 17.1M, 2 objects
+Dataset sat-debian12/vm/disk-zstd@s1 [ZVOL], ID 396, cr_txg 253, 10.9M, 2 objects
+Dataset sat-debian12/vm/disk-zstd@s2 [ZVOL], ID 432, cr_txg 350, 10.7M, 2 objects
+Dataset sat-debian12/vm/disk-zstd@s0 [ZVOL], ID 238, cr_txg 152, 10.9M, 2 objects
+Dataset sat-debian12/vm/disk-zstd [ZVOL], ID 184, cr_txg 22, 10.7M, 2 objects
+Dataset sat-debian12/vm@s2 [ZPL], ID 424, cr_txg 350, 118K, 6 objects
+Dataset sat-debian12/vm@s1 [ZPL], ID 388, cr_txg 253, 118K, 6 objects
+Dataset sat-debian12/vm@s0 [ZPL], ID 230, cr_txg 152, 118K, 6 objects
+Dataset sat-debian12/vm [ZPL], ID 153, cr_txg 8, 118K, 6 objects
+Dataset sat-debian12@s2 [ZPL], ID 416, cr_txg 350, 128K, 9 objects
+Dataset sat-debian12@s1 [ZPL], ID 252, cr_txg 253, 128K, 9 objects
+Dataset sat-debian12@s0 [ZPL], ID 222, cr_txg 152, 128K, 9 objects
+Dataset sat-debian12 [ZPL], ID 54, cr_txg 1, 128K, 9 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 16 is correct
+Verified encryption feature refcount of 8 is correct
+Verified project_quota feature refcount of 16 is correct
+Verified redaction_bookmarks feature refcount of 0 is correct
+Verified redacted_datasets feature refcount of 0 is correct
+Verified bookmark_written feature refcount of 0 is correct
+Verified livelist feature refcount of 0 is correct
+Verified zstd_compress feature refcount of 4 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

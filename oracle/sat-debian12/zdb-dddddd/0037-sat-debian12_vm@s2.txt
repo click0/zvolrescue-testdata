@@ -1,0 +1,208 @@
+Dataset sat-debian12/vm@s2 [ZPL], ID 424, cr_txg 350, 118K, 6 objects, rootbp DVA[0]=<0:2015000:1000> DVA[1]=<1:803f000:3000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=8L/8P fill=6 cksum=0000000f552007cd:00002ab01cad67c3:003f411b559452b2:4226325202572599
+
+    Deadlist: 0 (0/0 comp), 3 entries
+
+    mintxg 0 -> obj 156: object 156, 0 blkptrs, 0
+
+    mintxg 1 -> obj 156: object 156, 0 blkptrs, 0
+
+    mintxg 152 -> obj 156: object 156, 0 blkptrs, 0
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         0    6   128K    16K  68.5K     512    32K    9.38  DMU dnode (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 1
+Indirect blocks:
+               0 L5      1:54000:3000 0:1c000:1000 20000L/1000P F=6 B=8/8 cksum=00000086c8a18061:0001efd64d12f743:0392986cd77e6ce7:67d27613ead927f6
+               0  L4     0:2014000:1000 1:803c000:3000 20000L/1000P F=6 B=8/8 cksum=0000008631ecf10e:0001ec9f5f635392:038ab790601899c7:5baf7896dedc11ac
+               0   L3    1:51000:3000 0:1b000:1000 20000L/1000P F=6 B=8/8 cksum=000000868104e70e:0001ee3c0195f444:038e9674f8155bf9:6197aa85171e316c
+               0    L2   1:4024000:3000 0:100c000:1000 20000L/1000P F=6 B=8/8 cksum=00000086df324954:0001ef594a74dd82:03903621b57b65cb:6312aa488ce79429
+               0     L1  1:c033000:3000 0:3011000:1000 20000L/1000P F=6 B=8/8 cksum=00000088f4580e78:0001f128f2fa8a0b:03891389fa580ce4:4dbcd063a2cdc702
+               0      L0 0:2012000:1000 1:8036000:3000 4000L/1000P F=1 B=8/8 cksum=00000014c2486b61:0000509d154728c8:009cb302d8778d4c:cb4aa0bef5b1edd3
+            4000      L0 0:2013000:1000 1:8039000:3000 4000L/1000P F=5 B=8/8 cksum=000000238de74b64:0000819eb28ebbb5:00eced61be0ec7d8:2184fe67c1614260
+
+		segment [0000000000000200, 0000000000000400) size   512
+		segment [0000000000004000, 0000000000004a00) size 2.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -1    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 512 
+		obj-0 = 1 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -2    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 512 
+		obj-0 = 1 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -3    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		obj-0 = 1 
+		0 = 512 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/3cP B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         1    1   128K    512    10K     512    512  100.00  ZFS master node (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 7 entries
+
+		normalization = 0 
+		DELETE_QUEUE = 33 
+		SA_ATTRS = 32 
+		VERSION = 5 
+		ROOT = 34 
+		casesensitivity = 0 
+		utf8only = 0 
+Indirect blocks:
+               0 L0 1:4021000:3000 0:100b000:1000 200L/200P F=1 B=8/8 cksum=00000006ae8c74e7:000001f768b6b82b:00005834691309df:000b534d34ba4ed9
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        32    1   128K    512      0     512    512  100.00  SA master node (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		REGISTRY = 35 
+		LAYOUTS = 36 
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/41P B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        33    1   128K    512      0     512    512  100.00  ZFS delete queue (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/1cP B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        34    1   128K    512      0     512    512  100.00  ZFS directory (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:24:12 2026
+	mtime	Thu Dec  3 20:24:12 2026
+	ctime	Thu Dec  3 20:24:12 2026
+	crtime	Thu Dec  3 20:24:12 2026
+	gen	8
+	mode	40755
+	size	2
+	parent	34
+	links	2
+	pflags	840800000144
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 EMBEDDED et=0 200L/1cP B=8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        35    1   128K  1.50K    10K     512  1.50K  100.00  SA attr registration (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 1536 bytes, 22 entries
+
+		ZPL_LINKS =  8000008 : [8:0:8]
+		ZPL_ATIME =  10000000 : [16:0:0]
+		ZPL_SYMLINK =  30011 : [0:3:17]
+		ZPL_PROJID =  8000015 : [8:0:21]
+		ZPL_RDEV =  800000a : [8:0:10]
+		ZPL_SCANSTAMP =  20030012 : [32:3:18]
+		ZPL_PARENT =  8000007 : [8:0:7]
+		ZPL_UID =  800000c : [8:0:12]
+		ZPL_GEN =  8000004 : [8:0:4]
+		ZPL_DXATTR =  30014 : [0:3:20]
+		ZPL_ZNODE_ACL =  5803000f : [88:3:15]
+		ZPL_DACL_COUNT =  8000010 : [8:0:16]
+		ZPL_CRTIME =  10000003 : [16:0:3]
+		ZPL_MODE =  8000005 : [8:0:5]
+		ZPL_DACL_ACES =  40013 : [0:4:19]
+		ZPL_FLAGS =  800000b : [8:0:11]
+		ZPL_GID =  800000d : [8:0:13]
+		ZPL_SIZE =  8000006 : [8:0:6]
+		ZPL_CTIME =  10000002 : [16:0:2]
+		ZPL_MTIME =  10000001 : [16:0:1]
+		ZPL_XATTR =  8000009 : [8:0:9]
+		ZPL_PAD =  2000000e : [32:0:14]
+Indirect blocks:
+               0 L0 1:4e000:3000 0:1a000:1000 600L/600P F=1 B=8/8 cksum=0000001224c8f76c:00000d690d98c7b4:0006943536f83550:0278635f440c349c
+
+		segment [0000000000000000, 0000000000000600) size 1.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        36    1   128K    16K  19.5K     512    32K  100.00  SA attr layouts (K=inherit) (Z=inherit=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 1
+	Fat ZAP stats:
+		Pointer table:
+			1024 elements
+			zt_blk: 0
+			zt_numblks: 0
+			zt_shift: 10
+			zt_blks_copied: 0
+			zt_nextblk: 0
+		ZAP entries: 1
+		Leaf blocks: 1
+		Total blocks: 2
+		zap_block_type: 0x8000000000000001
+		zap_magic: 0x2f52ab2ab
+		zap_salt: 0x1845fc9
+		Leafs with 2^n pointers:
+			  9:      1 *
+		Blocks with n*5 entries:
+			  0:      1 *
+		Blocks n/10 full:
+			  1:      1 *
+		Entries with n chunks:
+			  4:      1 *
+		Buckets with n entries:
+			  0:    511 ****************************************
+			  1:      1 *
+
+		2 = [ 5  6  4  12  13  7  11  0  1  2  3  8  21  16  19 ]
+Indirect blocks:
+               0 L0 1:48000:3000 0:18000:1000 4000L/1000P F=1 B=8/8 cksum=000000125e6628b7:0000482ec3270817:008df9564d1be6a4:ba5b5933b9cef3c4
+            4000 L0 1:4b000:3000 0:19000:1000 4000L/1000P F=1 B=8/8 cksum=0000007218a0ec1f:00011209b3d55cb0:0176c1c4cdb2c724:7589c756583b34f1
+
+		segment [0000000000000000, 0000000000008000) size   32K
+
+    Dnode slots:
+	Total used:             6
+	Max used:              36
+	Percent empty:  83.333333
+

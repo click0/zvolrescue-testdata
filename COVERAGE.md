@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-151 manifests; not counted, their pool having no oracle here: control-sat-debian12, data-sat-debian12-first-mirror-side, data-sat-debian12-two-raidz2-members, member-sat-debian12-one-of-each.
+155 manifests.
 
 ## Top-level vdevs, by class and position
 
@@ -33,12 +33,12 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | partition | ? | — | — | — | — | — | — | — | 3 | — |
 | data | none | — | — | — | — | — | — | — | — | — |
 | data | within | — | — | — | — | — | — | — | 8 | — |
-| data | at | 1 | — | — | 4 | — | — | 5 | 3 | 1 |
+| data | at | 1 | — | — | 5 | — | — | 5 | 4 | 1 |
 | data | past | 1 | — | — | 1 | — | — | 1 | 1 | 1 |
 | data | ? | — | 1 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
-| member | within | — | 1 | — | — | — | — | — | 1 | — |
-| member | at | — | — | — | 7 | — | 1 | 6 | 4 | 1 |
+| member | within | — | 1 | — | — | — | — | — | 2 | — |
+| member | at | — | — | — | 8 | — | 1 | 6 | 4 | 1 |
 | member | past | — | — | 2 | 1 | 1 | 1 | — | 1 | — |
 | member | ? | — | 4 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
@@ -68,8 +68,8 @@ the pool at all).
 | labels | 17 | — | — | — | — | 2 |
 | partition | 3 | — | — | — | 3 | 3 |
 | metadata | 2 | — | — | — | 10 | 0 |
-| data | — | 8 | 13 | 5 | 11 | 26 |
-| member | 3 | 2 | 17 | 3 | 6 | 25 |
+| data | — | 8 | 15 | 5 | 11 | 28 |
+| member | 3 | 2 | 18 | 3 | 6 | 26 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 6 | 1 | 8 | 7 |
-| control | 19 | — | — | — | — | 0 |
+| control | 20 | — | — | — | — | 0 |

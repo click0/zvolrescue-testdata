@@ -1,0 +1,92 @@
+{
+ "pool": "sat-debian12",
+ "image_tag": "sat-debian12-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "mirror",
+   "members": [
+    "t0-mirror-0",
+    "t0-mirror-1"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "kind": "raidz2",
+   "members": [
+    "t1-raidz2-0",
+    "t1-raidz2-1",
+    "t1-raidz2-2",
+    "t1-raidz2-3"
+   ],
+   "groups": [
+    {
+     "kind": "raidz2",
+     "nparity": 2,
+     "count": 4
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-mirror-0": {
+   "file": "mirror-0a.img",
+   "guid": "11429653246074095507",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t0-mirror-1": {
+   "file": "mirror-0b.img",
+   "guid": "3097230775636512045",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  },
+  "t1-raidz2-0": {
+   "file": "raidz2-0.img",
+   "guid": "234471623454789608",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 0
+  },
+  "t1-raidz2-1": {
+   "file": "raidz2-1.img",
+   "guid": "13851026926319699450",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 1
+  },
+  "t1-raidz2-2": {
+   "file": "raidz2-2.img",
+   "guid": "11302494735959221528",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 2
+  },
+  "t1-raidz2-3": {
+   "file": "raidz2-3.img",
+   "guid": "6542380031209777319",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz2",
+   "index": 3
+  }
+ }
+}

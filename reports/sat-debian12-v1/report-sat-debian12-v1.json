@@ -1,0 +1,411 @@
+[
+ {
+  "id": "control-sat-debian12",
+  "description": "Nothing damaged and nothing told, on a pool made on Debian 12 by the OpenZFS 2.1 it ships: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-debian12/vm/disk-8k": "ok",
+   "sat-debian12/vm/disk-16k": "ok",
+   "sat-debian12/enc/disk": "ok",
+   "sat-debian12/vm/disk-zstd": "ok",
+   "sat-debian12/vm/disk-gang": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-debian12": "ok",
+    "sat-debian12/enc": "ok",
+    "sat-debian12/enc@s0": "ok",
+    "sat-debian12/enc@s1": "ok",
+    "sat-debian12/enc@s2": "ok",
+    "sat-debian12/enc@s3": "ok",
+    "sat-debian12/fs": "ok",
+    "sat-debian12/fs@s0": "ok",
+    "sat-debian12/fs@s1": "ok",
+    "sat-debian12/fs@s2": "ok",
+    "sat-debian12/fs@s3": "ok",
+    "sat-debian12/vm": "ok",
+    "sat-debian12/vm@s0": "ok",
+    "sat-debian12/vm@s1": "ok",
+    "sat-debian12/vm@s2": "ok",
+    "sat-debian12/vm@s3": "ok",
+    "sat-debian12@s0": "ok",
+    "sat-debian12@s1": "ok",
+    "sat-debian12@s2": "ok",
+    "sat-debian12@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 458": "ok",
+    "txg 458 features": "ok",
+    "txg 447": "ok",
+    "txg 447 features": "ok",
+    "txg 446": "ok",
+    "txg 446 features": "ok",
+    "txg 443": "ok",
+    "txg 443 features": "ok",
+    "txg 436": "ok",
+    "txg 436 features": "ok",
+    "txg 428": "ok",
+    "txg 428 features": "ok",
+    "txg 427": "ok",
+    "txg 427 features": "ok",
+    "txg 423": "ok",
+    "txg 423 features": "ok",
+    "txg 419": "ok",
+    "txg 419 features": "ok",
+    "txg 416": "ok",
+    "txg 416 features": "ok",
+    "txg 412": "ok",
+    "txg 412 features": "ok",
+    "txg 405": "ok",
+    "txg 405 features": "ok",
+    "txg 401": "ok",
+    "txg 401 features": "ok",
+    "txg 397": "ok",
+    "txg 397 features": "ok",
+    "txg 393": "ok",
+    "txg 393 features": "ok",
+    "txg 390": "ok",
+    "txg 390 features": "ok",
+    "txg 378": "ok",
+    "txg 378 features": "ok",
+    "txg 377": "ok",
+    "txg 377 features": "ok",
+    "txg 370": "ok",
+    "txg 370 features": "ok",
+    "txg 366": "ok",
+    "txg 366 features": "ok",
+    "txg 357": "ok",
+    "txg 357 features": "ok"
+   },
+   "txgs": [
+    357,
+    366,
+    370,
+    377,
+    378,
+    390,
+    393,
+    397,
+    401,
+    405,
+    412,
+    416,
+    419,
+    423,
+    427,
+    428,
+    436,
+    443,
+    446,
+    447,
+    458,
+    467
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-debian12/vm/disk-16k": "ok",
+    "sat-debian12/vm/disk-8k": "ok",
+    "sat-debian12/vm/disk-gang": "ok",
+    "sat-debian12/vm/disk-zstd": "ok"
+   },
+   "detail": {
+    "sat-debian12/vm/disk-16k": [
+     "c0049, born at txg 423"
+    ],
+    "sat-debian12/vm/disk-8k": [
+     "c0055, born at txg 419"
+    ],
+    "sat-debian12/vm/disk-gang": [
+     "c0044, born at txg 436"
+    ],
+    "sat-debian12/vm/disk-zstd": [
+     "c0043, born at txg 428"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 447": "ok",
+    "uberblock txg 467": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-debian12-v1"
+ },
+ {
+  "id": "data-sat-debian12-first-mirror-side",
+  "description": "The written space of the mirror's first member overwritten with garbage, on a pool made by OpenZFS 2.1",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-debian12/vm/disk-8k": "ok",
+   "sat-debian12/vm/disk-16k": "ok",
+   "sat-debian12/enc/disk": "ok",
+   "sat-debian12/vm/disk-zstd": "ok",
+   "sat-debian12/vm/disk-gang": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-debian12": "ok",
+    "sat-debian12/enc": "ok",
+    "sat-debian12/fs": "ok",
+    "sat-debian12/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    467
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 447": "ok",
+    "uberblock txg 467": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-debian12-v1"
+ },
+ {
+  "id": "data-sat-debian12-two-raidz2-members",
+  "description": "The written space of two raidz2 members overwritten with garbage at once, on a pool made by OpenZFS 2.1: two columns of every block there, the headers and the pieces of its gang blocks among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-debian12/vm/disk-8k": "ok",
+   "sat-debian12/vm/disk-16k": "ok",
+   "sat-debian12/enc/disk": "ok",
+   "sat-debian12/vm/disk-zstd": "ok",
+   "sat-debian12/vm/disk-gang": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-debian12": "ok",
+    "sat-debian12/enc": "ok",
+    "sat-debian12/fs": "ok",
+    "sat-debian12/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    467
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 447": "ok",
+    "uberblock txg 467": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-debian12-v1"
+ },
+ {
+  "id": "member-sat-debian12-one-of-each",
+  "description": "One half of the mirror and one member of the raidz2 absent, on a pool made by OpenZFS 2.1",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-debian12/vm/disk-8k": "ok",
+   "sat-debian12/vm/disk-16k": "ok",
+   "sat-debian12/enc/disk": "ok",
+   "sat-debian12/vm/disk-zstd": "ok",
+   "sat-debian12/vm/disk-gang": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-debian12": "ok",
+    "sat-debian12/enc": "ok",
+    "sat-debian12/fs": "ok",
+    "sat-debian12/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    467
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 447": "ok",
+    "uberblock txg 467": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-debian12-v1"
+ }
+]

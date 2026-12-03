@@ -1,0 +1,229 @@
+History for 'sat-debian12':
+2026-12-03.20:24:12 [txg:4] create pool version 5000; software version zfs-2.1.11-0-ge25f9131d-dist; uts sat 6.1.0-57-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.192-3 (2026-11-26) x86_64 [on sat]
+2026-12-03.20:24:12 [txg:4] set ashift=12 [on sat]
+2026-12-03.20:24:12 [txg:4] set autotrim=0 [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@async_destroy=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@empty_bpobj=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@lz4_compress=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@multi_vdev_crash_dump=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@spacemap_histogram=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@enabled_txg=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@hole_birth=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@extensible_dataset=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@embedded_data=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@bookmarks=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@filesystem_limits=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@large_blocks=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@large_dnode=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@sha512=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@skein=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@edonr=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@userobj_accounting=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@encryption=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@project_quota=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@device_removal=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@obsolete_counts=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@zpool_checkpoint=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@spacemap_v2=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@allocation_classes=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@resilver_defer=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@bookmark_v2=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@redaction_bookmarks=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@redacted_datasets=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@bookmark_written=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@log_spacemap=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@livelist=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@device_rebuild=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@zstd_compress=enabled [on sat]
+2026-12-03.20:24:12 [txg:4] set feature@draid=enabled [on sat]
+2026-12-03.20:24:12 [txg:5] set sat-debian12 (54) snapdev=1 [on sat]
+2026-12-03.20:24:12 [txg:6] set sat-debian12 (54) compression=15 [on sat]
+2026-12-03.20:24:12 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-debian12 mirror /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0b.img raidz2 /var/tmp/sat/members/raidz2-0.img /var/tmp/sat/members/raidz2-1.img /var/tmp/sat/members/raidz2-2.img /var/tmp/sat/members/raidz2-3.img [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:8] create sat-debian12/vm (153)   [on sat]
+2026-12-03.20:24:12 (26ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create sat-debian12/vm [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:10] create sat-debian12/vm/disk-8k (162)   [on sat]
+2026-12-03.20:24:12 [txg:12] set sat-debian12/vm/disk-8k (162) checksum=7 [on sat]
+2026-12-03.20:24:12 [txg:12] set sat-debian12/vm/disk-8k (162) compression=15 [on sat]
+2026-12-03.20:24:12 (40ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 8192
+            checksum: 7
+            compression: 15
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-debian12/vm/disk-8k [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:13] create sat-debian12/vm/disk-16k (169)   [on sat]
+2026-12-03.20:24:12 [txg:15] set sat-debian12/vm/disk-16k (169) checksum=8 [on sat]
+2026-12-03.20:24:12 [txg:15] set sat-debian12/vm/disk-16k (169) compression=2 [on sat]
+2026-12-03.20:24:12 (38ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 8
+            compression: 2
+            volblocksize: 16384
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-debian12/vm/disk-16k [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:16] create sat-debian12/fs (79)   [on sat]
+2026-12-03.20:24:12 (19ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create sat-debian12/fs [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:17] create sat-debian12/enc (176)   [on sat]
+2026-12-03.20:24:12 [txg:18] set sat-debian12/enc (176) keylocation=file:///var/tmp/sat/oracle/keys/raw.key [on sat]
+2026-12-03.20:24:12 (32ms) ioctl create
+    input:
+        type: 2
+        props:
+            encryption: 8
+            keyformat: 1
+            keylocation: 'file:///var/tmp/sat/oracle/keys/raw.key'
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create -o encryption=aes-256-gcm -o keyformat=raw -o keylocation=file:///var/tmp/sat/oracle/keys/raw.key sat-debian12/enc [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:19] create sat-debian12/enc/disk (88)   [on sat]
+2026-12-03.20:24:12 [txg:21] set sat-debian12/enc/disk (88) checksum=8 [on sat]
+2026-12-03.20:24:12 [txg:21] set sat-debian12/enc/disk (88) compression=2 [on sat]
+2026-12-03.20:24:12 (43ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 8
+            compression: 2
+            volblocksize: 16384
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-debian12/enc/disk [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 [txg:22] create sat-debian12/vm/disk-zstd (184)   [on sat]
+2026-12-03.20:24:12 [txg:25] set sat-debian12/vm/disk-zstd (184) checksum=7 [on sat]
+2026-12-03.20:24:12 [txg:25] set sat-debian12/vm/disk-zstd (184) compression=16 [on sat]
+2026-12-03.20:24:12 (51ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 8192
+            checksum: 7
+            compression: 16
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:12 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=zstd sat-debian12/vm/disk-zstd [user 0 (root) on sat:linux]
+2026-12-03.20:24:13 [txg:26] create sat-debian12/vm/disk-gang (191)   [on sat]
+2026-12-03.20:24:13 [txg:28] set sat-debian12/vm/disk-gang (191) checksum=7 [on sat]
+2026-12-03.20:24:13 [txg:28] set sat-debian12/vm/disk-gang (191) compression=2 [on sat]
+2026-12-03.20:24:13 (34ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 2
+            volblocksize: 16384
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:13 zfs create -s -V 24M -b 16K -o checksum=fletcher4 -o compression=off sat-debian12/vm/disk-gang [user 0 (root) on sat:linux]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12@s0 (222)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/enc@s0 (224)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/enc/disk@s0 (226)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/fs@s0 (228)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/vm@s0 (230)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/vm/disk-gang@s0 (232)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/vm/disk-8k@s0 (234)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/vm/disk-16k@s0 (236)   [on sat]
+2026-12-03.20:24:16 [txg:152] snapshot sat-debian12/vm/disk-zstd@s0 (238)   [on sat]
+2026-12-03.20:24:16 (38ms) ioctl snapshot
+    input:
+        snaps:
+            sat-debian12@s0
+            sat-debian12/enc@s0
+            sat-debian12/enc/disk@s0
+            sat-debian12/fs@s0
+            sat-debian12/vm@s0
+            sat-debian12/vm/disk-gang@s0
+            sat-debian12/vm/disk-8k@s0
+            sat-debian12/vm/disk-16k@s0
+            sat-debian12/vm/disk-zstd@s0
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:16 zfs snapshot -r sat-debian12@s0 [user 0 (root) on sat:linux]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12@s1 (252)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/enc@s1 (254)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/enc/disk@s1 (384)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/fs@s1 (386)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/vm@s1 (388)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/vm/disk-gang@s1 (390)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/vm/disk-8k@s1 (392)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/vm/disk-16k@s1 (394)   [on sat]
+2026-12-03.20:24:18 [txg:253] snapshot sat-debian12/vm/disk-zstd@s1 (396)   [on sat]
+2026-12-03.20:24:18 (39ms) ioctl snapshot
+    input:
+        snaps:
+            sat-debian12@s1
+            sat-debian12/enc@s1
+            sat-debian12/enc/disk@s1
+            sat-debian12/fs@s1
+            sat-debian12/vm@s1
+            sat-debian12/vm/disk-gang@s1
+            sat-debian12/vm/disk-8k@s1
+            sat-debian12/vm/disk-16k@s1
+            sat-debian12/vm/disk-zstd@s1
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:18 zfs snapshot -r sat-debian12@s1 [user 0 (root) on sat:linux]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12@s2 (416)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/enc@s2 (418)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/enc/disk@s2 (420)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/fs@s2 (422)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/vm@s2 (424)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/vm/disk-gang@s2 (426)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/vm/disk-8k@s2 (428)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/vm/disk-16k@s2 (430)   [on sat]
+2026-12-03.20:24:20 [txg:350] snapshot sat-debian12/vm/disk-zstd@s2 (432)   [on sat]
+2026-12-03.20:24:20 (43ms) ioctl snapshot
+    input:
+        snaps:
+            sat-debian12@s2
+            sat-debian12/enc@s2
+            sat-debian12/enc/disk@s2
+            sat-debian12/fs@s2
+            sat-debian12/vm@s2
+            sat-debian12/vm/disk-gang@s2
+            sat-debian12/vm/disk-8k@s2
+            sat-debian12/vm/disk-16k@s2
+            sat-debian12/vm/disk-zstd@s2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:20 zfs snapshot -r sat-debian12@s2 [user 0 (root) on sat:linux]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12@s3 (450)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/enc@s3 (452)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/enc/disk@s3 (454)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/fs@s3 (456)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/vm@s3 (458)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/vm/disk-gang@s3 (460)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/vm/disk-8k@s3 (462)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/vm/disk-16k@s3 (464)   [on sat]
+2026-12-03.20:24:22 [txg:446] snapshot sat-debian12/vm/disk-zstd@s3 (466)   [on sat]
+2026-12-03.20:24:22 (40ms) ioctl snapshot
+    input:
+        snaps:
+            sat-debian12@s3
+            sat-debian12/enc@s3
+            sat-debian12/enc/disk@s3
+            sat-debian12/fs@s3
+            sat-debian12/vm@s3
+            sat-debian12/vm/disk-gang@s3
+            sat-debian12/vm/disk-8k@s3
+            sat-debian12/vm/disk-16k@s3
+            sat-debian12/vm/disk-zstd@s3
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-03.20:24:22 zfs snapshot -r sat-debian12@s3 [user 0 (root) on sat:linux]
+2026-12-03.20:24:28 zpool export sat-debian12 [user 0 (root) on sat:linux]
+

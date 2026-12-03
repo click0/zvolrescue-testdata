@@ -1,0 +1,73 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 6.1.0-57-cloud-amd64 x86_64
+openzfs: zfs-2.1.11-1+deb12u1 zfs-kmod-2.1.11-1+deb12u1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-debian12
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-debian12
+ state: ONLINE
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-debian12                            ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	  raidz2-1                              ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-0.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-1.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-2.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz2-3.img   ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                          MOUNTED  MOUNTPOINT                              USED     REFER
+sat-debian12                  no       /var/tmp/sat/altroot/sat-debian12      94.1M      128K
+sat-debian12@s0               -        -                                         0B      128K
+sat-debian12@s1               -        -                                         0B      128K
+sat-debian12@s2               -        -                                         0B      128K
+sat-debian12@s3               -        -                                         0B      128K
+sat-debian12/enc              no       /var/tmp/sat/altroot/sat-debian12/enc  21.2M      224K
+sat-debian12/enc@s0           -        -                                         0B      224K
+sat-debian12/enc@s1           -        -                                         0B      224K
+sat-debian12/enc@s2           -        -                                         0B      224K
+sat-debian12/enc@s3           -        -                                         0B      224K
+sat-debian12/enc/disk         -        -                                      21.0M     17.2M
+sat-debian12/enc/disk@s0      -        -                                      1.28M     17.3M
+sat-debian12/enc/disk@s1      -        -                                       216K     17.2M
+sat-debian12/enc/disk@s2      -        -                                       216K     17.2M
+sat-debian12/enc/disk@s3      -        -                                         0B     17.2M
+sat-debian12/fs               no       /var/tmp/sat/altroot/sat-debian12/fs   1.47M     1.19M
+sat-debian12/fs@s0            -        -                                      98.1K     1.13M
+sat-debian12/fs@s1            -        -                                      98.1K     1.15M
+sat-debian12/fs@s2            -        -                                      88.3K     1.17M
+sat-debian12/fs@s3            -        -                                         0B     1.19M
+sat-debian12/vm               no       /var/tmp/sat/altroot/sat-debian12/vm   69.8M      118K
+sat-debian12/vm@s0            -        -                                         0B      118K
+sat-debian12/vm@s1            -        -                                         0B      118K
+sat-debian12/vm@s2            -        -                                         0B      118K
+sat-debian12/vm@s3            -        -                                         0B      118K
+sat-debian12/vm/disk-16k      -        -                                      20.7M     17.1M
+sat-debian12/vm/disk-16k@s0   -        -                                      1.21M     17.0M
+sat-debian12/vm/disk-16k@s1   -        -                                       159K     17.1M
+sat-debian12/vm/disk-16k@s2   -        -                                       159K     17.1M
+sat-debian12/vm/disk-16k@s3   -        -                                         0B     17.1M
+sat-debian12/vm/disk-8k       -        -                                      13.8M     11.1M
+sat-debian12/vm/disk-8k@s0    -        -                                       934K     10.9M
+sat-debian12/vm/disk-8k@s1    -        -                                       240K     11.0M
+sat-debian12/vm/disk-8k@s2    -        -                                       230K     11.0M
+sat-debian12/vm/disk-8k@s3    -        -                                         0B     11.1M
+sat-debian12/vm/disk-gang     -        -                                      21.7M     18.0M
+sat-debian12/vm/disk-gang@s0  -        -                                      1.24M     17.9M
+sat-debian12/vm/disk-gang@s1  -        -                                       159K     17.9M
+sat-debian12/vm/disk-gang@s2  -        -                                       159K     17.9M
+sat-debian12/vm/disk-gang@s3  -        -                                         0B     18.0M
+sat-debian12/vm/disk-zstd     -        -                                      13.5M     10.7M
+sat-debian12/vm/disk-zstd@s0  -        -                                       878K     10.9M
+sat-debian12/vm/disk-zstd@s1  -        -                                       250K     10.9M
+sat-debian12/vm/disk-zstd@s2  -        -                                       250K     10.7M
+sat-debian12/vm/disk-zstd@s3  -        -                                         0B     10.7M
+members: unchanged after the export (their sums against members.sha256)
