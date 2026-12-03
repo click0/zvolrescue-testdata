@@ -16,7 +16,13 @@ member = "t1-draid2-3"
 pattern = "missing"
 
 [expect]
-# Past a draid2's two for every group with a column on each of them,
-# and every volume has such groups.
-outcome = "refused"
+# One more than a draid2's two, and not every group is lost for it. A
+# row lays its six columns over six of the seven children, the seventh
+# holding that row's spare slice; the groups of four are the six less
+# one pair of them, by turns. Where one of the three absent children
+# holds the row's spare slice, or each of the three pairs has lost one,
+# no group has lost three — and the map that says which it is changes
+# every 16 MiB down the children, so that a pool this small lives under
+# a few of them. Lost blocks, said to be lost, or all of it read.
+outcome = ["recovered", "refused"]
 volumes = "all"

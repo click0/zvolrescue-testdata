@@ -1,0 +1,33 @@
+id = "member-sat-parity-draid-five-gone"
+image = "sat-parity"
+description = "Five whole children of the dRAID absent, two left"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-3"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-4"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-6"
+pattern = "missing"
+
+[expect]
+# Two children left. A group of four is whole enough only with both of
+# them among its four; a row's groups are its six columns less one pair
+# of them, by turns, and of those three at least one has not both —
+# under every map, a third of the groups or more have lost three
+# columns or four. Every volume has blocks in such groups.
+outcome = "refused"
+volumes = "all"
