@@ -1,6 +1,6 @@
 id = "member-sat-parity-draid-three-gone"
 image = "sat-parity"
-description = "Three whole children of the dRAID absent"
+description = "Three whole children of the dRAID absent, one of them the disk being replaced"
 classes = ["member"]
 
 [[damage]]
@@ -12,7 +12,7 @@ member = "t1-draid2-1"
 pattern = "missing"
 
 [[damage]]
-member = "t1-draid2-3"
+member = "t1-draid2-5"
 pattern = "missing"
 
 [expect]

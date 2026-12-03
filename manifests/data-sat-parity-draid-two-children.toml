@@ -1,22 +1,23 @@
 id = "data-sat-parity-draid-two-children"
 image = "sat-parity"
-description = "The written space of two dRAID children overwritten with garbage at once: their own columns, and the slices of the distributed spare that lie on them"
+description = "The written space of two dRAID children overwritten with garbage at once, one of them the disk being replaced: a data column and a parity column that read and are not the block's"
 classes = ["data"]
 
 [[damage]]
-member = "t1-draid2-3"
+member = "t1-draid2-1"
 range = "data:0%.."
 pattern = "random"
 
 [[damage]]
-member = "t1-draid2-6"
+member = "t1-draid2-5"
 range = "data:0%.."
 pattern = "random"
 
 [expect]
 # Two children of a draid2: at its parity, by the arithmetic of
 # `member-sat-parity-draid-two-gone` — here the columns read and are
-# not the block's, and the checksum has to say which.
+# not the block's, the checksum has to say which, and the slot beside
+# them has a stale disk and a spare to choose between first.
 outcome = "recovered"
 volumes = "all"
 files = "recovered"

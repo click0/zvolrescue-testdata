@@ -4,7 +4,7 @@ description = "The dRAID child that was taken offline absent: its slot has only 
 classes = ["member"]
 
 [[damage]]
-member = "t1-draid2-2"
+member = "t1-draid2-6"
 pattern = "missing"
 
 [expect]
