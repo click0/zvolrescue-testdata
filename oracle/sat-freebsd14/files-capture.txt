@@ -1,0 +1,50 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    FreeBSD 14.5-RELEASE amd64
+openzfs: zfs-2.2.9-FreeBSD_g079ba86d7 zfs-kmod-2.2.9-FreeBSD_g079ba86d7 
+import:  zpool import -d /dev/gpt -o readonly=on -o cachefile=none -R ALTROOT -N sat-freebsd14
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro, its snapshots under .zfs/snapshot
+xattrs:  not read (no listxattr here)
+
+  pool: sat-freebsd14
+ state: ONLINE
+config:
+
+	NAME           STATE     READ WRITE CKSUM
+	sat-freebsd14  ONLINE       0     0     0
+	  raidz1-0     ONLINE       0     0     0
+	    gpt/fbsd0  ONLINE       0     0     0
+	    gpt/fbsd1  ONLINE       0     0     0
+	    gpt/fbsd2  ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                          MOUNTED  MOUNTPOINT                              USED  REFER
+sat-freebsd14                 no       /var/tmp/sat/altroot/sat-freebsd14     36.0M   128K
+sat-freebsd14@s0              -        -                                         0B   128K
+sat-freebsd14@s1              -        -                                         0B   128K
+sat-freebsd14@s2              -        -                                         0B   128K
+sat-freebsd14@s3              -        -                                         0B   128K
+sat-freebsd14/fs              no       /var/tmp/sat/altroot/sat-freebsd14/fs  1.47M  1.15M
+sat-freebsd14/fs@s0           -        -                                       117K  1.09M
+sat-freebsd14/fs@s1           -        -                                      95.9K  1.11M
+sat-freebsd14/fs@s2           -        -                                      95.9K  1.13M
+sat-freebsd14/fs@s3           -        -                                         0B  1.15M
+sat-freebsd14/vm              no       /var/tmp/sat/altroot/sat-freebsd14/vm  33.4M   128K
+sat-freebsd14/vm@s0           -        -                                         0B   128K
+sat-freebsd14/vm@s1           -        -                                         0B   128K
+sat-freebsd14/vm@s2           -        -                                         0B   128K
+sat-freebsd14/vm@s3           -        -                                         0B   128K
+sat-freebsd14/vm/disk-16k     -        -                                      19.6M  16.2M
+sat-freebsd14/vm/disk-16k@s0  -        -                                      1.17M  16.2M
+sat-freebsd14/vm/disk-16k@s1  -        -                                       170K  16.2M
+sat-freebsd14/vm/disk-16k@s2  -        -                                       170K  16.2M
+sat-freebsd14/vm/disk-16k@s3  -        -                                         0B  16.2M
+sat-freebsd14/vm/disk-8k      -        -                                      13.6M  10.9M
+sat-freebsd14/vm/disk-8k@s0   -        -                                       927K  10.9M
+sat-freebsd14/vm/disk-8k@s1   -        -                                       245K  10.9M
+sat-freebsd14/vm/disk-8k@s2   -        -                                       245K  10.9M
+sat-freebsd14/vm/disk-8k@s3   -        -                                         0B  10.9M
+members: unchanged after the export (their sums against members.sha256)

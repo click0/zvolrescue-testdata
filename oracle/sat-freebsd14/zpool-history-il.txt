@@ -1,0 +1,152 @@
+History for 'sat-freebsd14':
+2026-12-03.20:08:08 [txg:4] create pool version 5000; software version zfs-2.2.9-0-g079ba86d7; uts freebsd 14.5-RELEASE 1405000 amd64 [on freebsd]
+2026-12-03.20:08:08 [txg:4] set ashift=12 [on freebsd]
+2026-12-03.20:08:08 [txg:4] set autotrim=0 [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@async_destroy=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@empty_bpobj=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@lz4_compress=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@multi_vdev_crash_dump=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@spacemap_histogram=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@enabled_txg=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@hole_birth=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@extensible_dataset=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@embedded_data=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@bookmarks=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@filesystem_limits=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@large_blocks=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@large_dnode=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@sha512=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@skein=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@edonr=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@userobj_accounting=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@encryption=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@project_quota=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@device_removal=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@obsolete_counts=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@zpool_checkpoint=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@spacemap_v2=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@allocation_classes=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@resilver_defer=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@bookmark_v2=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@redaction_bookmarks=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@redacted_datasets=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@bookmark_written=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@log_spacemap=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@livelist=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@device_rebuild=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@zstd_compress=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@draid=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@zilsaxattr=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@head_errlog=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@blake3=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@block_cloning=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:4] set feature@vdev_zaps_v2=enabled [on freebsd]
+2026-12-03.20:08:08 [txg:5] set sat-freebsd14 (54) snapdev=1 [on freebsd]
+2026-12-03.20:08:08 [txg:6] set sat-freebsd14 (54) compression=15 [on freebsd]
+2026-12-03.20:08:08 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-freebsd14 raidz1 gpt/fbsd0 gpt/fbsd1 gpt/fbsd2 [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 [txg:8] create sat-freebsd14/vm (69)   [on freebsd]
+2026-12-03.20:08:08 (67ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 zfs create sat-freebsd14/vm [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 [txg:10] create sat-freebsd14/vm/disk-8k (77)   [on freebsd]
+2026-12-03.20:08:08 [txg:11] set sat-freebsd14/vm/disk-8k (77) checksum=7 [on freebsd]
+2026-12-03.20:08:08 [txg:11] set sat-freebsd14/vm/disk-8k (77) compression=15 [on freebsd]
+2026-12-03.20:08:08 (70ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-freebsd14/vm/disk-8k [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 [txg:12] create sat-freebsd14/vm/disk-16k (139)   [on freebsd]
+2026-12-03.20:08:08 [txg:13] set sat-freebsd14/vm/disk-16k (139) checksum=8 [on freebsd]
+2026-12-03.20:08:08 [txg:13] set sat-freebsd14/vm/disk-16k (139) compression=2 [on freebsd]
+2026-12-03.20:08:08 (61ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-freebsd14/vm/disk-16k [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 [txg:14] create sat-freebsd14/fs (387)   [on freebsd]
+2026-12-03.20:08:08 (36ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:08 zfs create sat-freebsd14/fs [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:11 [txg:72] snapshot sat-freebsd14@s0 (150)   [on freebsd]
+2026-12-03.20:08:11 [txg:72] snapshot sat-freebsd14/fs@s0 (152)   [on freebsd]
+2026-12-03.20:08:11 [txg:72] snapshot sat-freebsd14/vm@s0 (154)   [on freebsd]
+2026-12-03.20:08:11 [txg:72] snapshot sat-freebsd14/vm/disk-8k@s0 (156)   [on freebsd]
+2026-12-03.20:08:11 [txg:72] snapshot sat-freebsd14/vm/disk-16k@s0 (158)   [on freebsd]
+2026-12-03.20:08:11 (41ms) ioctl snapshot
+    input:
+        snaps:
+            sat-freebsd14@s0
+            sat-freebsd14/fs@s0
+            sat-freebsd14/vm@s0
+            sat-freebsd14/vm/disk-8k@s0
+            sat-freebsd14/vm/disk-16k@s0
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:11 zfs snapshot -r sat-freebsd14@s0 [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:12 [txg:123] snapshot sat-freebsd14@s1 (400)   [on freebsd]
+2026-12-03.20:08:12 [txg:123] snapshot sat-freebsd14/fs@s1 (402)   [on freebsd]
+2026-12-03.20:08:12 [txg:123] snapshot sat-freebsd14/vm@s1 (404)   [on freebsd]
+2026-12-03.20:08:12 [txg:123] snapshot sat-freebsd14/vm/disk-8k@s1 (406)   [on freebsd]
+2026-12-03.20:08:12 [txg:123] snapshot sat-freebsd14/vm/disk-16k@s1 (408)   [on freebsd]
+2026-12-03.20:08:12 (37ms) ioctl snapshot
+    input:
+        snaps:
+            sat-freebsd14@s1
+            sat-freebsd14/fs@s1
+            sat-freebsd14/vm@s1
+            sat-freebsd14/vm/disk-8k@s1
+            sat-freebsd14/vm/disk-16k@s1
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:12 zfs snapshot -r sat-freebsd14@s1 [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:13 [txg:174] snapshot sat-freebsd14@s2 (93)   [on freebsd]
+2026-12-03.20:08:13 [txg:174] snapshot sat-freebsd14/fs@s2 (95)   [on freebsd]
+2026-12-03.20:08:13 [txg:174] snapshot sat-freebsd14/vm@s2 (97)   [on freebsd]
+2026-12-03.20:08:13 [txg:174] snapshot sat-freebsd14/vm/disk-8k@s2 (99)   [on freebsd]
+2026-12-03.20:08:13 [txg:174] snapshot sat-freebsd14/vm/disk-16k@s2 (101)   [on freebsd]
+2026-12-03.20:08:13 (40ms) ioctl snapshot
+    input:
+        snaps:
+            sat-freebsd14@s2
+            sat-freebsd14/fs@s2
+            sat-freebsd14/vm@s2
+            sat-freebsd14/vm/disk-8k@s2
+            sat-freebsd14/vm/disk-16k@s2
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:13 zfs snapshot -r sat-freebsd14@s2 [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:15 [txg:225] snapshot sat-freebsd14@s3 (418)   [on freebsd]
+2026-12-03.20:08:15 [txg:225] snapshot sat-freebsd14/fs@s3 (420)   [on freebsd]
+2026-12-03.20:08:15 [txg:225] snapshot sat-freebsd14/vm@s3 (422)   [on freebsd]
+2026-12-03.20:08:15 [txg:225] snapshot sat-freebsd14/vm/disk-8k@s3 (424)   [on freebsd]
+2026-12-03.20:08:15 [txg:225] snapshot sat-freebsd14/vm/disk-16k@s3 (426)   [on freebsd]
+2026-12-03.20:08:15 (37ms) ioctl snapshot
+    input:
+        snaps:
+            sat-freebsd14@s3
+            sat-freebsd14/fs@s3
+            sat-freebsd14/vm@s3
+            sat-freebsd14/vm/disk-8k@s3
+            sat-freebsd14/vm/disk-16k@s3
+        props:
+ [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:15 zfs snapshot -r sat-freebsd14@s3 [user 0 (root) on freebsd:freebsd]
+2026-12-03.20:08:22 zpool export sat-freebsd14 [user 0 (root) on freebsd:freebsd]
+

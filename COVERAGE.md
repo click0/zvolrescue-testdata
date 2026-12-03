@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-147 manifests; not counted, their pool having no oracle here: control-sat-debian12, control-sat-freebsd14, data-sat-debian12-first-mirror-side, data-sat-debian12-two-raidz2-members, data-sat-freebsd14-one-member, member-sat-debian12-one-of-each, member-sat-freebsd14-missing-one, partition-sat-freebsd14-gpt-zeroed.
+151 manifests; not counted, their pool having no oracle here: control-sat-debian12, data-sat-debian12-first-mirror-side, data-sat-debian12-two-raidz2-members, member-sat-debian12-one-of-each.
 
 ## Top-level vdevs, by class and position
 
@@ -26,19 +26,19 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | labels | at | — | — | — | — | — | — | — | — | — |
 | labels | past | — | — | — | — | — | — | — | — | — |
 | labels | ? | — | — | — | — | — | — | — | — | — |
-| partition | none | — | — | — | — | — | — | 1 | 1 | — |
+| partition | none | — | — | — | — | — | — | 2 | 1 | — |
 | partition | within | — | — | — | — | — | — | — | — | — |
 | partition | at | — | — | — | — | — | — | — | — | — |
 | partition | past | — | — | — | — | — | — | — | — | — |
 | partition | ? | — | — | — | — | — | — | — | 3 | — |
 | data | none | — | — | — | — | — | — | — | — | — |
 | data | within | — | — | — | — | — | — | — | 8 | — |
-| data | at | 1 | — | — | 4 | — | — | 4 | 3 | 1 |
+| data | at | 1 | — | — | 4 | — | — | 5 | 3 | 1 |
 | data | past | 1 | — | — | 1 | — | — | 1 | 1 | 1 |
 | data | ? | — | 1 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
 | member | within | — | 2 | — | — | — | — | — | 1 | — |
-| member | at | — | — | — | 7 | — | 1 | 5 | 4 | 1 |
+| member | at | — | — | — | 7 | — | 1 | 6 | 4 | 1 |
 | member | past | — | — | 2 | 1 | 1 | 1 | — | 1 | — |
 | member | ? | — | 3 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
@@ -66,10 +66,10 @@ the pool at all).
 | Class | none | within | at | past | ? | outcome decided |
 |---|---|---|---|---|---|---|
 | labels | 17 | — | — | — | — | 2 |
-| partition | 2 | — | — | — | 3 | 2 |
+| partition | 3 | — | — | — | 3 | 3 |
 | metadata | 2 | — | — | — | 10 | 0 |
-| data | — | 8 | 12 | 5 | 11 | 25 |
-| member | 3 | 3 | 16 | 3 | 5 | 25 |
+| data | — | 8 | 13 | 5 | 11 | 26 |
+| member | 3 | 3 | 17 | 3 | 5 | 26 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 6 | 1 | 8 | 7 |
-| control | 18 | — | — | — | — | 0 |
+| control | 19 | — | — | — | — | 0 |

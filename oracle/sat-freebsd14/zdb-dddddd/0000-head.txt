@@ -1,0 +1,1513 @@
+
+Metaslabs:
+	vdev          0      ms_unflushed_phys object 260
+	metaslabs    14   offset                spacemap          free        
+	---------------   -------------------   ---------------   ------------
+	metaslab      0   offset            0   spacemap    268   free    35.8M
+space map object 268:
+  smp_length = 0x308
+  smp_alloc = 0x1c30000
+	    [     0] ALLOC: txg 5 pass 1
+	    [     1]    A  range: 0000000000-0000008000  size: 008000 vdev: 16777216 words: 1
+	    [     2]    A  range: 000000a000-0000010000  size: 006000 vdev: 16777216 words: 1
+	    [     3] ALLOC: txg 15 pass 1
+	    [     4]    A  range: 0000010000-0000014000  size: 004000 vdev: 16777216 words: 1
+	    [     5]    A  range: 000001e000-0000022000  size: 004000 vdev: 16777216 words: 1
+	    [     6]    A  range: 0000024000-0000046000  size: 022000 vdev: 16777216 words: 1
+	    [     7] FREE: txg 15 pass 1
+	    [     8]    F  range: 0000004000-0000008000  size: 004000 vdev: 16777216 words: 1
+	    [     9]    F  range: 000000a000-000000c000  size: 002000 vdev: 16777216 words: 1
+	    [    10]    F  range: 000000e000-0000010000  size: 002000 vdev: 16777216 words: 1
+	    [    11] ALLOC: txg 43 pass 1
+	    [    12]    A  range: 0000004000-000000c000  size: 008000 vdev: 16777216 words: 1
+	    [    13]    A  range: 000000e000-0000010000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    A  range: 0000014000-000001e000  size: 00a000 vdev: 16777216 words: 1
+	    [    15]    A  range: 0000022000-0000024000  size: 002000 vdev: 16777216 words: 1
+	    [    16]    A  range: 0000046000-000004a000  size: 004000 vdev: 16777216 words: 1
+	    [    17]    A  range: 0000052000-0000054000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    A  range: 0000056000-0000058000  size: 002000 vdev: 16777216 words: 1
+	    [    19]    A  range: 00000b8000-0001858000  size: 17a0000 vdev: 16777216 words: 1
+	    [    20]    A  range: 0001876000-00018ac000  size: 036000 vdev: 16777216 words: 1
+	    [    21]    A  range: 00018ae000-00018d0000  size: 022000 vdev: 16777216 words: 1
+	    [    22]    A  range: 00018d2000-00018da000  size: 008000 vdev: 16777216 words: 1
+	    [    23]    A  range: 00018ea000-0001970000  size: 086000 vdev: 16777216 words: 1
+	    [    24]    A  range: 0001972000-000197c000  size: 00a000 vdev: 16777216 words: 1
+	    [    25] FREE: txg 43 pass 1
+	    [    26]    F  range: 0000026000-0000044000  size: 01e000 vdev: 16777216 words: 1
+	    [    27] ALLOC: txg 73 pass 1
+	    [    28]    A  range: 000197c000-00019dc000  size: 060000 vdev: 16777216 words: 1
+	    [    29]    A  range: 00019f8000-00019fa000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    A  range: 00019fc000-00019fe000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    A  range: 0001a0a000-0001a0e000  size: 004000 vdev: 16777216 words: 1
+	    [    32]    A  range: 0001a14000-0001a74000  size: 060000 vdev: 16777216 words: 1
+	    [    33]    A  range: 0001a90000-0001a92000  size: 002000 vdev: 16777216 words: 1
+	    [    34]    A  range: 0001a94000-0001a96000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    A  range: 0001a98000-0001a9a000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 0001aa2000-0001b32000  size: 090000 vdev: 16777216 words: 1
+	    [    37]    A  range: 0001b34000-0001b4c000  size: 018000 vdev: 16777216 words: 1
+	    [    38] FREE: txg 73 pass 1
+	    [    39]    F  range: 0000044000-0000046000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    F  range: 0000056000-0000058000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    F  range: 00004d8000-0000538000  size: 060000 vdev: 16777216 words: 1
+	    [    42]    F  range: 0000958000-00009b8000  size: 060000 vdev: 16777216 words: 1
+	    [    43]    F  range: 0000dd8000-0000e38000  size: 060000 vdev: 16777216 words: 1
+	    [    44]    F  range: 00018d4000-00018d8000  size: 004000 vdev: 16777216 words: 1
+	    [    45]    F  range: 000194a000-000196a000  size: 020000 vdev: 16777216 words: 1
+	    [    46]    F  range: 000196c000-0001970000  size: 004000 vdev: 16777216 words: 1
+	    [    47]    F  range: 0001972000-000197c000  size: 00a000 vdev: 16777216 words: 1
+	    [    48] ALLOC: txg 109 pass 1
+	    [    49]    A  range: 0001b52000-0001bb4000  size: 062000 vdev: 16777216 words: 1
+	    [    50]    A  range: 0001bd6000-0001bd8000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    A  range: 0001be0000-0001be2000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    A  range: 0001be8000-0001c4a000  size: 062000 vdev: 16777216 words: 1
+	    [    53]    A  range: 0001c68000-0001c74000  size: 00c000 vdev: 16777216 words: 1
+	    [    54]    A  range: 0001c76000-0001d00000  size: 08a000 vdev: 16777216 words: 1
+	    [    55] FREE: txg 109 pass 1
+	    [    56]    F  range: 00019f8000-00019fa000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    F  range: 0001a0a000-0001a0e000  size: 004000 vdev: 16777216 words: 1
+	    [    58]    F  range: 0001a90000-0001a92000  size: 002000 vdev: 16777216 words: 1
+	    [    59]    F  range: 0001aa2000-0001aa4000  size: 002000 vdev: 16777216 words: 1
+	    [    60]    F  range: 0001b36000-0001b3a000  size: 004000 vdev: 16777216 words: 1
+	    [    61] ALLOC: txg 141 pass 1
+	    [    62]    A  range: 0001d02000-0001d06000  size: 004000 vdev: 16777216 words: 1
+	    [    63]    A  range: 0001d10000-0001da0000  size: 090000 vdev: 16777216 words: 1
+	    [    64]    A  range: 0001da2000-0001e40000  size: 09e000 vdev: 16777216 words: 1
+	    [    65]    A  range: 0001e42000-0001e44000  size: 002000 vdev: 16777216 words: 1
+	    [    66] FREE: txg 141 pass 1
+	    [    67]    F  range: 0001b3c000-0001b40000  size: 004000 vdev: 16777216 words: 1
+	    [    68]    F  range: 0001b42000-0001b46000  size: 004000 vdev: 16777216 words: 1
+	    [    69]    F  range: 0001b48000-0001b4c000  size: 004000 vdev: 16777216 words: 1
+	    [    70]    F  range: 0001b52000-0001b54000  size: 002000 vdev: 16777216 words: 1
+	    [    71]    F  range: 0001bd6000-0001bd8000  size: 002000 vdev: 16777216 words: 1
+	    [    72]    F  range: 0001be0000-0001be2000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    F  range: 0001be8000-0001bea000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    F  range: 0001c68000-0001c6a000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 0001c6c000-0001c6e000  size: 002000 vdev: 16777216 words: 1
+	    [    76]    F  range: 0001c70000-0001c74000  size: 004000 vdev: 16777216 words: 1
+	    [    77]    F  range: 0001c76000-0001c82000  size: 00c000 vdev: 16777216 words: 1
+	    [    78]    F  range: 0001ce2000-0001d00000  size: 01e000 vdev: 16777216 words: 1
+	    [    79] ALLOC: txg 174 pass 1
+	    [    80]    A  range: 0001e4c000-0001eae000  size: 062000 vdev: 16777216 words: 1
+	    [    81]    A  range: 0001eca000-0001ecc000  size: 002000 vdev: 16777216 words: 1
+	    [    82]    A  range: 0001ee2000-0001f42000  size: 060000 vdev: 16777216 words: 1
+	    [    83]    A  range: 0001f62000-0001f64000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    A  range: 0001f6c000-0001ffe000  size: 092000 vdev: 16777216 words: 1
+	    [    85]    A  range: 0002000000-0002002000  size: 002000 vdev: 16777216 words: 1
+	    [    86] FREE: txg 174 pass 1
+	    [    87]    F  range: 0001d16000-0001d18000  size: 002000 vdev: 16777216 words: 1
+	    [    88]    F  range: 0001db0000-0001db8000  size: 008000 vdev: 16777216 words: 1
+	    [    89]    F  range: 0001e18000-0001e40000  size: 028000 vdev: 16777216 words: 1
+	    [    90]    F  range: 0001e42000-0001e44000  size: 002000 vdev: 16777216 words: 1
+	    [    91] FREE: txg 207 pass 1
+	    [    92]    F  range: 0001da4000-0001db0000  size: 00c000 vdev: 16777216 words: 1
+	    [    93]    F  range: 0001e4c000-0001e4e000  size: 002000 vdev: 16777216 words: 1
+	    [    94]    F  range: 0001eca000-0001ecc000  size: 002000 vdev: 16777216 words: 1
+	    [    95]    F  range: 0001f6c000-0001f6e000  size: 002000 vdev: 16777216 words: 1
+	    [    96]    F  range: 0001ff2000-0001ff4000  size: 002000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      1   offset      4000000   spacemap    267   free    44.3M
+space map object 267:
+  smp_length = 0x400
+  smp_alloc = 0x13ac000
+	    [     0] ALLOC: txg 6 pass 1
+	    [     1]    A  range: 0004000000-000400a000  size: 00a000 vdev: 16777216 words: 1
+	    [     2]    A  range: 0004010000-0004018000  size: 008000 vdev: 16777216 words: 1
+	    [     3] ALLOC: txg 16 pass 1
+	    [     4]    A  range: 0004026000-000402a000  size: 004000 vdev: 16777216 words: 1
+	    [     5]    A  range: 000402c000-0004032000  size: 006000 vdev: 16777216 words: 1
+	    [     6]    A  range: 0004034000-0004036000  size: 002000 vdev: 16777216 words: 1
+	    [     7]    A  range: 000404a000-000404c000  size: 002000 vdev: 16777216 words: 1
+	    [     8]    A  range: 000404e000-0004050000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 0004056000-000405c000  size: 006000 vdev: 16777216 words: 1
+	    [    10]    A  range: 0004060000-0005072000  size: 1012000 vdev: 16777216 words: 1
+	    [    11] FREE: txg 16 pass 1
+	    [    12]    F  range: 0004004000-000400a000  size: 006000 vdev: 16777216 words: 1
+	    [    13]    F  range: 0004010000-0004018000  size: 008000 vdev: 16777216 words: 1
+	    [    14] ALLOC: txg 47 pass 1
+	    [    15]    A  range: 0004004000-0004020000  size: 01c000 vdev: 16777216 words: 1
+	    [    16]    A  range: 0004032000-0004034000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    A  range: 0004036000-0004046000  size: 010000 vdev: 16777216 words: 1
+	    [    18]    A  range: 0005080000-00050a6000  size: 026000 vdev: 16777216 words: 1
+	    [    19]    A  range: 00050aa000-00050ea000  size: 040000 vdev: 16777216 words: 1
+	    [    20]    A  range: 00050fa000-00050fc000  size: 002000 vdev: 16777216 words: 1
+	    [    21]    A  range: 0005100000-0005146000  size: 046000 vdev: 16777216 words: 1
+	    [    22]    A  range: 0005148000-000514a000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 000514c000-0005154000  size: 008000 vdev: 16777216 words: 1
+	    [    24] FREE: txg 47 pass 1
+	    [    25]    F  range: 000402c000-000402e000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    F  range: 000404a000-000404c000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    F  range: 000404e000-0004050000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    F  range: 0004056000-0004058000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    F  range: 000405a000-000405c000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    F  range: 0004060000-00040a0000  size: 040000 vdev: 16777216 words: 1
+	    [    31]    F  range: 0004366000-00043a6000  size: 040000 vdev: 16777216 words: 1
+	    [    32]    F  range: 0005066000-0005072000  size: 00c000 vdev: 16777216 words: 1
+	    [    33] ALLOC: txg 79 pass 1
+	    [    34]    A  range: 0005158000-0005198000  size: 040000 vdev: 16777216 words: 1
+	    [    35]    A  range: 00051a8000-00051aa000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 00051ae000-00051f4000  size: 046000 vdev: 16777216 words: 1
+	    [    37]    A  range: 00051f8000-00051fc000  size: 004000 vdev: 16777216 words: 1
+	    [    38]    A  range: 0005200000-0005202000  size: 002000 vdev: 16777216 words: 1
+	    [    39]    A  range: 0005206000-000520a000  size: 004000 vdev: 16777216 words: 1
+	    [    40]    A  range: 000520c000-0005216000  size: 00a000 vdev: 16777216 words: 1
+	    [    41]    A  range: 0005218000-000521e000  size: 006000 vdev: 16777216 words: 1
+	    [    42] FREE: txg 79 pass 1
+	    [    43]    F  range: 0004666000-00046a6000  size: 040000 vdev: 16777216 words: 1
+	    [    44]    F  range: 0004966000-00049a6000  size: 040000 vdev: 16777216 words: 1
+	    [    45]    F  range: 0005080000-0005082000  size: 002000 vdev: 16777216 words: 1
+	    [    46]    F  range: 00050fa000-00050fc000  size: 002000 vdev: 16777216 words: 1
+	    [    47]    F  range: 0005140000-0005146000  size: 006000 vdev: 16777216 words: 1
+	    [    48]    F  range: 0005148000-000514a000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    F  range: 000514c000-0005154000  size: 008000 vdev: 16777216 words: 1
+	    [    50] ALLOC: txg 112 pass 1
+	    [    51]    A  range: 000521e000-000525e000  size: 040000 vdev: 16777216 words: 1
+	    [    52]    A  range: 0005270000-0005272000  size: 002000 vdev: 16777216 words: 1
+	    [    53]    A  range: 0005274000-00052b4000  size: 040000 vdev: 16777216 words: 1
+	    [    54]    A  range: 00052c2000-00052c4000  size: 002000 vdev: 16777216 words: 1
+	    [    55]    A  range: 00052ca000-0005312000  size: 048000 vdev: 16777216 words: 1
+	    [    56]    A  range: 0005316000-0005318000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    A  range: 000531a000-000531c000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    A  range: 000531e000-0005322000  size: 004000 vdev: 16777216 words: 1
+	    [    59] FREE: txg 112 pass 1
+	    [    60]    F  range: 00051a8000-00051aa000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    F  range: 00051f8000-00051fa000  size: 002000 vdev: 16777216 words: 1
+	    [    62]    F  range: 0005200000-0005202000  size: 002000 vdev: 16777216 words: 1
+	    [    63]    F  range: 0005206000-0005208000  size: 002000 vdev: 16777216 words: 1
+	    [    64]    F  range: 0005218000-000521e000  size: 006000 vdev: 16777216 words: 1
+	    [    65] ALLOC: txg 145 pass 1
+	    [    66]    A  range: 0005322000-0005368000  size: 046000 vdev: 16777216 words: 1
+	    [    67]    A  range: 000536c000-000536e000  size: 002000 vdev: 16777216 words: 1
+	    [    68]    A  range: 0005372000-0005376000  size: 004000 vdev: 16777216 words: 1
+	    [    69]    A  range: 000537a000-000537e000  size: 004000 vdev: 16777216 words: 1
+	    [    70]    A  range: 0005380000-0005388000  size: 008000 vdev: 16777216 words: 1
+	    [    71]    A  range: 000538e000-00053ce000  size: 040000 vdev: 16777216 words: 1
+	    [    72]    A  range: 00053d8000-00053e0000  size: 008000 vdev: 16777216 words: 1
+	    [    73]    A  range: 00053e4000-00053e6000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    A  range: 00053ea000-0005436000  size: 04c000 vdev: 16777216 words: 1
+	    [    75] FREE: txg 145 pass 1
+	    [    76]    F  range: 000520c000-000520e000  size: 002000 vdev: 16777216 words: 1
+	    [    77]    F  range: 0005210000-0005216000  size: 006000 vdev: 16777216 words: 1
+	    [    78]    F  range: 0005270000-0005272000  size: 002000 vdev: 16777216 words: 1
+	    [    79]    F  range: 00052c2000-00052c4000  size: 002000 vdev: 16777216 words: 1
+	    [    80]    F  range: 00052ca000-00052cc000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    F  range: 000530c000-0005312000  size: 006000 vdev: 16777216 words: 1
+	    [    82]    F  range: 0005316000-0005318000  size: 002000 vdev: 16777216 words: 1
+	    [    83]    F  range: 000531a000-000531c000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    F  range: 000531e000-0005322000  size: 004000 vdev: 16777216 words: 1
+	    [    85] ALLOC: txg 175 pass 1
+	    [    86]    A  range: 000543e000-0005440000  size: 002000 vdev: 16777216 words: 1
+	    [    87]    A  range: 0005444000-0005484000  size: 040000 vdev: 16777216 words: 1
+	    [    88]    A  range: 000548e000-0005490000  size: 002000 vdev: 16777216 words: 1
+	    [    89]    A  range: 000549c000-00054e2000  size: 046000 vdev: 16777216 words: 1
+	    [    90]    A  range: 00054e6000-00054ec000  size: 006000 vdev: 16777216 words: 1
+	    [    91]    A  range: 00054f0000-00054f4000  size: 004000 vdev: 16777216 words: 1
+	    [    92]    A  range: 00054f8000-0005506000  size: 00e000 vdev: 16777216 words: 1
+	    [    93] FREE: txg 175 pass 1
+	    [    94]    F  range: 0005372000-0005374000  size: 002000 vdev: 16777216 words: 1
+	    [    95]    F  range: 000537a000-000537e000  size: 004000 vdev: 16777216 words: 1
+	    [    96]    F  range: 0005380000-0005388000  size: 008000 vdev: 16777216 words: 1
+	    [    97]    F  range: 00053d8000-00053de000  size: 006000 vdev: 16777216 words: 1
+	    [    98]    F  range: 00053e4000-00053e6000  size: 002000 vdev: 16777216 words: 1
+	    [    99]    F  range: 00053ea000-00053ec000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    F  range: 000542c000-0005436000  size: 00a000 vdev: 16777216 words: 1
+	    [   101] ALLOC: txg 218 pass 1
+	    [   102]    A  range: 000550a000-000554a000  size: 040000 vdev: 16777216 words: 1
+	    [   103]    A  range: 000555a000-000555c000  size: 002000 vdev: 16777216 words: 1
+	    [   104]    A  range: 0005562000-00055a2000  size: 040000 vdev: 16777216 words: 1
+	    [   105]    A  range: 00055b4000-00055b6000  size: 002000 vdev: 16777216 words: 1
+	    [   106]    A  range: 00055ba000-00055fc000  size: 042000 vdev: 16777216 words: 1
+	    [   107]    A  range: 0005604000-0005606000  size: 002000 vdev: 16777216 words: 1
+	    [   108]    A  range: 0005608000-000560c000  size: 004000 vdev: 16777216 words: 1
+	    [   109]    A  range: 0005614000-000565e000  size: 04a000 vdev: 16777216 words: 1
+	    [   110] FREE: txg 218 pass 1
+	    [   111]    F  range: 000543e000-0005440000  size: 002000 vdev: 16777216 words: 1
+	    [   112]    F  range: 000548e000-0005490000  size: 002000 vdev: 16777216 words: 1
+	    [   113]    F  range: 00054e6000-00054e8000  size: 002000 vdev: 16777216 words: 1
+	    [   114]    F  range: 00054f0000-00054f2000  size: 002000 vdev: 16777216 words: 1
+	    [   115]    F  range: 00054f8000-00054fa000  size: 002000 vdev: 16777216 words: 1
+	    [   116]    F  range: 00054fc000-00054fe000  size: 002000 vdev: 16777216 words: 1
+	    [   117]    F  range: 0005504000-0005506000  size: 002000 vdev: 16777216 words: 1
+	    [   118] ALLOC: txg 254 pass 1
+	    [   119]    A  range: 000565e000-0005662000  size: 004000 vdev: 16777216 words: 1
+	    [   120]    A  range: 000566c000-0005676000  size: 00a000 vdev: 16777216 words: 1
+	    [   121]    A  range: 000567c000-0005682000  size: 006000 vdev: 16777216 words: 1
+	    [   122] FREE: txg 254 pass 1
+	    [   123]    F  range: 00054fa000-00054fc000  size: 002000 vdev: 16777216 words: 1
+	    [   124]    F  range: 00054fe000-0005504000  size: 006000 vdev: 16777216 words: 1
+	    [   125]    F  range: 000555a000-000555c000  size: 002000 vdev: 16777216 words: 1
+	    [   126]    F  range: 0005608000-000560c000  size: 004000 vdev: 16777216 words: 1
+	    [   127]    F  range: 000565a000-000565e000  size: 004000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      2   offset      8000000   spacemap    266   free    63.0M
+space map object 266:
+  smp_length = 0x2c8
+  smp_alloc = 0xf8000
+	    [     0] ALLOC: txg 7 pass 1
+	    [     1]    A  range: 0008000000-0008008000  size: 008000 vdev: 16777216 words: 1
+	    [     2]    A  range: 000800a000-0008014000  size: 00a000 vdev: 16777216 words: 1
+	    [     3] ALLOC: txg 20 pass 1
+	    [     4]    A  range: 000802c000-000804a000  size: 01e000 vdev: 16777216 words: 1
+	    [     5]    A  range: 000804c000-0008050000  size: 004000 vdev: 16777216 words: 1
+	    [     6]    A  range: 0008052000-0008058000  size: 006000 vdev: 16777216 words: 1
+	    [     7] FREE: txg 20 pass 1
+	    [     8]    F  range: 0008004000-0008008000  size: 004000 vdev: 16777216 words: 1
+	    [     9]    F  range: 000800a000-000800c000  size: 002000 vdev: 16777216 words: 1
+	    [    10]    F  range: 000800e000-0008014000  size: 006000 vdev: 16777216 words: 1
+	    [    11] ALLOC: txg 50 pass 1
+	    [    12]    A  range: 000807a000-000807c000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    A  range: 000807e000-0008082000  size: 004000 vdev: 16777216 words: 1
+	    [    14]    A  range: 00080b2000-00080b4000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    A  range: 00080bc000-00080ec000  size: 030000 vdev: 16777216 words: 1
+	    [    16]    A  range: 00080ee000-00080f4000  size: 006000 vdev: 16777216 words: 1
+	    [    17] FREE: txg 50 pass 1
+	    [    18]    F  range: 000802c000-0008044000  size: 018000 vdev: 16777216 words: 1
+	    [    19]    F  range: 000804c000-0008050000  size: 004000 vdev: 16777216 words: 1
+	    [    20]    F  range: 0008054000-0008058000  size: 004000 vdev: 16777216 words: 1
+	    [    21] ALLOC: txg 83 pass 1
+	    [    22]    A  range: 0008116000-0008118000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 000811c000-000811e000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    A  range: 0008126000-0008154000  size: 02e000 vdev: 16777216 words: 1
+	    [    25]    A  range: 0008156000-0008176000  size: 020000 vdev: 16777216 words: 1
+	    [    26] FREE: txg 83 pass 1
+	    [    27]    F  range: 0008044000-0008046000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    F  range: 000807e000-0008080000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    F  range: 00080bc000-00080ec000  size: 030000 vdev: 16777216 words: 1
+	    [    30]    F  range: 00080ee000-00080f4000  size: 006000 vdev: 16777216 words: 1
+	    [    31] ALLOC: txg 116 pass 1
+	    [    32]    A  range: 00081a2000-00081a4000  size: 002000 vdev: 16777216 words: 1
+	    [    33]    A  range: 00081aa000-00081ac000  size: 002000 vdev: 16777216 words: 1
+	    [    34]    A  range: 00081ce000-00081d0000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    A  range: 00081d8000-00081da000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 00081e0000-000820a000  size: 02a000 vdev: 16777216 words: 1
+	    [    37]    A  range: 000820c000-0008216000  size: 00a000 vdev: 16777216 words: 1
+	    [    38] FREE: txg 116 pass 1
+	    [    39]    F  range: 0008116000-0008118000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    F  range: 0008126000-0008128000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    F  range: 0008158000-000815c000  size: 004000 vdev: 16777216 words: 1
+	    [    42]    F  range: 000816e000-0008176000  size: 008000 vdev: 16777216 words: 1
+	    [    43] ALLOC: txg 149 pass 1
+	    [    44]    A  range: 0008216000-000823e000  size: 028000 vdev: 16777216 words: 1
+	    [    45]    A  range: 0008240000-000824e000  size: 00e000 vdev: 16777216 words: 1
+	    [    46]    A  range: 0008272000-000827e000  size: 00c000 vdev: 16777216 words: 1
+	    [    47]    A  range: 0008280000-00082aa000  size: 02a000 vdev: 16777216 words: 1
+	    [    48] FREE: txg 149 pass 1
+	    [    49]    F  range: 000815e000-0008162000  size: 004000 vdev: 16777216 words: 1
+	    [    50]    F  range: 0008164000-0008168000  size: 004000 vdev: 16777216 words: 1
+	    [    51]    F  range: 000816a000-000816e000  size: 004000 vdev: 16777216 words: 1
+	    [    52]    F  range: 00081a2000-00081a4000  size: 002000 vdev: 16777216 words: 1
+	    [    53]    F  range: 00081aa000-00081ac000  size: 002000 vdev: 16777216 words: 1
+	    [    54]    F  range: 00081d8000-00081da000  size: 002000 vdev: 16777216 words: 1
+	    [    55]    F  range: 00081e0000-0008202000  size: 022000 vdev: 16777216 words: 1
+	    [    56]    F  range: 0008204000-000820a000  size: 006000 vdev: 16777216 words: 1
+	    [    57]    F  range: 000820c000-000820e000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 0008214000-0008216000  size: 002000 vdev: 16777216 words: 1
+	    [    59] ALLOC: txg 181 pass 1
+	    [    60]    A  range: 00082e0000-00082e2000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    A  range: 00082ea000-000831c000  size: 032000 vdev: 16777216 words: 1
+	    [    62]    A  range: 000831e000-0008332000  size: 014000 vdev: 16777216 words: 1
+	    [    63] FREE: txg 181 pass 1
+	    [    64]    F  range: 0008242000-000824e000  size: 00c000 vdev: 16777216 words: 1
+	    [    65]    F  range: 0008272000-000827e000  size: 00c000 vdev: 16777216 words: 1
+	    [    66]    F  range: 0008280000-00082aa000  size: 02a000 vdev: 16777216 words: 1
+	    [    67] ALLOC: txg 222 pass 1
+	    [    68]    A  range: 0008338000-000833a000  size: 002000 vdev: 16777216 words: 1
+	    [    69]    A  range: 0008364000-0008366000  size: 002000 vdev: 16777216 words: 1
+	    [    70]    A  range: 000836c000-000836e000  size: 002000 vdev: 16777216 words: 1
+	    [    71]    A  range: 000838e000-0008390000  size: 002000 vdev: 16777216 words: 1
+	    [    72]    A  range: 0008398000-000839a000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    A  range: 00083a0000-00083a2000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    A  range: 00083be000-00083c8000  size: 00a000 vdev: 16777216 words: 1
+	    [    75]    A  range: 00083ca000-00083f6000  size: 02c000 vdev: 16777216 words: 1
+	    [    76] FREE: txg 222 pass 1
+	    [    77]    F  range: 00082ea000-00082ec000  size: 002000 vdev: 16777216 words: 1
+	    [    78]    F  range: 0008310000-0008312000  size: 002000 vdev: 16777216 words: 1
+	    [    79]    F  range: 000832c000-0008332000  size: 006000 vdev: 16777216 words: 1
+	    [    80] ALLOC: txg 254 pass 1
+	    [    81]    A  range: 00083f6000-0008400000  size: 00a000 vdev: 16777216 words: 1
+	    [    82]    A  range: 0008402000-0008410000  size: 00e000 vdev: 16777216 words: 1
+	    [    83] FREE: txg 254 pass 1
+	    [    84]    F  range: 0008320000-000832c000  size: 00c000 vdev: 16777216 words: 1
+	    [    85]    F  range: 0008338000-000833a000  size: 002000 vdev: 16777216 words: 1
+	    [    86]    F  range: 000836c000-000836e000  size: 002000 vdev: 16777216 words: 1
+	    [    87]    F  range: 00083be000-00083c8000  size: 00a000 vdev: 16777216 words: 1
+	    [    88]    F  range: 00083ca000-00083cc000  size: 002000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      3   offset      c000000   spacemap    265   free    63.7M
+space map object 265:
+  smp_length = 0x3a8
+  smp_alloc = 0x54000
+	    [     0] ALLOC: txg 8 pass 1
+	    [     1]    A  range: 000c000000-000c004000  size: 004000 vdev: 16777216 words: 1
+	    [     2]    A  range: 000c010000-000c014000  size: 004000 vdev: 16777216 words: 1
+	    [     3]    A  range: 000c01c000-000c026000  size: 00a000 vdev: 16777216 words: 1
+	    [     4] ALLOC: txg 21 pass 1
+	    [     5]    A  range: 000c026000-000c02a000  size: 004000 vdev: 16777216 words: 1
+	    [     6]    A  range: 000c02c000-000c032000  size: 006000 vdev: 16777216 words: 1
+	    [     7]    A  range: 000c034000-000c036000  size: 002000 vdev: 16777216 words: 1
+	    [     8]    A  range: 000c04e000-000c050000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 000c056000-000c05c000  size: 006000 vdev: 16777216 words: 1
+	    [    10]    A  range: 000c060000-000c06c000  size: 00c000 vdev: 16777216 words: 1
+	    [    11]    A  range: 000c070000-000c072000  size: 002000 vdev: 16777216 words: 1
+	    [    12]    A  range: 000c076000-000c07c000  size: 006000 vdev: 16777216 words: 1
+	    [    13] FREE: txg 21 pass 1
+	    [    14]    F  range: 000c010000-000c014000  size: 004000 vdev: 16777216 words: 1
+	    [    15]    F  range: 000c01c000-000c026000  size: 00a000 vdev: 16777216 words: 1
+	    [    16] ALLOC: txg 54 pass 1
+	    [    17]    A  range: 000c080000-000c082000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    A  range: 000c096000-000c098000  size: 002000 vdev: 16777216 words: 1
+	    [    19]    A  range: 000c0a4000-000c0a6000  size: 002000 vdev: 16777216 words: 1
+	    [    20]    A  range: 000c0a8000-000c0ac000  size: 004000 vdev: 16777216 words: 1
+	    [    21]    A  range: 000c0b4000-000c0be000  size: 00a000 vdev: 16777216 words: 1
+	    [    22] FREE: txg 54 pass 1
+	    [    23]    F  range: 000c02c000-000c02e000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    F  range: 000c034000-000c036000  size: 002000 vdev: 16777216 words: 1
+	    [    25]    F  range: 000c04e000-000c050000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    F  range: 000c056000-000c058000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    F  range: 000c05a000-000c05c000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    F  range: 000c066000-000c06c000  size: 006000 vdev: 16777216 words: 1
+	    [    29]    F  range: 000c070000-000c072000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    F  range: 000c076000-000c07c000  size: 006000 vdev: 16777216 words: 1
+	    [    31] ALLOC: txg 87 pass 1
+	    [    32]    A  range: 000c0c4000-000c0c6000  size: 002000 vdev: 16777216 words: 1
+	    [    33]    A  range: 000c0ca000-000c0d0000  size: 006000 vdev: 16777216 words: 1
+	    [    34]    A  range: 000c0d4000-000c0d8000  size: 004000 vdev: 16777216 words: 1
+	    [    35]    A  range: 000c0dc000-000c0de000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 000c0e2000-000c0e6000  size: 004000 vdev: 16777216 words: 1
+	    [    37]    A  range: 000c0e8000-000c0f2000  size: 00a000 vdev: 16777216 words: 1
+	    [    38]    A  range: 000c0f4000-000c0f6000  size: 002000 vdev: 16777216 words: 1
+	    [    39]    A  range: 000c0fa000-000c100000  size: 006000 vdev: 16777216 words: 1
+	    [    40]    A  range: 000c104000-000c10a000  size: 006000 vdev: 16777216 words: 1
+	    [    41] FREE: txg 87 pass 1
+	    [    42]    F  range: 000c080000-000c082000  size: 002000 vdev: 16777216 words: 1
+	    [    43]    F  range: 000c096000-000c098000  size: 002000 vdev: 16777216 words: 1
+	    [    44]    F  range: 000c0a4000-000c0a6000  size: 002000 vdev: 16777216 words: 1
+	    [    45]    F  range: 000c0a8000-000c0ac000  size: 004000 vdev: 16777216 words: 1
+	    [    46]    F  range: 000c0b4000-000c0be000  size: 00a000 vdev: 16777216 words: 1
+	    [    47] ALLOC: txg 120 pass 1
+	    [    48]    A  range: 000c10c000-000c10e000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    A  range: 000c11e000-000c120000  size: 002000 vdev: 16777216 words: 1
+	    [    50]    A  range: 000c126000-000c128000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    A  range: 000c136000-000c138000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    A  range: 000c13e000-000c144000  size: 006000 vdev: 16777216 words: 1
+	    [    53]    A  range: 000c148000-000c150000  size: 008000 vdev: 16777216 words: 1
+	    [    54] FREE: txg 120 pass 1
+	    [    55]    F  range: 000c0c4000-000c0c6000  size: 002000 vdev: 16777216 words: 1
+	    [    56]    F  range: 000c0d4000-000c0d6000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    F  range: 000c0dc000-000c0de000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 000c0e2000-000c0e4000  size: 002000 vdev: 16777216 words: 1
+	    [    59]    F  range: 000c0f4000-000c0f6000  size: 002000 vdev: 16777216 words: 1
+	    [    60]    F  range: 000c0fa000-000c100000  size: 006000 vdev: 16777216 words: 1
+	    [    61]    F  range: 000c104000-000c10a000  size: 006000 vdev: 16777216 words: 1
+	    [    62] ALLOC: txg 152 pass 1
+	    [    63]    A  range: 000c154000-000c158000  size: 004000 vdev: 16777216 words: 1
+	    [    64]    A  range: 000c15a000-000c162000  size: 008000 vdev: 16777216 words: 1
+	    [    65]    A  range: 000c172000-000c174000  size: 002000 vdev: 16777216 words: 1
+	    [    66]    A  range: 000c178000-000c17a000  size: 002000 vdev: 16777216 words: 1
+	    [    67]    A  range: 000c17e000-000c180000  size: 002000 vdev: 16777216 words: 1
+	    [    68]    A  range: 000c184000-000c18c000  size: 008000 vdev: 16777216 words: 1
+	    [    69]    A  range: 000c190000-000c194000  size: 004000 vdev: 16777216 words: 1
+	    [    70]    A  range: 000c198000-000c19e000  size: 006000 vdev: 16777216 words: 1
+	    [    71] FREE: txg 152 pass 1
+	    [    72]    F  range: 000c0e8000-000c0ea000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    F  range: 000c0ec000-000c0f2000  size: 006000 vdev: 16777216 words: 1
+	    [    74]    F  range: 000c10c000-000c10e000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 000c11e000-000c120000  size: 002000 vdev: 16777216 words: 1
+	    [    76]    F  range: 000c126000-000c128000  size: 002000 vdev: 16777216 words: 1
+	    [    77]    F  range: 000c136000-000c138000  size: 002000 vdev: 16777216 words: 1
+	    [    78]    F  range: 000c14a000-000c150000  size: 006000 vdev: 16777216 words: 1
+	    [    79] ALLOC: txg 185 pass 1
+	    [    80]    A  range: 000c1a8000-000c1aa000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    A  range: 000c1b6000-000c1bc000  size: 006000 vdev: 16777216 words: 1
+	    [    82]    A  range: 000c1c0000-000c1c6000  size: 006000 vdev: 16777216 words: 1
+	    [    83]    A  range: 000c1ca000-000c1cc000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    A  range: 000c1d0000-000c1d4000  size: 004000 vdev: 16777216 words: 1
+	    [    85]    A  range: 000c1d6000-000c1dc000  size: 006000 vdev: 16777216 words: 1
+	    [    86]    A  range: 000c1e2000-000c1ec000  size: 00a000 vdev: 16777216 words: 1
+	    [    87] FREE: txg 185 pass 1
+	    [    88]    F  range: 000c154000-000c158000  size: 004000 vdev: 16777216 words: 1
+	    [    89]    F  range: 000c15a000-000c162000  size: 008000 vdev: 16777216 words: 1
+	    [    90]    F  range: 000c172000-000c174000  size: 002000 vdev: 16777216 words: 1
+	    [    91]    F  range: 000c17e000-000c180000  size: 002000 vdev: 16777216 words: 1
+	    [    92]    F  range: 000c184000-000c18c000  size: 008000 vdev: 16777216 words: 1
+	    [    93]    F  range: 000c190000-000c194000  size: 004000 vdev: 16777216 words: 1
+	    [    94]    F  range: 000c198000-000c19e000  size: 006000 vdev: 16777216 words: 1
+	    [    95] ALLOC: txg 225 pass 1
+	    [    96]    A  range: 000c1f2000-000c1f4000  size: 002000 vdev: 16777216 words: 1
+	    [    97]    A  range: 000c20c000-000c20e000  size: 002000 vdev: 16777216 words: 1
+	    [    98]    A  range: 000c212000-000c214000  size: 002000 vdev: 16777216 words: 1
+	    [    99]    A  range: 000c21c000-000c21e000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    A  range: 000c22c000-000c232000  size: 006000 vdev: 16777216 words: 1
+	    [   101]    A  range: 000c236000-000c23a000  size: 004000 vdev: 16777216 words: 1
+	    [   102]    A  range: 000c23e000-000c242000  size: 004000 vdev: 16777216 words: 1
+	    [   103] FREE: txg 225 pass 1
+	    [   104]    F  range: 000c1a8000-000c1aa000  size: 002000 vdev: 16777216 words: 1
+	    [   105]    F  range: 000c1c0000-000c1c2000  size: 002000 vdev: 16777216 words: 1
+	    [   106]    F  range: 000c1ca000-000c1cc000  size: 002000 vdev: 16777216 words: 1
+	    [   107]    F  range: 000c1d0000-000c1d2000  size: 002000 vdev: 16777216 words: 1
+	    [   108]    F  range: 000c1e2000-000c1ec000  size: 00a000 vdev: 16777216 words: 1
+	    [   109] ALLOC: txg 254 pass 1
+	    [   110]    A  range: 000c244000-000c24e000  size: 00a000 vdev: 16777216 words: 1
+	    [   111]    A  range: 000c254000-000c25a000  size: 006000 vdev: 16777216 words: 1
+	    [   112] FREE: txg 254 pass 1
+	    [   113]    F  range: 000c1d2000-000c1d4000  size: 002000 vdev: 16777216 words: 1
+	    [   114]    F  range: 000c1d6000-000c1dc000  size: 006000 vdev: 16777216 words: 1
+	    [   115]    F  range: 000c1f2000-000c1f4000  size: 002000 vdev: 16777216 words: 1
+	    [   116]    F  range: 000c23e000-000c242000  size: 004000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      4   offset     10000000   spacemap    264   free    63.4M
+space map object 264:
+  smp_length = 0x3e0
+  smp_alloc = 0x9e000
+	    [     0] ALLOC: txg 10 pass 1
+	    [     1]    A  range: 001000c000-001000e000  size: 002000 vdev: 16777216 words: 1
+	    [     2]    A  range: 001001e000-0010020000  size: 002000 vdev: 16777216 words: 1
+	    [     3]    A  range: 0010024000-0010028000  size: 004000 vdev: 16777216 words: 1
+	    [     4]    A  range: 001002a000-0010042000  size: 018000 vdev: 16777216 words: 1
+	    [     5] ALLOC: txg 25 pass 1
+	    [     6]    A  range: 001006a000-001006c000  size: 002000 vdev: 16777216 words: 1
+	    [     7]    A  range: 0010074000-001007a000  size: 006000 vdev: 16777216 words: 1
+	    [     8]    A  range: 001008a000-001008c000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 0010096000-0010098000  size: 002000 vdev: 16777216 words: 1
+	    [    10]    A  range: 001009a000-001009c000  size: 002000 vdev: 16777216 words: 1
+	    [    11]    A  range: 001009e000-00100dc000  size: 03e000 vdev: 16777216 words: 1
+	    [    12] FREE: txg 25 pass 1
+	    [    13]    F  range: 001000c000-001000e000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    F  range: 001001e000-0010020000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    F  range: 0010024000-0010028000  size: 004000 vdev: 16777216 words: 1
+	    [    16]    F  range: 001002a000-001002c000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    F  range: 0010038000-001003a000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    F  range: 001003c000-0010042000  size: 006000 vdev: 16777216 words: 1
+	    [    19] ALLOC: txg 58 pass 1
+	    [    20]    A  range: 0010000000-0010020000  size: 020000 vdev: 16777216 words: 1
+	    [    21]    A  range: 00100dc000-00100ea000  size: 00e000 vdev: 16777216 words: 1
+	    [    22]    A  range: 00100f0000-00100f2000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 001014c000-001014e000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    A  range: 00101b6000-00101b8000  size: 002000 vdev: 16777216 words: 1
+	    [    25]    A  range: 00101c2000-00101c4000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    A  range: 00101c8000-00101ca000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    A  range: 00101f2000-0010220000  size: 02e000 vdev: 16777216 words: 1
+	    [    28] FREE: txg 58 pass 1
+	    [    29]    F  range: 001006a000-001006c000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    F  range: 0010074000-0010076000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    F  range: 0010078000-001007a000  size: 002000 vdev: 16777216 words: 1
+	    [    32]    F  range: 001008a000-001008c000  size: 002000 vdev: 16777216 words: 1
+	    [    33]    F  range: 0010096000-0010098000  size: 002000 vdev: 16777216 words: 1
+	    [    34]    F  range: 001009a000-001009c000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    F  range: 001009e000-00100dc000  size: 03e000 vdev: 16777216 words: 1
+	    [    36] ALLOC: txg 90 pass 1
+	    [    37]    A  range: 001022c000-001022e000  size: 002000 vdev: 16777216 words: 1
+	    [    38]    A  range: 0010286000-001028a000  size: 004000 vdev: 16777216 words: 1
+	    [    39]    A  range: 0010294000-0010296000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    A  range: 00102ac000-00102ae000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    A  range: 00102b2000-00102b4000  size: 002000 vdev: 16777216 words: 1
+	    [    42]    A  range: 00102ba000-00102bc000  size: 002000 vdev: 16777216 words: 1
+	    [    43]    A  range: 00102e0000-0010302000  size: 022000 vdev: 16777216 words: 1
+	    [    44]    A  range: 001030a000-001030e000  size: 004000 vdev: 16777216 words: 1
+	    [    45]    A  range: 0010310000-0010320000  size: 010000 vdev: 16777216 words: 1
+	    [    46] FREE: txg 90 pass 1
+	    [    47]    F  range: 00100f0000-00100f2000  size: 002000 vdev: 16777216 words: 1
+	    [    48]    F  range: 00101b6000-00101b8000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    F  range: 00101c2000-00101c4000  size: 002000 vdev: 16777216 words: 1
+	    [    50]    F  range: 00101c8000-00101ca000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    F  range: 00101f2000-0010220000  size: 02e000 vdev: 16777216 words: 1
+	    [    52] ALLOC: txg 123 pass 1
+	    [    53]    A  range: 00103f0000-00103f2000  size: 002000 vdev: 16777216 words: 1
+	    [    54]    A  range: 0010402000-0010406000  size: 004000 vdev: 16777216 words: 1
+	    [    55]    A  range: 0010434000-0010456000  size: 022000 vdev: 16777216 words: 1
+	    [    56]    A  range: 001045a000-001045c000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    A  range: 001045e000-0010460000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    A  range: 0010466000-0010476000  size: 010000 vdev: 16777216 words: 1
+	    [    59] FREE: txg 123 pass 1
+	    [    60]    F  range: 0010286000-0010288000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    F  range: 00102ac000-00102ae000  size: 002000 vdev: 16777216 words: 1
+	    [    62]    F  range: 00102b2000-00102b4000  size: 002000 vdev: 16777216 words: 1
+	    [    63]    F  range: 00102ba000-00102bc000  size: 002000 vdev: 16777216 words: 1
+	    [    64]    F  range: 00102e0000-0010302000  size: 022000 vdev: 16777216 words: 1
+	    [    65]    F  range: 001030a000-001030e000  size: 004000 vdev: 16777216 words: 1
+	    [    66]    F  range: 0010310000-0010320000  size: 010000 vdev: 16777216 words: 1
+	    [    67] ALLOC: txg 156 pass 1
+	    [    68]    A  range: 001047a000-001047c000  size: 002000 vdev: 16777216 words: 1
+	    [    69]    A  range: 0010484000-0010486000  size: 002000 vdev: 16777216 words: 1
+	    [    70]    A  range: 0010492000-0010494000  size: 002000 vdev: 16777216 words: 1
+	    [    71]    A  range: 001049a000-001049c000  size: 002000 vdev: 16777216 words: 1
+	    [    72]    A  range: 00104f2000-00104f4000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    A  range: 00104f8000-00104fa000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    A  range: 0010500000-0010502000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    A  range: 0010534000-0010558000  size: 024000 vdev: 16777216 words: 1
+	    [    76]    A  range: 0010564000-0010566000  size: 002000 vdev: 16777216 words: 1
+	    [    77]    A  range: 001056c000-0010572000  size: 006000 vdev: 16777216 words: 1
+	    [    78]    A  range: 0010574000-0010580000  size: 00c000 vdev: 16777216 words: 1
+	    [    79] FREE: txg 156 pass 1
+	    [    80]    F  range: 0010294000-0010296000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    F  range: 00103f0000-00103f2000  size: 002000 vdev: 16777216 words: 1
+	    [    82]    F  range: 0010434000-0010456000  size: 022000 vdev: 16777216 words: 1
+	    [    83]    F  range: 001045a000-001045c000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    F  range: 001045e000-0010460000  size: 002000 vdev: 16777216 words: 1
+	    [    85]    F  range: 001046a000-0010476000  size: 00c000 vdev: 16777216 words: 1
+	    [    86] ALLOC: txg 189 pass 1
+	    [    87]    A  range: 00105dc000-00105e0000  size: 004000 vdev: 16777216 words: 1
+	    [    88]    A  range: 001063e000-0010640000  size: 002000 vdev: 16777216 words: 1
+	    [    89]    A  range: 001064c000-001064e000  size: 002000 vdev: 16777216 words: 1
+	    [    90]    A  range: 0010666000-001066a000  size: 004000 vdev: 16777216 words: 1
+	    [    91]    A  range: 0010674000-0010678000  size: 004000 vdev: 16777216 words: 1
+	    [    92]    A  range: 001069c000-00106d0000  size: 034000 vdev: 16777216 words: 1
+	    [    93] FREE: txg 189 pass 1
+	    [    94]    F  range: 001047a000-001047c000  size: 002000 vdev: 16777216 words: 1
+	    [    95]    F  range: 0010484000-0010486000  size: 002000 vdev: 16777216 words: 1
+	    [    96]    F  range: 0010492000-0010494000  size: 002000 vdev: 16777216 words: 1
+	    [    97]    F  range: 001049a000-001049c000  size: 002000 vdev: 16777216 words: 1
+	    [    98]    F  range: 0010500000-0010502000  size: 002000 vdev: 16777216 words: 1
+	    [    99]    F  range: 0010534000-0010558000  size: 024000 vdev: 16777216 words: 1
+	    [   100]    F  range: 0010564000-0010566000  size: 002000 vdev: 16777216 words: 1
+	    [   101]    F  range: 001056c000-0010572000  size: 006000 vdev: 16777216 words: 1
+	    [   102]    F  range: 0010574000-0010580000  size: 00c000 vdev: 16777216 words: 1
+	    [   103] ALLOC: txg 226 pass 1
+	    [   104]    A  range: 00106d0000-00106d2000  size: 002000 vdev: 16777216 words: 1
+	    [   105]    A  range: 00107b4000-00107b6000  size: 002000 vdev: 16777216 words: 1
+	    [   106]    A  range: 00107c6000-00107c8000  size: 002000 vdev: 16777216 words: 1
+	    [   107]    A  range: 00107ca000-00107ce000  size: 004000 vdev: 16777216 words: 1
+	    [   108]    A  range: 00107fc000-001081e000  size: 022000 vdev: 16777216 words: 1
+	    [   109]    A  range: 0010828000-001082a000  size: 002000 vdev: 16777216 words: 1
+	    [   110]    A  range: 001082e000-0010832000  size: 004000 vdev: 16777216 words: 1
+	    [   111]    A  range: 0010836000-0010838000  size: 002000 vdev: 16777216 words: 1
+	    [   112]    A  range: 001083e000-0010850000  size: 012000 vdev: 16777216 words: 1
+	    [   113] FREE: txg 226 pass 1
+	    [   114]    F  range: 001064c000-001064e000  size: 002000 vdev: 16777216 words: 1
+	    [   115]    F  range: 0010666000-001066a000  size: 004000 vdev: 16777216 words: 1
+	    [   116]    F  range: 0010674000-0010678000  size: 004000 vdev: 16777216 words: 1
+	    [   117]    F  range: 001069c000-00106d0000  size: 034000 vdev: 16777216 words: 1
+	    [   118] ALLOC: txg 254 pass 1
+	    [   119]    A  range: 0010852000-0010854000  size: 002000 vdev: 16777216 words: 1
+	    [   120]    A  range: 001085a000-0010866000  size: 00c000 vdev: 16777216 words: 1
+	    [   121] FREE: txg 254 pass 1
+	    [   122]    F  range: 001083e000-0010848000  size: 00a000 vdev: 16777216 words: 1
+	    [   123]    F  range: 001084e000-0010850000  size: 002000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      5   offset     14000000   spacemap    263   free    63.7M
+space map object 263:
+  smp_length = 0x3b0
+  smp_alloc = 0x48000
+	    [     0] ALLOC: txg 11 pass 1
+	    [     1]    A  range: 001400c000-001400e000  size: 002000 vdev: 16777216 words: 1
+	    [     2]    A  range: 0014024000-0014028000  size: 004000 vdev: 16777216 words: 1
+	    [     3]    A  range: 001402a000-0014038000  size: 00e000 vdev: 16777216 words: 1
+	    [     4]    A  range: 001403a000-001403c000  size: 002000 vdev: 16777216 words: 1
+	    [     5]    A  range: 0014042000-001404e000  size: 00c000 vdev: 16777216 words: 1
+	    [     6] ALLOC: txg 28 pass 1
+	    [     7]    A  range: 0014074000-001407a000  size: 006000 vdev: 16777216 words: 1
+	    [     8]    A  range: 001408a000-001408c000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 0014094000-0014096000  size: 002000 vdev: 16777216 words: 1
+	    [    10]    A  range: 0014098000-001409a000  size: 002000 vdev: 16777216 words: 1
+	    [    11]    A  range: 001409c000-001409e000  size: 002000 vdev: 16777216 words: 1
+	    [    12]    A  range: 00140a2000-00140a4000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    A  range: 00140aa000-00140ba000  size: 010000 vdev: 16777216 words: 1
+	    [    14] FREE: txg 28 pass 1
+	    [    15]    F  range: 001400c000-001400e000  size: 002000 vdev: 16777216 words: 1
+	    [    16]    F  range: 0014024000-0014028000  size: 004000 vdev: 16777216 words: 1
+	    [    17]    F  range: 001402a000-001402c000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    F  range: 0014042000-001404e000  size: 00c000 vdev: 16777216 words: 1
+	    [    19] ALLOC: txg 61 pass 1
+	    [    20]    A  range: 0014102000-0014104000  size: 002000 vdev: 16777216 words: 1
+	    [    21]    A  range: 0014108000-001410a000  size: 002000 vdev: 16777216 words: 1
+	    [    22]    A  range: 0014110000-0014112000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 001411c000-0014128000  size: 00c000 vdev: 16777216 words: 1
+	    [    24] FREE: txg 61 pass 1
+	    [    25]    F  range: 0014074000-0014076000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    F  range: 0014078000-001407a000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    F  range: 001408a000-001408c000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    F  range: 0014094000-0014096000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    F  range: 0014098000-001409a000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    F  range: 001409c000-001409e000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    F  range: 00140a2000-00140a4000  size: 002000 vdev: 16777216 words: 1
+	    [    32]    F  range: 00140ac000-00140ba000  size: 00e000 vdev: 16777216 words: 1
+	    [    33] ALLOC: txg 94 pass 1
+	    [    34]    A  range: 0014128000-001412a000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    A  range: 001413e000-0014142000  size: 004000 vdev: 16777216 words: 1
+	    [    36]    A  range: 001414c000-001414e000  size: 002000 vdev: 16777216 words: 1
+	    [    37]    A  range: 0014172000-0014174000  size: 002000 vdev: 16777216 words: 1
+	    [    38]    A  range: 001417e000-0014182000  size: 004000 vdev: 16777216 words: 1
+	    [    39]    A  range: 0014184000-0014186000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    A  range: 0014188000-001418a000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    A  range: 0014194000-00141a4000  size: 010000 vdev: 16777216 words: 1
+	    [    42] FREE: txg 94 pass 1
+	    [    43]    F  range: 0014102000-0014104000  size: 002000 vdev: 16777216 words: 1
+	    [    44]    F  range: 0014108000-001410a000  size: 002000 vdev: 16777216 words: 1
+	    [    45]    F  range: 0014110000-0014112000  size: 002000 vdev: 16777216 words: 1
+	    [    46]    F  range: 001411c000-0014128000  size: 00c000 vdev: 16777216 words: 1
+	    [    47] ALLOC: txg 124 pass 1
+	    [    48]    A  range: 00141dc000-00141de000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    A  range: 00141ee000-00141f2000  size: 004000 vdev: 16777216 words: 1
+	    [    50]    A  range: 0014202000-0014204000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    A  range: 0014206000-0014208000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    A  range: 001420e000-0014212000  size: 004000 vdev: 16777216 words: 1
+	    [    53]    A  range: 001421e000-001422e000  size: 010000 vdev: 16777216 words: 1
+	    [    54] FREE: txg 124 pass 1
+	    [    55]    F  range: 001413e000-0014140000  size: 002000 vdev: 16777216 words: 1
+	    [    56]    F  range: 001414c000-001414e000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    F  range: 0014172000-0014174000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 001417e000-0014182000  size: 004000 vdev: 16777216 words: 1
+	    [    59]    F  range: 0014184000-0014186000  size: 002000 vdev: 16777216 words: 1
+	    [    60]    F  range: 0014188000-001418a000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    F  range: 0014194000-00141a4000  size: 010000 vdev: 16777216 words: 1
+	    [    62] ALLOC: txg 160 pass 1
+	    [    63]    A  range: 001423a000-001423c000  size: 002000 vdev: 16777216 words: 1
+	    [    64]    A  range: 0014242000-0014244000  size: 002000 vdev: 16777216 words: 1
+	    [    65]    A  range: 001425a000-001425c000  size: 002000 vdev: 16777216 words: 1
+	    [    66]    A  range: 0014262000-0014264000  size: 002000 vdev: 16777216 words: 1
+	    [    67]    A  range: 0014282000-0014284000  size: 002000 vdev: 16777216 words: 1
+	    [    68]    A  range: 001428a000-001428e000  size: 004000 vdev: 16777216 words: 1
+	    [    69]    A  range: 0014292000-0014294000  size: 002000 vdev: 16777216 words: 1
+	    [    70]    A  range: 001429e000-00142ac000  size: 00e000 vdev: 16777216 words: 1
+	    [    71] FREE: txg 160 pass 1
+	    [    72]    F  range: 00141dc000-00141de000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    F  range: 0014202000-0014204000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    F  range: 0014206000-0014208000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 001421e000-0014222000  size: 004000 vdev: 16777216 words: 1
+	    [    76]    F  range: 0014224000-001422e000  size: 00a000 vdev: 16777216 words: 1
+	    [    77] ALLOC: txg 192 pass 1
+	    [    78]    A  range: 00142b6000-00142ba000  size: 004000 vdev: 16777216 words: 1
+	    [    79]    A  range: 00142d4000-00142d6000  size: 002000 vdev: 16777216 words: 1
+	    [    80]    A  range: 00142e2000-00142e4000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    A  range: 00142fc000-0014300000  size: 004000 vdev: 16777216 words: 1
+	    [    82]    A  range: 001430a000-001430c000  size: 002000 vdev: 16777216 words: 1
+	    [    83]    A  range: 0014312000-0014314000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    A  range: 001431c000-0014320000  size: 004000 vdev: 16777216 words: 1
+	    [    85]    A  range: 0014322000-0014332000  size: 010000 vdev: 16777216 words: 1
+	    [    86] FREE: txg 192 pass 1
+	    [    87]    F  range: 0014222000-0014224000  size: 002000 vdev: 16777216 words: 1
+	    [    88]    F  range: 001423a000-001423c000  size: 002000 vdev: 16777216 words: 1
+	    [    89]    F  range: 0014242000-0014244000  size: 002000 vdev: 16777216 words: 1
+	    [    90]    F  range: 0014262000-0014264000  size: 002000 vdev: 16777216 words: 1
+	    [    91]    F  range: 0014282000-0014284000  size: 002000 vdev: 16777216 words: 1
+	    [    92]    F  range: 001428a000-001428e000  size: 004000 vdev: 16777216 words: 1
+	    [    93]    F  range: 0014292000-0014294000  size: 002000 vdev: 16777216 words: 1
+	    [    94]    F  range: 001429e000-00142ac000  size: 00e000 vdev: 16777216 words: 1
+	    [    95] ALLOC: txg 245 pass 1
+	    [    96]    A  range: 001437c000-001437e000  size: 002000 vdev: 16777216 words: 1
+	    [    97]    A  range: 001438e000-0014390000  size: 002000 vdev: 16777216 words: 1
+	    [    98]    A  range: 0014392000-0014396000  size: 004000 vdev: 16777216 words: 1
+	    [    99]    A  range: 00143ac000-00143ae000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    A  range: 00143b2000-00143b4000  size: 002000 vdev: 16777216 words: 1
+	    [   101]    A  range: 00143b8000-00143ba000  size: 002000 vdev: 16777216 words: 1
+	    [   102]    A  range: 00143c2000-00143c4000  size: 002000 vdev: 16777216 words: 1
+	    [   103]    A  range: 00143ca000-00143d0000  size: 006000 vdev: 16777216 words: 1
+	    [   104]    A  range: 00143d2000-00143dc000  size: 00a000 vdev: 16777216 words: 1
+	    [   105] FREE: txg 245 pass 1
+	    [   106]    F  range: 00142e2000-00142e4000  size: 002000 vdev: 16777216 words: 1
+	    [   107]    F  range: 00142fc000-0014300000  size: 004000 vdev: 16777216 words: 1
+	    [   108]    F  range: 001430a000-001430c000  size: 002000 vdev: 16777216 words: 1
+	    [   109]    F  range: 0014312000-0014314000  size: 002000 vdev: 16777216 words: 1
+	    [   110]    F  range: 001431c000-0014320000  size: 004000 vdev: 16777216 words: 1
+	    [   111]    F  range: 0014322000-0014332000  size: 010000 vdev: 16777216 words: 1
+	    [   112] ALLOC: txg 254 pass 1
+	    [   113]    A  range: 00143dc000-00143e8000  size: 00c000 vdev: 16777216 words: 1
+	    [   114] FREE: txg 254 pass 1
+	    [   115]    F  range: 00143c2000-00143c4000  size: 002000 vdev: 16777216 words: 1
+	    [   116]    F  range: 00143d2000-00143d4000  size: 002000 vdev: 16777216 words: 1
+	    [   117]    F  range: 00143d6000-00143dc000  size: 006000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      6   offset     18000000   spacemap    262   free    62.7M
+space map object 262:
+  smp_length = 0x460
+  smp_alloc = 0x152000
+	    [     0] ALLOC: txg 12 pass 1
+	    [     1]    A  range: 0018002000-001800a000  size: 008000 vdev: 16777216 words: 1
+	    [     2]    A  range: 001800e000-0018010000  size: 002000 vdev: 16777216 words: 1
+	    [     3]    A  range: 0018018000-001801a000  size: 002000 vdev: 16777216 words: 1
+	    [     4]    A  range: 001801e000-0018026000  size: 008000 vdev: 16777216 words: 1
+	    [     5]    A  range: 001802a000-001802c000  size: 002000 vdev: 16777216 words: 1
+	    [     6]    A  range: 001802e000-0018032000  size: 004000 vdev: 16777216 words: 1
+	    [     7]    A  range: 0018034000-001803a000  size: 006000 vdev: 16777216 words: 1
+	    [     8] ALLOC: txg 32 pass 1
+	    [     9]    A  range: 001800a000-001800e000  size: 004000 vdev: 16777216 words: 1
+	    [    10]    A  range: 0018010000-0018018000  size: 008000 vdev: 16777216 words: 1
+	    [    11]    A  range: 001801a000-001801e000  size: 004000 vdev: 16777216 words: 1
+	    [    12]    A  range: 0018042000-0018044000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    A  range: 001804a000-001804c000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    A  range: 001805c000-001805e000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    A  range: 001806e000-001807e000  size: 010000 vdev: 16777216 words: 1
+	    [    16]    A  range: 0018080000-0018082000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    A  range: 0018084000-0018086000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    A  range: 00180ba000-00180bc000  size: 002000 vdev: 16777216 words: 1
+	    [    19]    A  range: 00180c4000-0018112000  size: 04e000 vdev: 16777216 words: 1
+	    [    20]    A  range: 0018114000-0018116000  size: 002000 vdev: 16777216 words: 1
+	    [    21]    A  range: 001814a000-0018184000  size: 03a000 vdev: 16777216 words: 1
+	    [    22] FREE: txg 32 pass 1
+	    [    23]    F  range: 001802a000-001802c000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    F  range: 001802e000-0018032000  size: 004000 vdev: 16777216 words: 1
+	    [    25]    F  range: 0018034000-001803a000  size: 006000 vdev: 16777216 words: 1
+	    [    26] ALLOC: txg 65 pass 1
+	    [    27]    A  range: 001818a000-001818c000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    A  range: 0018192000-0018194000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    A  range: 00181f2000-00181f4000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    A  range: 0018242000-0018252000  size: 010000 vdev: 16777216 words: 1
+	    [    31]    A  range: 0018256000-001825a000  size: 004000 vdev: 16777216 words: 1
+	    [    32]    A  range: 001825e000-0018262000  size: 004000 vdev: 16777216 words: 1
+	    [    33]    A  range: 0018266000-0018268000  size: 002000 vdev: 16777216 words: 1
+	    [    34]    A  range: 001828a000-00182c2000  size: 038000 vdev: 16777216 words: 1
+	    [    35] FREE: txg 65 pass 1
+	    [    36]    F  range: 0018042000-0018044000  size: 002000 vdev: 16777216 words: 1
+	    [    37]    F  range: 001806e000-001807e000  size: 010000 vdev: 16777216 words: 1
+	    [    38]    F  range: 0018080000-0018082000  size: 002000 vdev: 16777216 words: 1
+	    [    39]    F  range: 00180ba000-00180bc000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    F  range: 001810e000-0018112000  size: 004000 vdev: 16777216 words: 1
+	    [    41]    F  range: 0018114000-0018116000  size: 002000 vdev: 16777216 words: 1
+	    [    42]    F  range: 001814a000-0018184000  size: 03a000 vdev: 16777216 words: 1
+	    [    43] ALLOC: txg 98 pass 1
+	    [    44]    A  range: 00182c2000-00182c4000  size: 002000 vdev: 16777216 words: 1
+	    [    45]    A  range: 00182c8000-00182cc000  size: 004000 vdev: 16777216 words: 1
+	    [    46]    A  range: 00182d8000-00182dc000  size: 004000 vdev: 16777216 words: 1
+	    [    47]    A  range: 00182de000-00182e0000  size: 002000 vdev: 16777216 words: 1
+	    [    48]    A  range: 001833c000-001833e000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    A  range: 0018340000-0018346000  size: 006000 vdev: 16777216 words: 1
+	    [    50]    A  range: 001836c000-001839e000  size: 032000 vdev: 16777216 words: 1
+	    [    51]    A  range: 00183a0000-00183a2000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    A  range: 00183a4000-00183ac000  size: 008000 vdev: 16777216 words: 1
+	    [    53] FREE: txg 98 pass 1
+	    [    54]    F  range: 0018084000-0018086000  size: 002000 vdev: 16777216 words: 1
+	    [    55]    F  range: 001818a000-001818c000  size: 002000 vdev: 16777216 words: 1
+	    [    56]    F  range: 0018192000-0018194000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    F  range: 00181f2000-00181f4000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 0018256000-001825a000  size: 004000 vdev: 16777216 words: 1
+	    [    59]    F  range: 001825e000-0018262000  size: 004000 vdev: 16777216 words: 1
+	    [    60]    F  range: 0018266000-0018268000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    F  range: 001828a000-00182ac000  size: 022000 vdev: 16777216 words: 1
+	    [    62]    F  range: 00182bc000-00182c2000  size: 006000 vdev: 16777216 words: 1
+	    [    63] ALLOC: txg 130 pass 1
+	    [    64]    A  range: 001840a000-001840c000  size: 002000 vdev: 16777216 words: 1
+	    [    65]    A  range: 001841a000-001841e000  size: 004000 vdev: 16777216 words: 1
+	    [    66]    A  range: 0018442000-0018474000  size: 032000 vdev: 16777216 words: 1
+	    [    67]    A  range: 0018478000-001847c000  size: 004000 vdev: 16777216 words: 1
+	    [    68]    A  range: 0018480000-0018484000  size: 004000 vdev: 16777216 words: 1
+	    [    69]    A  range: 001848a000-001848c000  size: 002000 vdev: 16777216 words: 1
+	    [    70]    A  range: 0018490000-001849a000  size: 00a000 vdev: 16777216 words: 1
+	    [    71] FREE: txg 130 pass 1
+	    [    72]    F  range: 00182d8000-00182dc000  size: 004000 vdev: 16777216 words: 1
+	    [    73]    F  range: 00182de000-00182e0000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    F  range: 001833c000-001833e000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 0018342000-0018346000  size: 004000 vdev: 16777216 words: 1
+	    [    76]    F  range: 001836c000-001838e000  size: 022000 vdev: 16777216 words: 1
+	    [    77]    F  range: 00183a0000-00183a2000  size: 002000 vdev: 16777216 words: 1
+	    [    78]    F  range: 00183a4000-00183ac000  size: 008000 vdev: 16777216 words: 1
+	    [    79] ALLOC: txg 163 pass 1
+	    [    80]    A  range: 00184fc000-00184fe000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    A  range: 0018558000-001855a000  size: 002000 vdev: 16777216 words: 1
+	    [    82]    A  range: 0018562000-0018564000  size: 002000 vdev: 16777216 words: 1
+	    [    83]    A  range: 001858e000-00185c0000  size: 032000 vdev: 16777216 words: 1
+	    [    84]    A  range: 00185c4000-00185c8000  size: 004000 vdev: 16777216 words: 1
+	    [    85]    A  range: 00185ca000-00185cc000  size: 002000 vdev: 16777216 words: 1
+	    [    86]    A  range: 00185ce000-00185dc000  size: 00e000 vdev: 16777216 words: 1
+	    [    87] FREE: txg 163 pass 1
+	    [    88]    F  range: 001840a000-001840c000  size: 002000 vdev: 16777216 words: 1
+	    [    89]    F  range: 001841a000-001841e000  size: 004000 vdev: 16777216 words: 1
+	    [    90]    F  range: 0018442000-0018464000  size: 022000 vdev: 16777216 words: 1
+	    [    91]    F  range: 0018478000-001847a000  size: 002000 vdev: 16777216 words: 1
+	    [    92]    F  range: 001848a000-001848c000  size: 002000 vdev: 16777216 words: 1
+	    [    93]    F  range: 0018490000-0018494000  size: 004000 vdev: 16777216 words: 1
+	    [    94]    F  range: 0018496000-001849a000  size: 004000 vdev: 16777216 words: 1
+	    [    95] ALLOC: txg 196 pass 1
+	    [    96]    A  range: 0018620000-0018630000  size: 010000 vdev: 16777216 words: 1
+	    [    97]    A  range: 0018634000-0018638000  size: 004000 vdev: 16777216 words: 1
+	    [    98]    A  range: 001863c000-0018642000  size: 006000 vdev: 16777216 words: 1
+	    [    99]    A  range: 0018644000-0018646000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    A  range: 0018648000-001864a000  size: 002000 vdev: 16777216 words: 1
+	    [   101]    A  range: 0018652000-0018654000  size: 002000 vdev: 16777216 words: 1
+	    [   102]    A  range: 00186aa000-00186ac000  size: 002000 vdev: 16777216 words: 1
+	    [   103]    A  range: 00186b0000-00186b4000  size: 004000 vdev: 16777216 words: 1
+	    [   104]    A  range: 00186b8000-00186be000  size: 006000 vdev: 16777216 words: 1
+	    [   105]    A  range: 00186c2000-00186c6000  size: 004000 vdev: 16777216 words: 1
+	    [   106]    A  range: 00186e8000-0018720000  size: 038000 vdev: 16777216 words: 1
+	    [   107] FREE: txg 196 pass 1
+	    [   108]    F  range: 0018494000-0018496000  size: 002000 vdev: 16777216 words: 1
+	    [   109]    F  range: 00184fc000-00184fe000  size: 002000 vdev: 16777216 words: 1
+	    [   110]    F  range: 0018558000-001855a000  size: 002000 vdev: 16777216 words: 1
+	    [   111]    F  range: 001858e000-00185b0000  size: 022000 vdev: 16777216 words: 1
+	    [   112]    F  range: 00185c4000-00185c8000  size: 004000 vdev: 16777216 words: 1
+	    [   113]    F  range: 00185ca000-00185cc000  size: 002000 vdev: 16777216 words: 1
+	    [   114]    F  range: 00185ce000-00185d0000  size: 002000 vdev: 16777216 words: 1
+	    [   115]    F  range: 00185d2000-00185dc000  size: 00a000 vdev: 16777216 words: 1
+	    [   116] ALLOC: txg 254 pass 1
+	    [   117]    A  range: 0018726000-001872a000  size: 004000 vdev: 16777216 words: 1
+	    [   118]    A  range: 0018786000-0018788000  size: 002000 vdev: 16777216 words: 1
+	    [   119]    A  range: 0018792000-0018796000  size: 004000 vdev: 16777216 words: 1
+	    [   120]    A  range: 001879a000-001879c000  size: 002000 vdev: 16777216 words: 1
+	    [   121]    A  range: 00187a0000-00187a2000  size: 002000 vdev: 16777216 words: 1
+	    [   122]    A  range: 00187c4000-00187f6000  size: 032000 vdev: 16777216 words: 1
+	    [   123]    A  range: 00187fa000-00187fc000  size: 002000 vdev: 16777216 words: 1
+	    [   124]    A  range: 0018800000-0018804000  size: 004000 vdev: 16777216 words: 1
+	    [   125]    A  range: 0018808000-001880a000  size: 002000 vdev: 16777216 words: 1
+	    [   126]    A  range: 0018810000-0018812000  size: 002000 vdev: 16777216 words: 1
+	    [   127]    A  range: 0018814000-0018816000  size: 002000 vdev: 16777216 words: 1
+	    [   128]    A  range: 001881a000-0018822000  size: 008000 vdev: 16777216 words: 1
+	    [   129] FREE: txg 254 pass 1
+	    [   130]    F  range: 0018634000-0018636000  size: 002000 vdev: 16777216 words: 1
+	    [   131]    F  range: 0018644000-0018646000  size: 002000 vdev: 16777216 words: 1
+	    [   132]    F  range: 0018648000-001864a000  size: 002000 vdev: 16777216 words: 1
+	    [   133]    F  range: 0018652000-0018654000  size: 002000 vdev: 16777216 words: 1
+	    [   134]    F  range: 00186aa000-00186ac000  size: 002000 vdev: 16777216 words: 1
+	    [   135]    F  range: 00186b0000-00186b2000  size: 002000 vdev: 16777216 words: 1
+	    [   136]    F  range: 00186b8000-00186be000  size: 006000 vdev: 16777216 words: 1
+	    [   137]    F  range: 00186c2000-00186c6000  size: 004000 vdev: 16777216 words: 1
+	    [   138]    F  range: 00186e8000-001870a000  size: 022000 vdev: 16777216 words: 1
+	    [   139]    F  range: 001871a000-0018720000  size: 006000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      7   offset     1c000000   spacemap    261   free    63.2M
+space map object 261:
+  smp_length = 0x428
+  smp_alloc = 0xcc000
+	    [     0] ALLOC: txg 13 pass 1
+	    [     1]    A  range: 001c002000-001c00a000  size: 008000 vdev: 16777216 words: 1
+	    [     2]    A  range: 001c00e000-001c010000  size: 002000 vdev: 16777216 words: 1
+	    [     3]    A  range: 001c018000-001c01a000  size: 002000 vdev: 16777216 words: 1
+	    [     4]    A  range: 001c01e000-001c026000  size: 008000 vdev: 16777216 words: 1
+	    [     5]    A  range: 001c02a000-001c02c000  size: 002000 vdev: 16777216 words: 1
+	    [     6]    A  range: 001c02e000-001c032000  size: 004000 vdev: 16777216 words: 1
+	    [     7]    A  range: 001c034000-001c036000  size: 002000 vdev: 16777216 words: 1
+	    [     8]    A  range: 001c03a000-001c044000  size: 00a000 vdev: 16777216 words: 1
+	    [     9] ALLOC: txg 36 pass 1
+	    [    10]    A  range: 001c04a000-001c04c000  size: 002000 vdev: 16777216 words: 1
+	    [    11]    A  range: 001c05a000-001c05c000  size: 002000 vdev: 16777216 words: 1
+	    [    12]    A  range: 001c06c000-001c07c000  size: 010000 vdev: 16777216 words: 1
+	    [    13]    A  range: 001c07e000-001c080000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    A  range: 001c082000-001c084000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    A  range: 001c092000-001c09a000  size: 008000 vdev: 16777216 words: 1
+	    [    16]    A  range: 001c09c000-001c09e000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    A  range: 001c0a0000-001c0b0000  size: 010000 vdev: 16777216 words: 1
+	    [    18]    A  range: 001c0b4000-001c0c0000  size: 00c000 vdev: 16777216 words: 1
+	    [    19] FREE: txg 36 pass 1
+	    [    20]    F  range: 001c00e000-001c010000  size: 002000 vdev: 16777216 words: 1
+	    [    21]    F  range: 001c018000-001c01a000  size: 002000 vdev: 16777216 words: 1
+	    [    22]    F  range: 001c02a000-001c02c000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    F  range: 001c02e000-001c032000  size: 004000 vdev: 16777216 words: 1
+	    [    24]    F  range: 001c034000-001c036000  size: 002000 vdev: 16777216 words: 1
+	    [    25]    F  range: 001c03a000-001c044000  size: 00a000 vdev: 16777216 words: 1
+	    [    26] ALLOC: txg 69 pass 1
+	    [    27]    A  range: 001c0c6000-001c0c8000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    A  range: 001c0e2000-001c0e4000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    A  range: 001c0ee000-001c0fe000  size: 010000 vdev: 16777216 words: 1
+	    [    30]    A  range: 001c102000-001c104000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    A  range: 001c10a000-001c10e000  size: 004000 vdev: 16777216 words: 1
+	    [    32]    A  range: 001c112000-001c124000  size: 012000 vdev: 16777216 words: 1
+	    [    33]    A  range: 001c128000-001c130000  size: 008000 vdev: 16777216 words: 1
+	    [    34] FREE: txg 69 pass 1
+	    [    35]    F  range: 001c06c000-001c07c000  size: 010000 vdev: 16777216 words: 1
+	    [    36]    F  range: 001c07e000-001c080000  size: 002000 vdev: 16777216 words: 1
+	    [    37]    F  range: 001c096000-001c09a000  size: 004000 vdev: 16777216 words: 1
+	    [    38]    F  range: 001c09c000-001c09e000  size: 002000 vdev: 16777216 words: 1
+	    [    39]    F  range: 001c0a0000-001c0b0000  size: 010000 vdev: 16777216 words: 1
+	    [    40]    F  range: 001c0b4000-001c0c0000  size: 00c000 vdev: 16777216 words: 1
+	    [    41] ALLOC: txg 101 pass 1
+	    [    42]    A  range: 001c130000-001c134000  size: 004000 vdev: 16777216 words: 1
+	    [    43]    A  range: 001c140000-001c144000  size: 004000 vdev: 16777216 words: 1
+	    [    44]    A  range: 001c146000-001c148000  size: 002000 vdev: 16777216 words: 1
+	    [    45]    A  range: 001c160000-001c162000  size: 002000 vdev: 16777216 words: 1
+	    [    46]    A  range: 001c16c000-001c17c000  size: 010000 vdev: 16777216 words: 1
+	    [    47]    A  range: 001c17e000-001c180000  size: 002000 vdev: 16777216 words: 1
+	    [    48]    A  range: 001c182000-001c184000  size: 002000 vdev: 16777216 words: 1
+	    [    49]    A  range: 001c186000-001c188000  size: 002000 vdev: 16777216 words: 1
+	    [    50]    A  range: 001c18a000-001c192000  size: 008000 vdev: 16777216 words: 1
+	    [    51] FREE: txg 101 pass 1
+	    [    52]    F  range: 001c082000-001c084000  size: 002000 vdev: 16777216 words: 1
+	    [    53]    F  range: 001c0c6000-001c0c8000  size: 002000 vdev: 16777216 words: 1
+	    [    54]    F  range: 001c0e2000-001c0e4000  size: 002000 vdev: 16777216 words: 1
+	    [    55]    F  range: 001c102000-001c104000  size: 002000 vdev: 16777216 words: 1
+	    [    56]    F  range: 001c10a000-001c10e000  size: 004000 vdev: 16777216 words: 1
+	    [    57]    F  range: 001c112000-001c114000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 001c128000-001c12a000  size: 002000 vdev: 16777216 words: 1
+	    [    59]    F  range: 001c12c000-001c130000  size: 004000 vdev: 16777216 words: 1
+	    [    60] ALLOC: txg 134 pass 1
+	    [    61]    A  range: 001c1a4000-001c1a6000  size: 002000 vdev: 16777216 words: 1
+	    [    62]    A  range: 001c1b4000-001c1b8000  size: 004000 vdev: 16777216 words: 1
+	    [    63]    A  range: 001c1ba000-001c1ca000  size: 010000 vdev: 16777216 words: 1
+	    [    64]    A  range: 001c1ce000-001c1d2000  size: 004000 vdev: 16777216 words: 1
+	    [    65]    A  range: 001c1d6000-001c1da000  size: 004000 vdev: 16777216 words: 1
+	    [    66]    A  range: 001c1e0000-001c1e2000  size: 002000 vdev: 16777216 words: 1
+	    [    67]    A  range: 001c1e8000-001c1ec000  size: 004000 vdev: 16777216 words: 1
+	    [    68]    A  range: 001c1ee000-001c204000  size: 016000 vdev: 16777216 words: 1
+	    [    69] FREE: txg 134 pass 1
+	    [    70]    F  range: 001c140000-001c144000  size: 004000 vdev: 16777216 words: 1
+	    [    71]    F  range: 001c146000-001c148000  size: 002000 vdev: 16777216 words: 1
+	    [    72]    F  range: 001c160000-001c162000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    F  range: 001c17e000-001c180000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    F  range: 001c182000-001c184000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 001c186000-001c188000  size: 002000 vdev: 16777216 words: 1
+	    [    76]    F  range: 001c18a000-001c192000  size: 008000 vdev: 16777216 words: 1
+	    [    77] ALLOC: txg 167 pass 1
+	    [    78]    A  range: 001c20e000-001c210000  size: 002000 vdev: 16777216 words: 1
+	    [    79]    A  range: 001c226000-001c228000  size: 002000 vdev: 16777216 words: 1
+	    [    80]    A  range: 001c238000-001c248000  size: 010000 vdev: 16777216 words: 1
+	    [    81]    A  range: 001c24c000-001c250000  size: 004000 vdev: 16777216 words: 1
+	    [    82]    A  range: 001c252000-001c254000  size: 002000 vdev: 16777216 words: 1
+	    [    83]    A  range: 001c256000-001c25c000  size: 006000 vdev: 16777216 words: 1
+	    [    84]    A  range: 001c260000-001c278000  size: 018000 vdev: 16777216 words: 1
+	    [    85] FREE: txg 167 pass 1
+	    [    86]    F  range: 001c1a4000-001c1a6000  size: 002000 vdev: 16777216 words: 1
+	    [    87]    F  range: 001c1b4000-001c1b8000  size: 004000 vdev: 16777216 words: 1
+	    [    88]    F  range: 001c1ce000-001c1d0000  size: 002000 vdev: 16777216 words: 1
+	    [    89]    F  range: 001c1e0000-001c1e2000  size: 002000 vdev: 16777216 words: 1
+	    [    90]    F  range: 001c1e8000-001c1ea000  size: 002000 vdev: 16777216 words: 1
+	    [    91]    F  range: 001c1ee000-001c204000  size: 016000 vdev: 16777216 words: 1
+	    [    92] ALLOC: txg 200 pass 1
+	    [    93]    A  range: 001c278000-001c27a000  size: 002000 vdev: 16777216 words: 1
+	    [    94]    A  range: 001c27e000-001c284000  size: 006000 vdev: 16777216 words: 1
+	    [    95]    A  range: 001c286000-001c288000  size: 002000 vdev: 16777216 words: 1
+	    [    96]    A  range: 001c28a000-001c28c000  size: 002000 vdev: 16777216 words: 1
+	    [    97]    A  range: 001c294000-001c296000  size: 002000 vdev: 16777216 words: 1
+	    [    98]    A  range: 001c2a8000-001c2aa000  size: 002000 vdev: 16777216 words: 1
+	    [    99]    A  range: 001c2b0000-001c2b2000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    A  range: 001c2b6000-001c2bc000  size: 006000 vdev: 16777216 words: 1
+	    [   101]    A  range: 001c2c0000-001c2d4000  size: 014000 vdev: 16777216 words: 1
+	    [   102]    A  range: 001c2d6000-001c2d8000  size: 002000 vdev: 16777216 words: 1
+	    [   103]    A  range: 001c2da000-001c2e2000  size: 008000 vdev: 16777216 words: 1
+	    [   104] FREE: txg 200 pass 1
+	    [   105]    F  range: 001c1ea000-001c1ec000  size: 002000 vdev: 16777216 words: 1
+	    [   106]    F  range: 001c20e000-001c210000  size: 002000 vdev: 16777216 words: 1
+	    [   107]    F  range: 001c226000-001c228000  size: 002000 vdev: 16777216 words: 1
+	    [   108]    F  range: 001c24c000-001c250000  size: 004000 vdev: 16777216 words: 1
+	    [   109]    F  range: 001c252000-001c254000  size: 002000 vdev: 16777216 words: 1
+	    [   110]    F  range: 001c256000-001c25c000  size: 006000 vdev: 16777216 words: 1
+	    [   111]    F  range: 001c260000-001c262000  size: 002000 vdev: 16777216 words: 1
+	    [   112]    F  range: 001c272000-001c278000  size: 006000 vdev: 16777216 words: 1
+	    [   113] ALLOC: txg 254 pass 1
+	    [   114]    A  range: 001c2fa000-001c2fc000  size: 002000 vdev: 16777216 words: 1
+	    [   115]    A  range: 001c306000-001c308000  size: 002000 vdev: 16777216 words: 1
+	    [   116]    A  range: 001c30c000-001c30e000  size: 002000 vdev: 16777216 words: 1
+	    [   117]    A  range: 001c312000-001c324000  size: 012000 vdev: 16777216 words: 1
+	    [   118]    A  range: 001c328000-001c32a000  size: 002000 vdev: 16777216 words: 1
+	    [   119]    A  range: 001c32e000-001c332000  size: 004000 vdev: 16777216 words: 1
+	    [   120]    A  range: 001c336000-001c338000  size: 002000 vdev: 16777216 words: 1
+	    [   121]    A  range: 001c33e000-001c340000  size: 002000 vdev: 16777216 words: 1
+	    [   122]    A  range: 001c342000-001c344000  size: 002000 vdev: 16777216 words: 1
+	    [   123]    A  range: 001c348000-001c350000  size: 008000 vdev: 16777216 words: 1
+	    [   124] FREE: txg 254 pass 1
+	    [   125]    F  range: 001c286000-001c288000  size: 002000 vdev: 16777216 words: 1
+	    [   126]    F  range: 001c28a000-001c28c000  size: 002000 vdev: 16777216 words: 1
+	    [   127]    F  range: 001c294000-001c296000  size: 002000 vdev: 16777216 words: 1
+	    [   128]    F  range: 001c2a8000-001c2aa000  size: 002000 vdev: 16777216 words: 1
+	    [   129]    F  range: 001c2b6000-001c2bc000  size: 006000 vdev: 16777216 words: 1
+	    [   130]    F  range: 001c2c0000-001c2c4000  size: 004000 vdev: 16777216 words: 1
+	    [   131]    F  range: 001c2d6000-001c2d8000  size: 002000 vdev: 16777216 words: 1
+	    [   132]    F  range: 001c2da000-001c2e0000  size: 006000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      8   offset     20000000   spacemap    259   free    63.8M
+space map object 259:
+  smp_length = 0x7a0
+  smp_alloc = 0x2c000
+	    [     0] ALLOC: txg 14 pass 1
+	    [     1]    A  range: 0020000000-002000a000  size: 00a000 vdev: 16777216 words: 1
+	    [     2]    A  range: 0020020000-0020022000  size: 002000 vdev: 16777216 words: 1
+	    [     3]    A  range: 002002a000-002002c000  size: 002000 vdev: 16777216 words: 1
+	    [     4]    A  range: 0020038000-002003a000  size: 002000 vdev: 16777216 words: 1
+	    [     5]    A  range: 002003c000-002003e000  size: 002000 vdev: 16777216 words: 1
+	    [     6]    A  range: 002004c000-002004e000  size: 002000 vdev: 16777216 words: 1
+	    [     7]    A  range: 002005a000-002005e000  size: 004000 vdev: 16777216 words: 1
+	    [     8]    A  range: 0020062000-0020064000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 0020066000-0020068000  size: 002000 vdev: 16777216 words: 1
+	    [    10]    A  range: 002006a000-002006e000  size: 004000 vdev: 16777216 words: 1
+	    [    11]    A  range: 0020070000-0020072000  size: 002000 vdev: 16777216 words: 1
+	    [    12]    A  range: 002007c000-002007e000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    A  range: 0020084000-0020088000  size: 004000 vdev: 16777216 words: 1
+	    [    14]    A  range: 0020092000-0020094000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    A  range: 00200a6000-00200a8000  size: 002000 vdev: 16777216 words: 1
+	    [    16]    A  range: 00200b0000-00200b2000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    A  range: 00200b6000-00200b8000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    A  range: 00200be000-00200d6000  size: 018000 vdev: 16777216 words: 1
+	    [    19] ALLOC: txg 39 pass 1
+	    [    20]    A  range: 00200d6000-00200da000  size: 004000 vdev: 16777216 words: 1
+	    [    21]    A  range: 00200ec000-00200ee000  size: 002000 vdev: 16777216 words: 1
+	    [    22]    A  range: 00200f6000-00200f8000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 00200fe000-0020100000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    A  range: 0020102000-0020104000  size: 002000 vdev: 16777216 words: 1
+	    [    25]    A  range: 0020110000-0020112000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    A  range: 0020116000-0020118000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    A  range: 0020126000-0020128000  size: 002000 vdev: 16777216 words: 1
+	    [    28]    A  range: 002012c000-002012e000  size: 002000 vdev: 16777216 words: 1
+	    [    29]    A  range: 002013c000-002013e000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    A  range: 0020142000-0020144000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    A  range: 0020150000-0020154000  size: 004000 vdev: 16777216 words: 1
+	    [    32]    A  range: 0020168000-002016a000  size: 002000 vdev: 16777216 words: 1
+	    [    33]    A  range: 002016e000-0020170000  size: 002000 vdev: 16777216 words: 1
+	    [    34]    A  range: 0020178000-002017a000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    A  range: 0020182000-0020184000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 0020188000-002018a000  size: 002000 vdev: 16777216 words: 1
+	    [    37]    A  range: 002018c000-00201a2000  size: 016000 vdev: 16777216 words: 1
+	    [    38] FREE: txg 39 pass 1
+	    [    39]    F  range: 0020020000-0020022000  size: 002000 vdev: 16777216 words: 1
+	    [    40]    F  range: 002002a000-002002c000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    F  range: 0020038000-002003a000  size: 002000 vdev: 16777216 words: 1
+	    [    42]    F  range: 002003c000-002003e000  size: 002000 vdev: 16777216 words: 1
+	    [    43]    F  range: 002004c000-002004e000  size: 002000 vdev: 16777216 words: 1
+	    [    44]    F  range: 002005a000-002005e000  size: 004000 vdev: 16777216 words: 1
+	    [    45]    F  range: 0020062000-0020064000  size: 002000 vdev: 16777216 words: 1
+	    [    46]    F  range: 0020066000-0020068000  size: 002000 vdev: 16777216 words: 1
+	    [    47]    F  range: 002007c000-002007e000  size: 002000 vdev: 16777216 words: 1
+	    [    48]    F  range: 0020084000-0020088000  size: 004000 vdev: 16777216 words: 1
+	    [    49]    F  range: 0020092000-0020094000  size: 002000 vdev: 16777216 words: 1
+	    [    50]    F  range: 00200a6000-00200a8000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    F  range: 00200b0000-00200b2000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    F  range: 00200b6000-00200b8000  size: 002000 vdev: 16777216 words: 1
+	    [    53]    F  range: 00200be000-00200d6000  size: 018000 vdev: 16777216 words: 1
+	    [    54] ALLOC: txg 72 pass 1
+	    [    55]    A  range: 00201ac000-00201ae000  size: 002000 vdev: 16777216 words: 1
+	    [    56]    A  range: 00201b2000-00201b4000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    A  range: 00201c6000-00201ca000  size: 004000 vdev: 16777216 words: 1
+	    [    58]    A  range: 00201dc000-00201de000  size: 002000 vdev: 16777216 words: 1
+	    [    59]    A  range: 00201e0000-00201e2000  size: 002000 vdev: 16777216 words: 1
+	    [    60]    A  range: 00201f0000-00201f2000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    A  range: 00201f8000-00201fa000  size: 002000 vdev: 16777216 words: 1
+	    [    62]    A  range: 002020a000-002020c000  size: 002000 vdev: 16777216 words: 1
+	    [    63]    A  range: 0020210000-0020212000  size: 002000 vdev: 16777216 words: 1
+	    [    64]    A  range: 002021e000-0020222000  size: 004000 vdev: 16777216 words: 1
+	    [    65]    A  range: 0020234000-0020236000  size: 002000 vdev: 16777216 words: 1
+	    [    66]    A  range: 002023a000-002023c000  size: 002000 vdev: 16777216 words: 1
+	    [    67]    A  range: 0020242000-0020244000  size: 002000 vdev: 16777216 words: 1
+	    [    68]    A  range: 002024e000-0020250000  size: 002000 vdev: 16777216 words: 1
+	    [    69]    A  range: 0020254000-002026c000  size: 018000 vdev: 16777216 words: 1
+	    [    70] FREE: txg 72 pass 1
+	    [    71]    F  range: 00200d6000-00200d8000  size: 002000 vdev: 16777216 words: 1
+	    [    72]    F  range: 00200ec000-00200ee000  size: 002000 vdev: 16777216 words: 1
+	    [    73]    F  range: 00200f6000-00200f8000  size: 002000 vdev: 16777216 words: 1
+	    [    74]    F  range: 00200fe000-0020100000  size: 002000 vdev: 16777216 words: 1
+	    [    75]    F  range: 0020110000-0020112000  size: 002000 vdev: 16777216 words: 1
+	    [    76]    F  range: 0020116000-0020118000  size: 002000 vdev: 16777216 words: 1
+	    [    77]    F  range: 0020126000-0020128000  size: 002000 vdev: 16777216 words: 1
+	    [    78]    F  range: 002012c000-002012e000  size: 002000 vdev: 16777216 words: 1
+	    [    79]    F  range: 002013c000-002013e000  size: 002000 vdev: 16777216 words: 1
+	    [    80]    F  range: 0020142000-0020144000  size: 002000 vdev: 16777216 words: 1
+	    [    81]    F  range: 0020150000-0020154000  size: 004000 vdev: 16777216 words: 1
+	    [    82]    F  range: 0020168000-002016a000  size: 002000 vdev: 16777216 words: 1
+	    [    83]    F  range: 002016e000-0020170000  size: 002000 vdev: 16777216 words: 1
+	    [    84]    F  range: 0020178000-002017a000  size: 002000 vdev: 16777216 words: 1
+	    [    85]    F  range: 0020182000-0020184000  size: 002000 vdev: 16777216 words: 1
+	    [    86]    F  range: 0020188000-002018a000  size: 002000 vdev: 16777216 words: 1
+	    [    87]    F  range: 002018c000-00201a2000  size: 016000 vdev: 16777216 words: 1
+	    [    88] ALLOC: txg 105 pass 1
+	    [    89]    A  range: 002026c000-0020270000  size: 004000 vdev: 16777216 words: 1
+	    [    90]    A  range: 0020272000-0020280000  size: 00e000 vdev: 16777216 words: 1
+	    [    91]    A  range: 0020282000-0020288000  size: 006000 vdev: 16777216 words: 1
+	    [    92]    A  range: 002028a000-002028e000  size: 004000 vdev: 16777216 words: 1
+	    [    93]    A  range: 0020296000-002029c000  size: 006000 vdev: 16777216 words: 1
+	    [    94]    A  range: 00202a6000-00202a8000  size: 002000 vdev: 16777216 words: 1
+	    [    95]    A  range: 00202aa000-00202ac000  size: 002000 vdev: 16777216 words: 1
+	    [    96]    A  range: 00202b4000-00202b6000  size: 002000 vdev: 16777216 words: 1
+	    [    97]    A  range: 00202bc000-00202be000  size: 002000 vdev: 16777216 words: 1
+	    [    98]    A  range: 00202d0000-00202d4000  size: 004000 vdev: 16777216 words: 1
+	    [    99]    A  range: 00202ea000-00202ec000  size: 002000 vdev: 16777216 words: 1
+	    [   100]    A  range: 00202ee000-00202f0000  size: 002000 vdev: 16777216 words: 1
+	    [   101]    A  range: 0020304000-0020306000  size: 002000 vdev: 16777216 words: 1
+	    [   102]    A  range: 0020308000-002030a000  size: 002000 vdev: 16777216 words: 1
+	    [   103]    A  range: 002031a000-002031e000  size: 004000 vdev: 16777216 words: 1
+	    [   104]    A  range: 0020326000-0020328000  size: 002000 vdev: 16777216 words: 1
+	    [   105]    A  range: 0020334000-0020338000  size: 004000 vdev: 16777216 words: 1
+	    [   106]    A  range: 0020340000-0020342000  size: 002000 vdev: 16777216 words: 1
+	    [   107]    A  range: 0020350000-0020354000  size: 004000 vdev: 16777216 words: 1
+	    [   108]    A  range: 002035a000-0020376000  size: 01c000 vdev: 16777216 words: 1
+	    [   109] FREE: txg 105 pass 1
+	    [   110]    F  range: 00200d8000-00200da000  size: 002000 vdev: 16777216 words: 1
+	    [   111]    F  range: 0020102000-0020104000  size: 002000 vdev: 16777216 words: 1
+	    [   112]    F  range: 00201ac000-00201ae000  size: 002000 vdev: 16777216 words: 1
+	    [   113]    F  range: 00201b2000-00201b4000  size: 002000 vdev: 16777216 words: 1
+	    [   114]    F  range: 00201c6000-00201ca000  size: 004000 vdev: 16777216 words: 1
+	    [   115]    F  range: 00201dc000-00201de000  size: 002000 vdev: 16777216 words: 1
+	    [   116]    F  range: 00201e0000-00201e2000  size: 002000 vdev: 16777216 words: 1
+	    [   117]    F  range: 00201f0000-00201f2000  size: 002000 vdev: 16777216 words: 1
+	    [   118]    F  range: 00201f8000-00201fa000  size: 002000 vdev: 16777216 words: 1
+	    [   119]    F  range: 002020a000-002020c000  size: 002000 vdev: 16777216 words: 1
+	    [   120]    F  range: 0020210000-0020212000  size: 002000 vdev: 16777216 words: 1
+	    [   121]    F  range: 002021e000-0020222000  size: 004000 vdev: 16777216 words: 1
+	    [   122]    F  range: 0020234000-0020236000  size: 002000 vdev: 16777216 words: 1
+	    [   123]    F  range: 002023a000-002023c000  size: 002000 vdev: 16777216 words: 1
+	    [   124]    F  range: 0020242000-0020244000  size: 002000 vdev: 16777216 words: 1
+	    [   125]    F  range: 002024e000-0020250000  size: 002000 vdev: 16777216 words: 1
+	    [   126]    F  range: 0020254000-002026c000  size: 018000 vdev: 16777216 words: 1
+	    [   127] ALLOC: txg 138 pass 1
+	    [   128]    A  range: 0020386000-0020388000  size: 002000 vdev: 16777216 words: 1
+	    [   129]    A  range: 002038c000-002038e000  size: 002000 vdev: 16777216 words: 1
+	    [   130]    A  range: 0020398000-002039a000  size: 002000 vdev: 16777216 words: 1
+	    [   131]    A  range: 002039c000-002039e000  size: 002000 vdev: 16777216 words: 1
+	    [   132]    A  range: 00203a8000-00203aa000  size: 002000 vdev: 16777216 words: 1
+	    [   133]    A  range: 00203ba000-00203bc000  size: 002000 vdev: 16777216 words: 1
+	    [   134]    A  range: 00203c0000-00203c4000  size: 004000 vdev: 16777216 words: 1
+	    [   135]    A  range: 00203d4000-00203d6000  size: 002000 vdev: 16777216 words: 1
+	    [   136]    A  range: 00203d8000-00203da000  size: 002000 vdev: 16777216 words: 1
+	    [   137]    A  range: 00203de000-00203e0000  size: 002000 vdev: 16777216 words: 1
+	    [   138]    A  range: 00203f0000-00203f2000  size: 002000 vdev: 16777216 words: 1
+	    [   139]    A  range: 00203f4000-00203f6000  size: 002000 vdev: 16777216 words: 1
+	    [   140]    A  range: 00203fc000-0020400000  size: 004000 vdev: 16777216 words: 1
+	    [   141]    A  range: 0020402000-0020406000  size: 004000 vdev: 16777216 words: 1
+	    [   142]    A  range: 0020408000-002040e000  size: 006000 vdev: 16777216 words: 1
+	    [   143]    A  range: 0020410000-002041a000  size: 00a000 vdev: 16777216 words: 1
+	    [   144]    A  range: 0020426000-0020428000  size: 002000 vdev: 16777216 words: 1
+	    [   145]    A  range: 002042a000-002042c000  size: 002000 vdev: 16777216 words: 1
+	    [   146]    A  range: 0020432000-0020434000  size: 002000 vdev: 16777216 words: 1
+	    [   147]    A  range: 002043c000-002043e000  size: 002000 vdev: 16777216 words: 1
+	    [   148]    A  range: 0020440000-0020444000  size: 004000 vdev: 16777216 words: 1
+	    [   149]    A  range: 0020450000-0020452000  size: 002000 vdev: 16777216 words: 1
+	    [   150]    A  range: 0020456000-0020458000  size: 002000 vdev: 16777216 words: 1
+	    [   151]    A  range: 002045a000-0020478000  size: 01e000 vdev: 16777216 words: 1
+	    [   152] FREE: txg 138 pass 1
+	    [   153]    F  range: 002026c000-002026e000  size: 002000 vdev: 16777216 words: 1
+	    [   154]    F  range: 0020272000-0020274000  size: 002000 vdev: 16777216 words: 1
+	    [   155]    F  range: 0020276000-002027a000  size: 004000 vdev: 16777216 words: 1
+	    [   156]    F  range: 002027c000-0020280000  size: 004000 vdev: 16777216 words: 1
+	    [   157]    F  range: 0020284000-0020288000  size: 004000 vdev: 16777216 words: 1
+	    [   158]    F  range: 002028c000-002028e000  size: 002000 vdev: 16777216 words: 1
+	    [   159]    F  range: 0020296000-002029c000  size: 006000 vdev: 16777216 words: 1
+	    [   160]    F  range: 00202a6000-00202a8000  size: 002000 vdev: 16777216 words: 1
+	    [   161]    F  range: 00202aa000-00202ac000  size: 002000 vdev: 16777216 words: 1
+	    [   162]    F  range: 00202b4000-00202b6000  size: 002000 vdev: 16777216 words: 1
+	    [   163]    F  range: 00202bc000-00202be000  size: 002000 vdev: 16777216 words: 1
+	    [   164]    F  range: 00202d0000-00202d4000  size: 004000 vdev: 16777216 words: 1
+	    [   165]    F  range: 00202ea000-00202ec000  size: 002000 vdev: 16777216 words: 1
+	    [   166]    F  range: 00202ee000-00202f0000  size: 002000 vdev: 16777216 words: 1
+	    [   167]    F  range: 0020304000-0020306000  size: 002000 vdev: 16777216 words: 1
+	    [   168]    F  range: 0020308000-002030a000  size: 002000 vdev: 16777216 words: 1
+	    [   169]    F  range: 002031a000-002031e000  size: 004000 vdev: 16777216 words: 1
+	    [   170]    F  range: 0020326000-0020328000  size: 002000 vdev: 16777216 words: 1
+	    [   171]    F  range: 0020334000-0020338000  size: 004000 vdev: 16777216 words: 1
+	    [   172]    F  range: 0020340000-0020342000  size: 002000 vdev: 16777216 words: 1
+	    [   173]    F  range: 0020350000-0020354000  size: 004000 vdev: 16777216 words: 1
+	    [   174]    F  range: 002035a000-0020376000  size: 01c000 vdev: 16777216 words: 1
+	    [   175] ALLOC: txg 171 pass 1
+	    [   176]    A  range: 002047a000-002047e000  size: 004000 vdev: 16777216 words: 1
+	    [   177]    A  range: 0020488000-002048a000  size: 002000 vdev: 16777216 words: 1
+	    [   178]    A  range: 002048c000-002048e000  size: 002000 vdev: 16777216 words: 1
+	    [   179]    A  range: 002049e000-00204a0000  size: 002000 vdev: 16777216 words: 1
+	    [   180]    A  range: 00204a2000-00204a4000  size: 002000 vdev: 16777216 words: 1
+	    [   181]    A  range: 00204c0000-00204c2000  size: 002000 vdev: 16777216 words: 1
+	    [   182]    A  range: 00204c4000-00204c6000  size: 002000 vdev: 16777216 words: 1
+	    [   183]    A  range: 00204d4000-00204d6000  size: 002000 vdev: 16777216 words: 1
+	    [   184]    A  range: 00204d8000-00204da000  size: 002000 vdev: 16777216 words: 1
+	    [   185]    A  range: 00204ee000-00204f2000  size: 004000 vdev: 16777216 words: 1
+	    [   186]    A  range: 0020506000-0020508000  size: 002000 vdev: 16777216 words: 1
+	    [   187]    A  range: 002050e000-0020510000  size: 002000 vdev: 16777216 words: 1
+	    [   188]    A  range: 002051c000-002051e000  size: 002000 vdev: 16777216 words: 1
+	    [   189]    A  range: 0020522000-0020524000  size: 002000 vdev: 16777216 words: 1
+	    [   190]    A  range: 0020526000-002052a000  size: 004000 vdev: 16777216 words: 1
+	    [   191]    A  range: 0020536000-0020538000  size: 002000 vdev: 16777216 words: 1
+	    [   192]    A  range: 002053e000-0020540000  size: 002000 vdev: 16777216 words: 1
+	    [   193]    A  range: 0020542000-002055e000  size: 01c000 vdev: 16777216 words: 1
+	    [   194] FREE: txg 171 pass 1
+	    [   195]    F  range: 0020386000-0020388000  size: 002000 vdev: 16777216 words: 1
+	    [   196]    F  range: 002038c000-002038e000  size: 002000 vdev: 16777216 words: 1
+	    [   197]    F  range: 0020398000-002039a000  size: 002000 vdev: 16777216 words: 1
+	    [   198]    F  range: 002039c000-002039e000  size: 002000 vdev: 16777216 words: 1
+	    [   199]    F  range: 00203ba000-00203bc000  size: 002000 vdev: 16777216 words: 1
+	    [   200]    F  range: 00203c0000-00203c2000  size: 002000 vdev: 16777216 words: 1
+	    [   201]    F  range: 00203d4000-00203d6000  size: 002000 vdev: 16777216 words: 1
+	    [   202]    F  range: 00203d8000-00203da000  size: 002000 vdev: 16777216 words: 1
+	    [   203]    F  range: 00203f0000-00203f2000  size: 002000 vdev: 16777216 words: 1
+	    [   204]    F  range: 00203f4000-00203f6000  size: 002000 vdev: 16777216 words: 1
+	    [   205]    F  range: 00203fe000-0020400000  size: 002000 vdev: 16777216 words: 1
+	    [   206]    F  range: 0020426000-0020428000  size: 002000 vdev: 16777216 words: 1
+	    [   207]    F  range: 002042a000-002042c000  size: 002000 vdev: 16777216 words: 1
+	    [   208]    F  range: 002043c000-002043e000  size: 002000 vdev: 16777216 words: 1
+	    [   209]    F  range: 0020440000-0020444000  size: 004000 vdev: 16777216 words: 1
+	    [   210]    F  range: 0020450000-0020452000  size: 002000 vdev: 16777216 words: 1
+	    [   211]    F  range: 0020456000-0020458000  size: 002000 vdev: 16777216 words: 1
+	    [   212]    F  range: 002045a000-002045e000  size: 004000 vdev: 16777216 words: 1
+	    [   213]    F  range: 0020460000-0020478000  size: 018000 vdev: 16777216 words: 1
+	    [   214] ALLOC: txg 203 pass 1
+	    [   215]    A  range: 002055e000-0020560000  size: 002000 vdev: 16777216 words: 1
+	    [   216]    A  range: 002056c000-0020570000  size: 004000 vdev: 16777216 words: 1
+	    [   217]    A  range: 0020576000-0020578000  size: 002000 vdev: 16777216 words: 1
+	    [   218] FREE: txg 203 pass 1
+	    [   219]    F  range: 00203fc000-00203fe000  size: 002000 vdev: 16777216 words: 1
+	    [   220]    F  range: 0020402000-0020406000  size: 004000 vdev: 16777216 words: 1
+	    [   221]    F  range: 0020408000-002040e000  size: 006000 vdev: 16777216 words: 1
+	    [   222]    F  range: 0020410000-002041a000  size: 00a000 vdev: 16777216 words: 1
+	    [   223]    F  range: 0020432000-0020434000  size: 002000 vdev: 16777216 words: 1
+	    [   224]    F  range: 002047a000-002047c000  size: 002000 vdev: 16777216 words: 1
+	    [   225]    F  range: 0020488000-002048a000  size: 002000 vdev: 16777216 words: 1
+	    [   226]    F  range: 002048c000-002048e000  size: 002000 vdev: 16777216 words: 1
+	    [   227]    F  range: 002049e000-00204a0000  size: 002000 vdev: 16777216 words: 1
+	    [   228]    F  range: 00204a2000-00204a4000  size: 002000 vdev: 16777216 words: 1
+	    [   229]    F  range: 00204c0000-00204c2000  size: 002000 vdev: 16777216 words: 1
+	    [   230]    F  range: 00204c4000-00204c6000  size: 002000 vdev: 16777216 words: 1
+	    [   231]    F  range: 00204d4000-00204d6000  size: 002000 vdev: 16777216 words: 1
+	    [   232]    F  range: 00204d8000-00204da000  size: 002000 vdev: 16777216 words: 1
+	    [   233]    F  range: 00204ee000-00204f2000  size: 004000 vdev: 16777216 words: 1
+	    [   234]    F  range: 0020506000-0020508000  size: 002000 vdev: 16777216 words: 1
+	    [   235]    F  range: 002050e000-0020510000  size: 002000 vdev: 16777216 words: 1
+	    [   236]    F  range: 002051c000-002051e000  size: 002000 vdev: 16777216 words: 1
+	    [   237]    F  range: 0020522000-0020524000  size: 002000 vdev: 16777216 words: 1
+	    [   238]    F  range: 0020536000-0020538000  size: 002000 vdev: 16777216 words: 1
+	    [   239]    F  range: 002053e000-0020540000  size: 002000 vdev: 16777216 words: 1
+	    [   240]    F  range: 0020544000-002055e000  size: 01a000 vdev: 16777216 words: 1
+	    [   241] FREE: txg 254 pass 1
+	    [   242]    F  range: 002056c000-0020570000  size: 004000 vdev: 16777216 words: 1
+	    [   243]    F  range: 0020576000-0020578000  size: 002000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab      9   offset     24000000   spacemap    413   free    62.2M
+space map object 413:
+  smp_length = 0x98
+  smp_alloc = 0x1ca000
+	    [     0] ALLOC: txg 211 pass 1
+	    [     1]    A  range: 0024000000-0024012000  size: 012000 vdev: 16777216 words: 1
+	    [     2]    A  range: 0024018000-002407a000  size: 062000 vdev: 16777216 words: 1
+	    [     3]    A  range: 00240a4000-00240a6000  size: 002000 vdev: 16777216 words: 1
+	    [     4]    A  range: 00240ac000-002410e000  size: 062000 vdev: 16777216 words: 1
+	    [     5]    A  range: 002412a000-0024134000  size: 00a000 vdev: 16777216 words: 1
+	    [     6]    A  range: 0024136000-00241be000  size: 088000 vdev: 16777216 words: 1
+	    [     7] ALLOC: txg 254 pass 1
+	    [     8]    A  range: 00241cc000-0024260000  size: 094000 vdev: 16777216 words: 1
+	    [     9]    A  range: 0024262000-0024270000  size: 00e000 vdev: 16777216 words: 1
+	    [    10] FREE: txg 254 pass 1
+	    [    11]    F  range: 0024000000-0024012000  size: 012000 vdev: 16777216 words: 1
+	    [    12]    F  range: 0024018000-002401a000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    F  range: 00240ac000-00240ae000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    F  range: 002412a000-002412e000  size: 004000 vdev: 16777216 words: 1
+	    [    15]    F  range: 0024130000-0024134000  size: 004000 vdev: 16777216 words: 1
+	    [    16]    F  range: 0024136000-0024138000  size: 002000 vdev: 16777216 words: 1
+	    [    17]    F  range: 002413a000-0024140000  size: 006000 vdev: 16777216 words: 1
+	    [    18]    F  range: 00241a2000-00241be000  size: 01c000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab     10   offset     28000000   spacemap    412   free    63.6M
+space map object 412:
+  smp_length = 0x208
+  smp_alloc = 0x6a000
+	    [     0] ALLOC: txg 214 pass 1
+	    [     1]    A  range: 0028000000-0028002000  size: 002000 vdev: 16777216 words: 1
+	    [     2]    A  range: 0028004000-0028006000  size: 002000 vdev: 16777216 words: 1
+	    [     3]    A  range: 002800a000-0028010000  size: 006000 vdev: 16777216 words: 1
+	    [     4]    A  range: 0028012000-002801e000  size: 00c000 vdev: 16777216 words: 1
+	    [     5]    A  range: 002802e000-0028030000  size: 002000 vdev: 16777216 words: 1
+	    [     6]    A  range: 0028034000-0028036000  size: 002000 vdev: 16777216 words: 1
+	    [     7]    A  range: 002803a000-002803c000  size: 002000 vdev: 16777216 words: 1
+	    [     8]    A  range: 0028046000-0028048000  size: 002000 vdev: 16777216 words: 1
+	    [     9]    A  range: 002805e000-0028062000  size: 004000 vdev: 16777216 words: 1
+	    [    10]    A  range: 002806c000-002806e000  size: 002000 vdev: 16777216 words: 1
+	    [    11]    A  range: 002807e000-0028082000  size: 004000 vdev: 16777216 words: 1
+	    [    12]    A  range: 0028088000-002808a000  size: 002000 vdev: 16777216 words: 1
+	    [    13]    A  range: 002809c000-002809e000  size: 002000 vdev: 16777216 words: 1
+	    [    14]    A  range: 00280a0000-00280a2000  size: 002000 vdev: 16777216 words: 1
+	    [    15]    A  range: 00280b4000-00280b6000  size: 002000 vdev: 16777216 words: 1
+	    [    16]    A  range: 00280be000-00280c2000  size: 004000 vdev: 16777216 words: 1
+	    [    17]    A  range: 00280d6000-00280d8000  size: 002000 vdev: 16777216 words: 1
+	    [    18]    A  range: 00280da000-00280dc000  size: 002000 vdev: 16777216 words: 1
+	    [    19]    A  range: 00280ec000-00280ee000  size: 002000 vdev: 16777216 words: 1
+	    [    20]    A  range: 00280f0000-00280f2000  size: 002000 vdev: 16777216 words: 1
+	    [    21]    A  range: 00280f4000-00280f8000  size: 004000 vdev: 16777216 words: 1
+	    [    22]    A  range: 0028106000-0028108000  size: 002000 vdev: 16777216 words: 1
+	    [    23]    A  range: 002810c000-002810e000  size: 002000 vdev: 16777216 words: 1
+	    [    24]    A  range: 0028112000-0028116000  size: 004000 vdev: 16777216 words: 1
+	    [    25]    A  range: 0028124000-0028126000  size: 002000 vdev: 16777216 words: 1
+	    [    26]    A  range: 002812a000-002812c000  size: 002000 vdev: 16777216 words: 1
+	    [    27]    A  range: 0028130000-002814c000  size: 01c000 vdev: 16777216 words: 1
+	    [    28] ALLOC: txg 254 pass 1
+	    [    29]    A  range: 002814c000-002814e000  size: 002000 vdev: 16777216 words: 1
+	    [    30]    A  range: 002815c000-002815e000  size: 002000 vdev: 16777216 words: 1
+	    [    31]    A  range: 0028162000-0028164000  size: 002000 vdev: 16777216 words: 1
+	    [    32]    A  range: 0028166000-0028168000  size: 002000 vdev: 16777216 words: 1
+	    [    33]    A  range: 0028178000-002817c000  size: 004000 vdev: 16777216 words: 1
+	    [    34]    A  range: 002818a000-002818c000  size: 002000 vdev: 16777216 words: 1
+	    [    35]    A  range: 0028194000-0028196000  size: 002000 vdev: 16777216 words: 1
+	    [    36]    A  range: 002819c000-00281a2000  size: 006000 vdev: 16777216 words: 1
+	    [    37]    A  range: 00281a4000-00281a6000  size: 002000 vdev: 16777216 words: 1
+	    [    38]    A  range: 00281a8000-00281b2000  size: 00a000 vdev: 16777216 words: 1
+	    [    39]    A  range: 00281ba000-00281c4000  size: 00a000 vdev: 16777216 words: 1
+	    [    40]    A  range: 00281ca000-00281cc000  size: 002000 vdev: 16777216 words: 1
+	    [    41]    A  range: 00281d0000-00281d2000  size: 002000 vdev: 16777216 words: 1
+	    [    42]    A  range: 00281d4000-00281d6000  size: 002000 vdev: 16777216 words: 1
+	    [    43]    A  range: 00281e0000-00281e2000  size: 002000 vdev: 16777216 words: 1
+	    [    44]    A  range: 00281e4000-00281fc000  size: 018000 vdev: 16777216 words: 1
+	    [    45] FREE: txg 254 pass 1
+	    [    46]    F  range: 0028000000-0028002000  size: 002000 vdev: 16777216 words: 1
+	    [    47]    F  range: 0028004000-0028006000  size: 002000 vdev: 16777216 words: 1
+	    [    48]    F  range: 002800a000-0028010000  size: 006000 vdev: 16777216 words: 1
+	    [    49]    F  range: 0028012000-002801e000  size: 00c000 vdev: 16777216 words: 1
+	    [    50]    F  range: 002802e000-0028030000  size: 002000 vdev: 16777216 words: 1
+	    [    51]    F  range: 0028034000-0028036000  size: 002000 vdev: 16777216 words: 1
+	    [    52]    F  range: 002803a000-002803c000  size: 002000 vdev: 16777216 words: 1
+	    [    53]    F  range: 0028046000-0028048000  size: 002000 vdev: 16777216 words: 1
+	    [    54]    F  range: 002805e000-0028062000  size: 004000 vdev: 16777216 words: 1
+	    [    55]    F  range: 002807e000-0028082000  size: 004000 vdev: 16777216 words: 1
+	    [    56]    F  range: 002809c000-002809e000  size: 002000 vdev: 16777216 words: 1
+	    [    57]    F  range: 00280a0000-00280a2000  size: 002000 vdev: 16777216 words: 1
+	    [    58]    F  range: 00280b4000-00280b6000  size: 002000 vdev: 16777216 words: 1
+	    [    59]    F  range: 00280be000-00280c2000  size: 004000 vdev: 16777216 words: 1
+	    [    60]    F  range: 00280f6000-00280f8000  size: 002000 vdev: 16777216 words: 1
+	    [    61]    F  range: 0028112000-0028116000  size: 004000 vdev: 16777216 words: 1
+	    [    62]    F  range: 0028132000-0028140000  size: 00e000 vdev: 16777216 words: 1
+	    [    63]    F  range: 0028142000-0028146000  size: 004000 vdev: 16777216 words: 1
+	    [    64]    F  range: 002814a000-002814c000  size: 002000 vdev: 16777216 words: 1
+	Flush data:
+	unflushed txg=254
+
+	metaslab     11   offset     2c000000   spacemap      0   free      64M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     12   offset     30000000   spacemap      0   free      64M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     13   offset     34000000   spacemap      0   free      64M
+	Flush data:
+	unflushed txg=0
+
+
+
+Log Space Maps in Pool:
+Log Spacemap object 113 txg 254
+space map object 113:
+  smp_length = 0x728
+  smp_alloc = 0xfffffffffffbe000
+	    [     0] FREE: txg 254 pass 1
+	    [     1]    F  range: 0020006000-0020008000  size: 002000 vdev: 000000 words: 2
+	    [     2] FREE: txg 254 pass 1
+	    [     3]    F  range: 000000c000-000000e000  size: 002000 vdev: 000000 words: 2
+	    [     4] ALLOC: txg 254 pass 1
+	    [     5]    A  range: 001c350000-001c352000  size: 002000 vdev: 000000 words: 2
+	    [     6] FREE: txg 254 pass 1
+	    [     7]    F  range: 001c34e000-001c350000  size: 002000 vdev: 000000 words: 2
+	    [     8] ALLOC: txg 254 pass 1
+	    [     9]    A  range: 0018822000-0018824000  size: 002000 vdev: 000000 words: 2
+	    [    10] FREE: txg 254 pass 1
+	    [    11]    F  range: 0018820000-0018822000  size: 002000 vdev: 000000 words: 2
+	    [    12] ALLOC: txg 254 pass 1
+	    [    13]    A  range: 000c25a000-000c25c000  size: 002000 vdev: 000000 words: 2
+	    [    14] FREE: txg 254 pass 1
+	    [    15]    F  range: 000c258000-000c25a000  size: 002000 vdev: 000000 words: 2
+	    [    16] ALLOC: txg 254 pass 1
+	    [    17]    A  range: 0005682000-0005684000  size: 002000 vdev: 000000 words: 2
+	    [    18] FREE: txg 254 pass 1
+	    [    19]    F  range: 0005680000-0005682000  size: 002000 vdev: 000000 words: 2
+	    [    20] ALLOC: txg 254 pass 1
+	    [    21]    A  range: 00143e8000-00143ea000  size: 002000 vdev: 000000 words: 2
+	    [    22] FREE: txg 254 pass 1
+	    [    23]    F  range: 00143e2000-00143e4000  size: 002000 vdev: 000000 words: 2
+	    [    24] ALLOC: txg 254 pass 1
+	    [    25]    A  range: 0010866000-0010868000  size: 002000 vdev: 000000 words: 2
+	    [    26] FREE: txg 254 pass 1
+	    [    27]    F  range: 0010860000-0010862000  size: 002000 vdev: 000000 words: 2
+	    [    28] ALLOC: txg 254 pass 1
+	    [    29]    A  range: 00281fc000-0028204000  size: 008000 vdev: 000000 words: 2
+	    [    30] FREE: txg 254 pass 1
+	    [    31]    F  range: 00281f2000-00281f8000  size: 006000 vdev: 000000 words: 2
+	    [    32] ALLOC: txg 254 pass 1
+	    [    33]    A  range: 0008410000-0008412000  size: 002000 vdev: 000000 words: 2
+	    [    34] FREE: txg 254 pass 1
+	    [    35]    F  range: 000800c000-000800e000  size: 002000 vdev: 000000 words: 2
+	    [    36] ALLOC: txg 254 pass 1
+	    [    37]    A  range: 0024270000-0024272000  size: 002000 vdev: 000000 words: 2
+	    [    38] ALLOC: txg 254 pass 2
+	    [    39]    A  range: 0008412000-000841a000  size: 008000 vdev: 000000 words: 2
+	    [    40] FREE: txg 254 pass 2
+	    [    41]    F  range: 0008398000-000839a000  size: 002000 vdev: 000000 words: 2
+	    [    42]    F  range: 00083a0000-00083a2000  size: 002000 vdev: 000000 words: 2
+	    [    43]    F  range: 00083cc000-00083ce000  size: 002000 vdev: 000000 words: 2
+	    [    44]    F  range: 00083d4000-00083d8000  size: 004000 vdev: 000000 words: 2
+	    [    45]    F  range: 00083f4000-00083f6000  size: 002000 vdev: 000000 words: 2
+	    [    46] ALLOC: txg 254 pass 2
+	    [    47]    A  range: 0024272000-002427a000  size: 008000 vdev: 000000 words: 2
+	    [    48] FREE: txg 254 pass 2
+	    [    49]    F  range: 0024138000-002413a000  size: 002000 vdev: 000000 words: 2
+	    [    50]    F  range: 0024140000-0024142000  size: 002000 vdev: 000000 words: 2
+	    [    51]    F  range: 00241cc000-00241ce000  size: 002000 vdev: 000000 words: 2
+	    [    52]    F  range: 00241d4000-00241d8000  size: 004000 vdev: 000000 words: 2
+	    [    53]    F  range: 0024254000-0024256000  size: 002000 vdev: 000000 words: 2
+	    [    54] ALLOC: txg 254 pass 2
+	    [    55]    A  range: 000c25c000-000c264000  size: 008000 vdev: 000000 words: 2
+	    [    56] FREE: txg 254 pass 2
+	    [    57]    F  range: 000c20c000-000c20e000  size: 002000 vdev: 000000 words: 2
+	    [    58]    F  range: 000c212000-000c214000  size: 002000 vdev: 000000 words: 2
+	    [    59]    F  range: 000c21c000-000c21e000  size: 002000 vdev: 000000 words: 2
+	    [    60]    F  range: 000c24a000-000c24c000  size: 002000 vdev: 000000 words: 2
+	    [    61]    F  range: 000c254000-000c258000  size: 004000 vdev: 000000 words: 2
+	    [    62] ALLOC: txg 254 pass 2
+	    [    63]    A  range: 0005684000-000568c000  size: 008000 vdev: 000000 words: 2
+	    [    64] FREE: txg 254 pass 2
+	    [    65]    F  range: 00055b4000-00055b6000  size: 002000 vdev: 000000 words: 2
+	    [    66]    F  range: 00055ba000-00055bc000  size: 002000 vdev: 000000 words: 2
+	    [    67]    F  range: 0005604000-0005606000  size: 002000 vdev: 000000 words: 2
+	    [    68]    F  range: 0005672000-0005674000  size: 002000 vdev: 000000 words: 2
+	    [    69]    F  range: 000567c000-0005680000  size: 004000 vdev: 000000 words: 2
+	    [    70] ALLOC: txg 254 pass 2
+	    [    71]    A  range: 001c352000-001c358000  size: 006000 vdev: 000000 words: 2
+	    [    72] FREE: txg 254 pass 2
+	    [    73]    F  range: 001c2e0000-001c2e2000  size: 002000 vdev: 000000 words: 2
+	    [    74]    F  range: 001c312000-001c314000  size: 002000 vdev: 000000 words: 2
+	    [    75]    F  range: 001c336000-001c338000  size: 002000 vdev: 000000 words: 2
+	    [    76]    F  range: 001c33e000-001c340000  size: 002000 vdev: 000000 words: 2
+	    [    77]    F  range: 001c342000-001c344000  size: 002000 vdev: 000000 words: 2
+	    [    78]    F  range: 001c348000-001c34c000  size: 004000 vdev: 000000 words: 2
+	    [    79] ALLOC: txg 254 pass 2
+	    [    80]    A  range: 0018824000-001882a000  size: 006000 vdev: 000000 words: 2
+	    [    81] FREE: txg 254 pass 2
+	    [    82]    F  range: 0018726000-0018728000  size: 002000 vdev: 000000 words: 2
+	    [    83]    F  range: 00187a0000-00187a2000  size: 002000 vdev: 000000 words: 2
+	    [    84]    F  range: 0018808000-001880a000  size: 002000 vdev: 000000 words: 2
+	    [    85]    F  range: 0018810000-0018812000  size: 002000 vdev: 000000 words: 2
+	    [    86]    F  range: 0018814000-0018816000  size: 002000 vdev: 000000 words: 2
+	    [    87]    F  range: 001881a000-001881e000  size: 004000 vdev: 000000 words: 2
+	    [    88] ALLOC: txg 254 pass 2
+	    [    89]    A  range: 0028204000-0028228000  size: 024000 vdev: 000000 words: 2
+	    [    90] FREE: txg 254 pass 2
+	    [    91]    F  range: 00280d6000-00280d8000  size: 002000 vdev: 000000 words: 2
+	    [    92]    F  range: 00280da000-00280dc000  size: 002000 vdev: 000000 words: 2
+	    [    93]    F  range: 00280ec000-00280ee000  size: 002000 vdev: 000000 words: 2
+	    [    94]    F  range: 00280f0000-00280f2000  size: 002000 vdev: 000000 words: 2
+	    [    95]    F  range: 0028106000-0028108000  size: 002000 vdev: 000000 words: 2
+	    [    96]    F  range: 002810c000-002810e000  size: 002000 vdev: 000000 words: 2
+	    [    97]    F  range: 002812a000-002812c000  size: 002000 vdev: 000000 words: 2
+	    [    98]    F  range: 0028140000-0028142000  size: 002000 vdev: 000000 words: 2
+	    [    99]    F  range: 0028146000-002814a000  size: 004000 vdev: 000000 words: 2
+	    [   100]    F  range: 002815c000-002815e000  size: 002000 vdev: 000000 words: 2
+	    [   101]    F  range: 0028162000-0028164000  size: 002000 vdev: 000000 words: 2
+	    [   102]    F  range: 0028178000-002817c000  size: 004000 vdev: 000000 words: 2
+	    [   103]    F  range: 002818a000-002818c000  size: 002000 vdev: 000000 words: 2
+	    [   104]    F  range: 0028194000-0028196000  size: 002000 vdev: 000000 words: 2
+	    [   105]    F  range: 00281ac000-00281ae000  size: 002000 vdev: 000000 words: 2
+	    [   106]    F  range: 00281ca000-00281cc000  size: 002000 vdev: 000000 words: 2
+	    [   107]    F  range: 00281d0000-00281d2000  size: 002000 vdev: 000000 words: 2
+	    [   108]    F  range: 00281d4000-00281d6000  size: 002000 vdev: 000000 words: 2
+	    [   109]    F  range: 00281e0000-00281e2000  size: 002000 vdev: 000000 words: 2
+	    [   110]    F  range: 00281e4000-00281ec000  size: 008000 vdev: 000000 words: 2
+	    [   111]    F  range: 00281ee000-00281f2000  size: 004000 vdev: 000000 words: 2
+	    [   112]    F  range: 00281f8000-00281fc000  size: 004000 vdev: 000000 words: 2
+	    [   113] ALLOC: txg 254 pass 2
+	    [   114]    A  range: 00143ea000-00143f8000  size: 00e000 vdev: 000000 words: 2
+	    [   115] FREE: txg 254 pass 2
+	    [   116]    F  range: 001437c000-001437e000  size: 002000 vdev: 000000 words: 2
+	    [   117]    F  range: 001438e000-0014390000  size: 002000 vdev: 000000 words: 2
+	    [   118]    F  range: 00143ac000-00143ae000  size: 002000 vdev: 000000 words: 2
+	    [   119]    F  range: 00143b8000-00143ba000  size: 002000 vdev: 000000 words: 2
+	    [   120]    F  range: 00143d4000-00143d6000  size: 002000 vdev: 000000 words: 2
+	    [   121]    F  range: 00143dc000-00143e2000  size: 006000 vdev: 000000 words: 2
+	    [   122]    F  range: 00143e4000-00143e8000  size: 004000 vdev: 000000 words: 2
+	    [   123] ALLOC: txg 254 pass 2
+	    [   124]    A  range: 0010868000-0010876000  size: 00e000 vdev: 000000 words: 2
+	    [   125] FREE: txg 254 pass 2
+	    [   126]    F  range: 00107b4000-00107b6000  size: 002000 vdev: 000000 words: 2
+	    [   127]    F  range: 00107c6000-00107c8000  size: 002000 vdev: 000000 words: 2
+	    [   128]    F  range: 0010828000-001082a000  size: 002000 vdev: 000000 words: 2
+	    [   129]    F  range: 0010836000-0010838000  size: 002000 vdev: 000000 words: 2
+	    [   130]    F  range: 0010852000-0010854000  size: 002000 vdev: 000000 words: 2
+	    [   131]    F  range: 001085a000-0010860000  size: 006000 vdev: 000000 words: 2
+	    [   132]    F  range: 0010862000-0010866000  size: 004000 vdev: 000000 words: 2
+
+Log Space Map Obsolete Entry Statistics:
+96       valid entries out of 96       - txg 254
+96       valid entries out of 96       - total
+

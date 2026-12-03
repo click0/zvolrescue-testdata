@@ -1,0 +1,364 @@
+[
+ {
+  "id": "control-sat-freebsd14",
+  "description": "Nothing damaged and nothing told, on a pool made on FreeBSD 14 by the OpenZFS 2.2 of its base system, on GPT partitions: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-freebsd14/vm/disk-8k": "ok",
+   "sat-freebsd14/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-freebsd14": "ok",
+    "sat-freebsd14/fs": "ok",
+    "sat-freebsd14/fs@s0": "ok",
+    "sat-freebsd14/fs@s1": "ok",
+    "sat-freebsd14/fs@s2": "ok",
+    "sat-freebsd14/fs@s3": "ok",
+    "sat-freebsd14/vm": "ok",
+    "sat-freebsd14/vm@s0": "ok",
+    "sat-freebsd14/vm@s1": "ok",
+    "sat-freebsd14/vm@s2": "ok",
+    "sat-freebsd14/vm@s3": "ok",
+    "sat-freebsd14@s0": "ok",
+    "sat-freebsd14@s1": "ok",
+    "sat-freebsd14@s2": "ok",
+    "sat-freebsd14@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 245": "ok",
+    "txg 245 features": "ok",
+    "txg 226": "ok",
+    "txg 226 features": "ok",
+    "txg 225": "ok",
+    "txg 225 features": "ok",
+    "txg 218": "ok",
+    "txg 218 features": "ok",
+    "txg 214": "ok",
+    "txg 214 features": "ok",
+    "txg 211": "ok",
+    "txg 211 features": "ok",
+    "txg 207": "ok",
+    "txg 207 features": "ok",
+    "txg 203": "ok",
+    "txg 203 features": "ok",
+    "txg 200": "ok",
+    "txg 200 features": "ok",
+    "txg 196": "ok",
+    "txg 196 features": "ok",
+    "txg 192": "ok",
+    "txg 192 features": "ok",
+    "txg 189": "ok",
+    "txg 189 features": "ok",
+    "txg 185": "ok",
+    "txg 185 features": "ok",
+    "txg 174": "ok",
+    "txg 174 features": "ok",
+    "txg 167": "ok",
+    "txg 167 features": "ok",
+    "txg 163": "ok",
+    "txg 163 features": "ok",
+    "txg 156": "ok",
+    "txg 156 features": "ok",
+    "txg 152": "ok",
+    "txg 152 features": "ok",
+    "txg 145": "ok",
+    "txg 145 features": "ok",
+    "txg 141": "ok",
+    "txg 141 features": "ok",
+    "txg 138": "ok",
+    "txg 138 features": "ok",
+    "txg 134": "ok",
+    "txg 134 features": "ok"
+   },
+   "txgs": [
+    134,
+    138,
+    141,
+    145,
+    152,
+    156,
+    163,
+    167,
+    174,
+    185,
+    189,
+    192,
+    196,
+    200,
+    203,
+    207,
+    211,
+    214,
+    218,
+    225,
+    226,
+    245,
+    254
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-freebsd14/vm/disk-16k": "ok",
+    "sat-freebsd14/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-freebsd14/vm/disk-16k": [
+     "c0027, born at txg 218"
+    ],
+    "sat-freebsd14/vm/disk-8k": [
+     "c0030, born at txg 214"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 254": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-freebsd14-v1"
+ },
+ {
+  "id": "data-sat-freebsd14-one-member",
+  "description": "Two fifths of the written space of one disk zeroed, on a pool made by OpenZFS 2.2 on FreeBSD 14",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-freebsd14/vm/disk-8k": "ok",
+   "sat-freebsd14/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-freebsd14": "ok",
+    "sat-freebsd14/fs": "ok",
+    "sat-freebsd14/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    254
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 254": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-freebsd14-v1"
+ },
+ {
+  "id": "member-sat-freebsd14-missing-one",
+  "description": "One disk of the raidz1 absent, on a pool made by OpenZFS 2.2 on FreeBSD 14",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-freebsd14/vm/disk-8k": "ok",
+   "sat-freebsd14/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-freebsd14": "ok",
+    "sat-freebsd14/fs": "ok",
+    "sat-freebsd14/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    254
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 254": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-freebsd14-v1"
+ },
+ {
+  "id": "partition-sat-freebsd14-gpt-zeroed",
+  "description": "The protective MBR and the primary GPT of one disk zeroed, its backup at the end kept, on a pool made by OpenZFS 2.2 on FreeBSD 14",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-freebsd14/vm/disk-8k": "ok",
+   "sat-freebsd14/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-freebsd14": "ok",
+    "sat-freebsd14/fs": "ok",
+    "sat-freebsd14/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    254
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 254": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-freebsd14-v1"
+ }
+]
