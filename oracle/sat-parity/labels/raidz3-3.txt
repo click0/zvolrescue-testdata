@@ -1,0 +1,69 @@
+------------------------------------
+LABEL 0 
+------------------------------------
+    version: 5000
+    name: 'sat-parity'
+    state: 1
+    txg: 282
+    pool_guid: 3967193861560243924
+    errata: 0
+    min_alloc: 512
+    max_alloc: 8192
+    hostid: 786426563
+    hostname: 'runnervm5g69j'
+    top_guid: 12189317394511320912
+    guid: 7340906914839884571
+    vdev_children: 2
+    vdev_tree:
+        type: 'raidz'
+        id: 0
+        guid: 12189317394511320912
+        nparity: 3
+        metaslab_array: 263
+        metaslab_shift: 27
+        ashift: 12
+        asize: 1318584320
+        min_alloc: 4096
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 7658334092640833312
+            path: '/var/tmp/sat/members/raidz3-0.img'
+            DTL: 311
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 6009692878988701380
+            path: '/var/tmp/sat/members/raidz3-1.img'
+            DTL: 310
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 10551654517482626051
+            path: '/var/tmp/sat/members/raidz3-2.img'
+            DTL: 309
+            create_txg: 4
+        children[3]:
+            type: 'file'
+            id: 3
+            guid: 7340906914839884571
+            path: '/var/tmp/sat/members/raidz3-3.img'
+            DTL: 308
+            create_txg: 4
+        children[4]:
+            type: 'file'
+            id: 4
+            guid: 18391465167444903184
+            path: '/var/tmp/sat/members/raidz3-4.img'
+            DTL: 307
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+        org.openzfs:draid
+        com.klarasystems:vdev_zaps_v2
+    labels = 0 1 2 3 
