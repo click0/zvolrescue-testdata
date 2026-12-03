@@ -2,7 +2,7 @@ size	2.25G
 capacity	4%
 altroot	-
 health	DEGRADED
-guid	3967193861560243924
+guid	14567754658531055615
 version	-
 bootfs	-
 delegation	on
@@ -19,11 +19,11 @@ ashift	12
 comment	-
 expandsize	-
 freeing	0
-fragmentation	3%
+fragmentation	4%
 leaked	0
 multihost	off
 checkpoint	-
-load_guid	9949721413736281167
+load_guid	7143093577098640135
 autotrim	off
 compatibility	off
 bcloneused	0
@@ -31,7 +31,7 @@ bclonesaved	0
 bcloneratio	1.00x
 dedup_table_size	0
 dedup_table_quota	auto
-last_scrubbed_txg	130
+last_scrubbed_txg	129
 feature@async_destroy	enabled
 feature@empty_bpobj	active
 feature@lz4_compress	active

@@ -1,5 +1,5 @@
         version: 5000
-        txg: 187
-        pool_guid: 3967193861560243924
+        txg: 189
+        pool_guid: 14567754658531055615
                 ashift: 12
                 ashift: 12

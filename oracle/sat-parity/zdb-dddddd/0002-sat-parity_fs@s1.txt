@@ -1,24 +1,24 @@
-Dataset sat-parity/fs@s1 [ZPL], ID 296, cr_txg 122, 1.33M, 57 objects, rootbp DVA[0]=<0:366c000:4000> DVA[1]=<1:3ac4000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=119L/119P fill=57 cksum=0000000ef786fc43:00002857d5c3bdbd:0039bc759b6bf729:3a50834fc10f4bed
+Dataset sat-parity/fs@s1 [ZPL], ID 147, cr_txg 121, 1.32M, 57 objects, rootbp DVA[0]=<0:372c000:4000> DVA[1]=<1:3d0c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=118L/118P fill=57 cksum=0000000f5d57619a:000028e6468d429a:0039d9751708f48d:39d57c6246b061ab
 
     Deadlist: 158K (42K/42K comp), 2 entries
 
-    mintxg 0 -> obj 273: object 273, 0 blkptrs, 0
+    mintxg 0 -> obj 89: object 89, 0 blkptrs, 0
 
-    mintxg 1 -> obj 290: object 290, 14 blkptrs, 158K
-	1:3540000:4000 0:2998000:4000 4000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3220000:4000 0:27f0000:4000 4000L/1000P F=0 B=43/43 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	EMBEDDED et=0 200L/3dP B=65
-	EMBEDDED et=0 200L/3dP B=65
-	EMBEDDED et=0 200L/3dP B=65
-	1:3560000:4000 0:29b8000:4000 1000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3558000:4000 0:29b0000:4000 20000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3554000:4000 0:29ac000:4000 20000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3550000:4000 0:29a8000:4000 20000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:354c000:4000 0:29a4000:4000 20000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3548000:4000 0:29a0000:4000 20000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:3544000:4000 0:299c000:4000 4000L/1000P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	0:24e0000:4000 1:2f58000:4000 4000L/1000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
-	1:353c000:4000 0:2994000:4000 800L/800P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+    mintxg 1 -> obj 142: object 142, 14 blkptrs, 158K
+	1:3228000:4000 0:27ec000:4000 4000L/1000P F=0 B=39/39 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23fc000:4000 1:2edc000:4000 4000L/1000P F=0 B=17/17 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	EMBEDDED et=0 200L/3dP B=61
+	EMBEDDED et=0 200L/3dP B=61
+	EMBEDDED et=0 200L/3dP B=61
+	1:3760000:4000 0:2a54000:4000 1000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3758000:4000 0:2a4c000:4000 20000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3754000:4000 0:2a48000:4000 20000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3750000:4000 0:2a44000:4000 20000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:374c000:4000 0:2a40000:4000 20000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3748000:4000 0:2a3c000:4000 20000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23f8000:4000 1:2ed8000:4000 4000L/1000P F=0 B=17/17 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3740000:4000 0:2a34000:4000 4000L/1000P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	1:3738000:4000 0:2a30000:4000 800L/800P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
 
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
@@ -26,22 +26,22 @@ Dataset sat-parity/fs@s1 [ZPL], ID 296, cr_txg 122, 1.33M, 57 objects, rootbp DV
 	dnode flags: USED_BYTES 
 	dnode maxblkid: 12
 Indirect blocks:
-               0 L5      0:3664000:4000 1:3abc000:4000 20000L/1000P F=57 B=119/119 cksum=00000085d48ac8be:0001ec0d0e20dc2b:038b1215155fad06:5dd77f90e80dc269
-               0  L4     0:3660000:4000 1:3ab8000:4000 20000L/1000P F=57 B=119/119 cksum=00000086a1ba0c51:0001eeee2fb5a1fa:0390494a0851faa7:64321b3ffce7ba70
-               0   L3    0:365c000:4000 1:3ab4000:4000 20000L/1000P F=57 B=119/119 cksum=000000861a4f5f97:0001ecdde8f25eae:038c41e4d7bf3b3b:5ef268709d2bdf97
-               0    L2   0:3658000:4000 1:3ab0000:4000 20000L/1000P F=57 B=119/119 cksum=00000085f723a8b3:0001ec525593b0fc:038b2cb47fe04de6:5d831bee014b0c96
-               0     L1  0:3654000:4000 1:3aac000:4000 20000L/1000P F=57 B=119/119 cksum=00000099424cfa68:000211df4b46a9e1:03984db86d4f198f:2eb58fff4bdc18b2
-               0      L0 1:37b0000:4000 0:2b84000:4000 4000L/1000P F=15 B=86/86 cksum=000000673e17b8d7:0001390774d8a26f:01e91e4afaca5cf1:0c27707f5e225f64
-            4000      L0 0:364c000:4000 1:3aa4000:4000 4000L/1000P F=5 B=119/119 cksum=0000002f6dcf58b0:0000ab61d78abf7e:0136b7f9f33d2215:78e05037e2c9f5c2
-           10000      L0 0:32ac000:4000 1:39b0000:4000 4000L/1000P F=12 B=108/108 cksum=0000005d03151976:00012cc2cca6cf2f:01efe15749a6e931:2b4b9a6cc3c7ec1c
-           20000      L0 0:3650000:4000 1:3aa8000:4000 4000L/1000P F=11 B=119/119 cksum=000000561cf300c7:00011b8b37a0963f:01da71791a23c811:19913e8a7ee7c3be
-           30000      L0 1:33bc000:4000 0:28cc000:4000 4000L/1000P F=14 B=54/54 cksum=0000005c8f5b8ce1:0001220ac7627f2d:01d137dc75f7e410:fcd42b3bb1b7dd51
+               0 L5      0:3724000:4000 1:3d04000:4000 20000L/1000P F=57 B=118/118 cksum=0000008700293efa:0001f0e1ca6bec98:0394fa1c2510fd5c:6b5132ddcaab8793
+               0  L4     0:3720000:4000 1:3d00000:4000 20000L/1000P F=57 B=118/118 cksum=000000875c26caae:0001f1cc292266af:0395efa344aba01d:6ba023fffc5337d5
+               0   L3    0:371c000:4000 1:3cfc000:4000 20000L/1000P F=57 B=118/118 cksum=0000008828b8b7d2:0001f4f4a76420c4:039c2ed3d20f4e0a:73def6007f62d20c
+               0    L2   0:3718000:4000 1:3cf8000:4000 20000L/1000P F=57 B=118/118 cksum=00000086d59de58c:0001efbce897cb7c:0391e573a02e9168:665677a8bee24fff
+               0     L1  0:3714000:4000 1:3cf4000:4000 20000L/1000P F=57 B=118/118 cksum=000000977e76cebb:00020be97dbcdd12:038e2a5109de47b6:2320b60e8926ac91
+               0      L0 1:3744000:4000 0:2a38000:4000 4000L/1000P F=23 B=61/61 cksum=00000096df8f3367:00018d3a85da0d06:023008339ad622a7:2d95d38d952fdb73
+            4000      L0 0:3710000:4000 1:3cf0000:4000 4000L/1000P F=5 B=118/118 cksum=00000025aa082c57:000086c19daa0705:00f1fe2ab0a2042e:22d9e9a8c0eb3943
+           10000      L0 0:2fc8000:4000 1:3b00000:4000 4000L/1000P F=9 B=96/96 cksum=00000046d5bd7549:0000f064669b3e24:019c30061a06cb7a:dc14847b947eef69
+           20000      L0 0:370c000:4000 1:3cec000:4000 4000L/1000P F=12 B=118/118 cksum=00000058d48dbd44:00012076337a96b7:01dcbea1bad32a93:165a8938b3a404ee
+           30000      L0 0:3368000:4000 1:3bf4000:4000 4000L/1000P F=8 B=107/107 cksum=0000003e0ef4b5b6:0000d4c77b3719b5:017013a96f14f064:ac419b7ab636512b
 
-		segment [0000000000000200, 0000000000002000) size 7.50K
+		segment [0000000000000200, 0000000000003000) size 11.5K
 		segment [0000000000004000, 0000000000004a00) size 2.50K
-		segment [0000000000010000, 0000000000011800) size    6K
-		segment [0000000000020000, 0000000000021600) size 5.50K
-		segment [0000000000030000, 0000000000031c00) size    7K
+		segment [0000000000010000, 0000000000011200) size 4.50K
+		segment [0000000000020000, 0000000000021800) size    6K
+		segment [0000000000030000, 0000000000031000) size    4K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
         -1    1   128K    512      0     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit=inherit)
@@ -49,10 +49,10 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 512 bytes, 2 entries
 
-		0 = 1195392 
+		0 = 1193728 
 		obj-0 = 52 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3eP B=119
+               0 L0 EMBEDDED et=0 200L/3dP B=118
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -62,10 +62,10 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 512 bytes, 2 entries
 
+		0 = 1193728 
 		obj-0 = 52 
-		0 = 1195392 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3eP B=119
+               0 L0 EMBEDDED et=0 200L/3dP B=118
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -76,9 +76,9 @@ Indirect blocks:
 	microzap: 512 bytes, 2 entries
 
 		obj-0 = 52 
-		0 = 1195392 
+		0 = 1193728 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3eP B=119
+               0 L0 EMBEDDED et=0 200L/3dP B=118
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -88,21 +88,21 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 1024 bytes, 13 entries
 
-		defaultprojectquota = 0 
-		defaultgroupobjquota = 0 
 		normalization = 0 
-		SA_ATTRS = 32 
-		casesensitivity = 0 
-		defaultgroupquota = 0 
-		DELETE_QUEUE = 33 
-		defaultprojectobjquota = 0 
-		ROOT = 34 
-		utf8only = 0 
 		VERSION = 5 
-		defaultuserobjquota = 0 
 		defaultuserquota = 0 
+		ROOT = 34 
+		SA_ATTRS = 32 
+		defaultprojectquota = 0 
+		casesensitivity = 0 
+		defaultprojectobjquota = 0 
+		defaultgroupquota = 0 
+		defaultuserobjquota = 0 
+		defaultgroupobjquota = 0 
+		utf8only = 0 
+		DELETE_QUEUE = 33 
 Indirect blocks:
-               0 L0 1:2c4000:4000 0:2c8000:4000 400L/400P F=1 B=15/15 cksum=00000012ee22ec7e:00000b52b2aade2d:0003c91ab6095e8f:00eaa31715818277
+               0 L0 1:2ac000:4000 0:2b0000:4000 400L/400P F=1 B=14/14 cksum=00000013176ebe1e:00000b7babe4daed:0003dd82d66ac02f:00f1707735f76277
 
 		segment [0000000000000000, 0000000000000400) size    1K
 
@@ -114,11 +114,11 @@ Indirect blocks:
 	path	/dir
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	17
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	40755
 	size	24
 	parent	34
@@ -127,30 +127,30 @@ Indirect blocks:
 	projid	0
 	microzap: 1536 bytes, 22 entries
 
-		b15 = 261 (type: Regular File)
-		b8 = 391 (type: Regular File)
-		b2 = 386 (type: Regular File)
-		b5 = 389 (type: Regular File)
-		b12 = 133 (type: Regular File)
-		b18 = 13 (type: Regular File)
-		b16 = 12 (type: Regular File)
-		b1 = 385 (type: Regular File)
-		b6 = 7 (type: Regular File)
-		b11 = 392 (type: Regular File)
-		b19 = 14 (type: Regular File)
+		b1 = 5 (type: Regular File)
+		b19 = 19 (type: Regular File)
+		b13 = 11 (type: Regular File)
 		sub = 3 (type: Directory)
-		b13 = 393 (type: Regular File)
-		hard = 4 (type: Regular File)
-		b4 = 129 (type: Regular File)
-		b3 = 388 (type: Regular File)
-		b9 = 9 (type: Regular File)
-		b14 = 134 (type: Regular File)
-		b10 = 131 (type: Regular File)
-		b7 = 257 (type: Regular File)
-		b0 = 256 (type: Regular File)
-		b17 = 262 (type: Regular File)
+		hard = 384 (type: Regular File)
+		b14 = 13 (type: Regular File)
+		b6 = 386 (type: Regular File)
+		b2 = 129 (type: Regular File)
+		b8 = 258 (type: Regular File)
+		b10 = 9 (type: Regular File)
+		b17 = 17 (type: Regular File)
+		b5 = 257 (type: Regular File)
+		b15 = 14 (type: Regular File)
+		b7 = 132 (type: Regular File)
+		b0 = 4 (type: Regular File)
+		b12 = 261 (type: Regular File)
+		b18 = 265 (type: Regular File)
+		b16 = 389 (type: Regular File)
+		b4 = 6 (type: Regular File)
+		b9 = 134 (type: Regular File)
+		b3 = 385 (type: Regular File)
+		b11 = 388 (type: Regular File)
 Indirect blocks:
-               0 L0 0:24b0000:4000 1:2f44000:4000 600L/600P F=1 B=20/20 cksum=0000001016be56b6:00000cbdd2fb3972:0006717436ac122b:0271bac08471ff9c
+               0 L0 0:23ec000:4000 1:2ecc000:4000 600L/600P F=1 B=17/17 cksum=000000110ad51bd6:00000e2a0cf4f132:000781e995aefb2b:02f9f5704b99993c
 
 		segment [0000000000000000, 0000000000000600) size 1.50K
 
@@ -162,11 +162,11 @@ Indirect blocks:
 	path	/dir/sub
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	17
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	40755
 	size	3
 	parent	2
@@ -175,73 +175,97 @@ Indirect blocks:
 	projid	0
 	microzap: 512 bytes, 1 entries
 
-		link = 137 (type: Symbolic Link)
+		link = 20 (type: Symbolic Link)
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/2fP B=20
+               0 L0 EMBEDDED et=0 200L/2fP B=17
 
 		segment [0000000000000000, 0000000000000200) size   512
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         4    1   128K     2K  6.50K     512     2K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+         4    1   128K    512  6.50K     512    512  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/hard
+	path	/dir/b0
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	17
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
-	size	1704
+	size	512
 	parent	2
-	links	2
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:3a4000:4000 800L/800P F=1 B=17/17 cksum=0000005f9145dd65:00006dee0b20fd13:004a7bd8e95b5749:254cf0419eb2df27
-
-		segment [0000000000000000, 0000000000000800) size    2K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         5    1   128K  6.50K  6.50K     512  6.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f4.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	6516
-	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:23a0000:4000 1a00L/1000P F=1 B=18/18 cksum=000000ad6c977aab:0001bf8c1f81b71b:027d8d1dce11444b:8c4b19f3dd638ee8
+               0 L0 0:3a0000:4000 200L/200P F=1 B=16/16 cksum=00000045904ebfcb:00001249b343e65d:0003251d94c71e44:0068396b6b3a9cf8
 
-		segment [0000000000000000, 0000000000001a00) size 6.50K
+		segment [0000000000000000, 0000000000000200) size   512
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         6    1   128K    10K    13K     512    10K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+         5    1   128K  2.50K  6.50K     512  2.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b1
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
+	mode	100644
+	size	2560
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:398000:4000 a00L/a00P F=1 B=16/16 cksum=0000014c3a7aa3f9:0001a8c90c665669:01694dcd07d50e4a:e5b786934580c75b
+
+		segment [0000000000000000, 0000000000000a00) size 2.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         6    1   128K  8.50K    19K     512  8.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b4
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
+	mode	100644
+	size	8704
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:384000:c000 2200L/2200P F=1 B=16/16 cksum=0000043ff5b8e011:0011fdc34ac7d009:32e6c712b3249e15:22db87ed946b2415
+
+		segment [0000000000000000, 0000000000002200) size 8.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         7    1   128K    10K    13K     512    10K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
 	path	/f5.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
 	size	10125
 	parent	34
@@ -249,191 +273,289 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:240000:8000 2800L/2000P F=1 B=18/18 cksum=000001065de0dc6c:0005ff726201f2b5:12620134ed8a7ce0:18e9781f3f204f89
+               0 L0 0:164000:8000 2800L/2000P F=1 B=17/17 cksum=000001065de0dc6c:0005ff726201f2b5:12620134ed8a7ce0:18e9781f3f204f89
 
 		segment [0000000000000000, 0000000000002800) size   10K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         7    1   128K  12.5K    19K     512  12.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+         8    1   128K  14.5K    13K     512  14.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b6
+	path	/f6.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	12800
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:2310000:c000 3200L/3200P F=1 B=18/18 cksum=00000630c1bda824:0026c8569f7c83d3:a1fac33e87769952:1c630545f6f22c0a
-
-		segment [0000000000000000, 0000000000003200) size 12.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         8    1   128K  19.5K    19K     512  19.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f7.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	19749
+	size	14536
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:2328000:c000 4e00L/3000P F=1 B=18/18 cksum=000001e217e82dc4:000edddc6faf29e0:40471415c99e8449:95c2ec9d600cc38e
+               0 L0 0:16c000:8000 3a00L/2000P F=1 B=17/17 cksum=0000016f1b3bd405:00071d187edb1dd3:14015616705d1bd5:d3580af9b2d102b0
 
-		segment [0000000000000000, 0000000000004e00) size 19.5K
+		segment [0000000000000000, 0000000000003a00) size 14.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-         9    1   128K  18.5K  25.5K     512  18.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+         9    1   128K  20.5K  25.5K     512  20.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b9
+	path	/dir/b10
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	18944
+	size	20992
 	parent	2
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:98000:10000 4a00L/4a00P F=1 B=18/18 cksum=0000093f0a745158:0055777f94f758de:0fbadadaba7cb349:6999687f903cf54e
+               0 L0 0:178000:10000 5200L/5200P F=1 B=17/17 cksum=00000a3ff1b6b55f:00690e402e809903:cf699f38c780bf98:aac5c25b159341b2
 
-		segment [0000000000000000, 0000000000004a00) size 18.5K
+		segment [0000000000000000, 0000000000005200) size 20.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        10    1   128K  66.5K    32K     512  66.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        10    1   128K  56.5K  25.5K     512  56.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/f13.txt
+	path	/f12.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	67869
+	size	57844
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:22d0000:14000 10a00L/7000P F=1 B=18/18 cksum=0000065982902cd0:0059ea254af25170:4a6e0b022c9ee3d2:b5c096eea2843577
+               0 L0 0:e0000:10000 e200L/6000P F=1 B=17/17 cksum=0000053525cfb864:003f806c973a675b:fc460bed979e6bba:7926be8190d57069
 
-		segment [0000000000000000, 0000000000010a00) size 66.5K
+		segment [0000000000000000, 000000000000e200) size 56.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        11    1   128K  88.5K  44.5K     512  88.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        11    1   128K  26.5K    32K     512  26.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/f15.txt
+	path	/dir/b13
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	90325
+	size	27136
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:22d4000:14000 6a00L/6a00P F=1 B=17/17 cksum=00000d29b814bc63:00ad8871661faac8:f94f4f1a7eb01e79:8f2b39d91236aa81
+
+		segment [0000000000000000, 0000000000006a00) size 26.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        12    1   128K    77K    32K     512    77K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f14.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	78696
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:236c000:1c000 16200L/a000P F=1 B=18/18 cksum=00000875954225b7:00b5851273d3d07e:6f5b2ffb2b053baf:650036f906a957f4
+               0 L0 0:22e8000:14000 13400L/8000P F=1 B=17/17 cksum=00000756aff0859e:0075bb55bf6e73c0:ead4ac93d824ca4a:eabae99f925be87e
 
-		segment [0000000000000000, 0000000000016200) size 88.5K
+		segment [0000000000000000, 0000000000013400) size   77K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        12    1   128K  32.5K  38.5K     512  32.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        13    1   128K  28.5K    32K     512  28.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b16
+	path	/dir/b14
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	33280
+	size	29184
 	parent	2
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:218000:18000 8200L/8200P F=1 B=18/18 cksum=000010418d341b5c:0108d171f960133e:31245188dbd99961:2cdc4e27703add25
+               0 L0 0:231c000:14000 7200L/7200P F=1 B=17/17 cksum=00000e3c94b3f4db:00cb4c59dcad22a5:88479245fdddd283:5274c8f6bc218de7
 
-		segment [0000000000000000, 0000000000008200) size 32.5K
+		segment [0000000000000000, 0000000000007200) size 28.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        13    1   128K  36.5K  44.5K     512  36.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        14    1   128K  30.5K    32K     512  30.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b18
+	path	/dir/b15
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
-	size	37376
+	size	31232
 	parent	2
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:2284000:1c000 9200L/9200P F=1 B=18/18 cksum=00001247f3e8e89d:014e561321ff8f23:e015056d3cd9c486:b06a5b2dbbd2c064
+               0 L0 0:22b4000:14000 7a00L/7a00P F=1 B=17/17 cksum=00000f4620a18791:00e93c1745a069c9:3e7f506b840a7c5d:4b866f7ea584d5c9
 
-		segment [0000000000000000, 0000000000009200) size 36.5K
+		segment [0000000000000000, 0000000000007a00) size 30.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        14    1   128K  38.5K  44.5K     512  38.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        15    1   128K   100K    51K     512   100K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f16.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	102756
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:1e0000:20000 19200L/b000P F=1 B=17/17 cksum=00000987834a7637:00db1abe017c8167:843ed936ad1b4a53:acff251948d1d39c
+
+		segment [0000000000000000, 0000000000019200) size  100K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        16    1   128K   114K    51K     512   114K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f17.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	115989
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:2404000:20000 1c600L/c000P F=1 B=17/17 cksum=00000ac1b7ed287b:0104c68154dd711b:2743f2195f3735bc:315736b279415716
+
+		segment [0000000000000000, 000000000001c600) size  114K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        17    1   128K  34.5K  38.5K     512  34.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b17
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	35328
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:b0000:18000 8a00L/8a00P F=1 B=17/17 cksum=0000112b5beb9a01:0126edf9d8848e42:3281b84d722de544:e679b7caffd03701
+
+		segment [0000000000000000, 0000000000008a00) size 34.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        18    2   128K   128K  84.5K     512   256K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 1
+	path	/f19.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	144861
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L1  0:2400000:4000 1:2ee0000:4000 20000L/1000P F=2 B=17/17 cksum=0000008a46420e07:0001f83e2aa4361a:039a2e2a8338dad9:67bad797680569ff
+               0  L0 0:23ac000:24000 20000L/e000P F=1 B=17/17 cksum=00000c211fba082c:016309d1e1215c01:d1f17a8a947cf40f:3fe703e0b7a67788
+           20000  L0 0:1b8000:8000 20000L/2000P F=1 B=17/17 cksum=000001c1ce1fff6b:00076d433d97e408:134cfaab0f76827a:07f6d698102b9079
+
+		segment [0000000000000000, 0000000000040000) size  256K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        19    1   128K  38.5K  44.5K     512  38.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
 	path	/dir/b19
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	19
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
 	size	39424
 	parent	2
@@ -441,23 +563,45 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:24bc000:1c000 9a00L/9a00P F=1 B=20/20 cksum=000013303cf21bde:01731de318b34003:aa6b34170f773ec7:f739a7ae7446ed37
+               0 L0 0:2350000:1c000 9a00L/9a00P F=1 B=17/17 cksum=000013303cf21bde:01731de318b34003:aa6b34170f773ec7:f739a7ae7446ed37
 
 		segment [0000000000000000, 0000000000009a00) size 38.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-        15    1   128K     3K     8K     512     3K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+        20    1   128K    512      0     512    512    0.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               185   bonus  System attributes
+	dnode flags: USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/sub/link
+	target	../f1.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	120777
+	size	9
+	parent	3
+	links	1
+	pflags	40800000104
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        21    1   128K     3K     8K     512     3K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/r1-0.txt
+	path	/r0-0.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:39 2026
-	mtime	Thu Dec  3 20:03:39 2026
-	ctime	Thu Dec  3 20:03:39 2026
-	crtime	Thu Dec  3 20:03:39 2026
-	gen	86
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	26
 	mode	100644
 	size	3000
 	parent	34
@@ -465,9 +609,57 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 1:37a8000:4000 c00L/c00P F=1 B=86/86 cksum=000000a816147b72:0001016a19ef6178:0102a8fda0af2f4b:c3725f6077413e11
+               0 L0 1:2f7c000:4000 c00L/c00P F=1 B=26/26 cksum=000000a795ed4e5b:0000fed1fa9fcf0b:00fe4c35f1ce89be:bef96867ddc7fe57
 
 		segment [0000000000000000, 0000000000000c00) size    3K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        22    1   128K     6K     8K     512     6K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r0-2.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	50
+	mode	100644
+	size	6000
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 1:34b4000:4000 1800L/1000P F=1 B=50/50 cksum=0000009f510f008c:0001b63bf6b3d2cd:028b76e782db3d82:adb4229eff4b2deb
+
+		segment [0000000000000000, 0000000000001800) size    6K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        23    1   128K  7.50K     8K     512  7.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r0-3.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	61
+	mode	100644
+	size	7500
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 1:373c000:4000 1e00L/1000P F=1 B=61/61 cksum=000000c6ecb05da8:0001d8688d5fa5bc:028a3e5dce291340:8eef91b352e3ffed
+
+		segment [0000000000000000, 0000000000001e00) size 7.50K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
         32    1   128K    512      0     512    512  100.00  SA master node (K=inherit) (Z=inherit=inherit)
@@ -478,7 +670,7 @@ Indirect blocks:
 		LAYOUTS = 36 
 		REGISTRY = 35 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/41P B=15
+               0 L0 EMBEDDED et=0 200L/41P B=14
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -489,7 +681,7 @@ Indirect blocks:
 	microzap: 512 bytes, 0 entries
 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/1cP B=15
+               0 L0 EMBEDDED et=0 200L/1cP B=14
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -501,11 +693,11 @@ Indirect blocks:
 	path	/
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:36 2026
-	mtime	Thu Dec  3 20:03:39 2026
-	ctime	Thu Dec  3 20:03:39 2026
-	crtime	Thu Dec  3 20:03:36 2026
-	gen	15
+	atime	Thu Dec  3 20:16:12 2026
+	mtime	Thu Dec  3 20:16:15 2026
+	ctime	Thu Dec  3 20:16:15 2026
+	crtime	Thu Dec  3 20:16:12 2026
+	gen	14
 	mode	40755
 	size	31
 	parent	34
@@ -514,37 +706,37 @@ Indirect blocks:
 	projid	0
 	microzap: 2048 bytes, 29 entries
 
-		r0-1.txt = 264 (type: Regular File)
-		f2.txt = 4 (type: Regular File)
-		f5.txt = 6 (type: Regular File)
-		r1-1.txt = 265 (type: Regular File)
-		f13.txt = 10 (type: Regular File)
-		f14.txt = 394 (type: Regular File)
-		f4.txt = 5 (type: Regular File)
-		f3.txt = 387 (type: Regular File)
-		r0-0.txt = 263 (type: Regular File)
-		f15.txt = 11 (type: Regular File)
-		r1-0.txt = 15 (type: Regular File)
-		f12.txt = 260 (type: Regular File)
-		f18.txt = 396 (type: Regular File)
-		r1-3.txt = 266 (type: Regular File)
-		f11.txt = 132 (type: Regular File)
-		f16.txt = 395 (type: Regular File)
-		dir = 2 (type: Directory)
-		f0.txt = 128 (type: Regular File)
-		f7.txt = 8 (type: Regular File)
+		f17.txt = 16 (type: Regular File)
+		f10.txt = 135 (type: Regular File)
+		f19.txt = 18 (type: Regular File)
+		r0-0.txt = 21 (type: Regular File)
+		f6.txt = 8 (type: Regular File)
+		f1.txt = 256 (type: Regular File)
+		f8.txt = 133 (type: Regular File)
+		r1-0.txt = 390 (type: Regular File)
+		f18.txt = 264 (type: Regular File)
+		r0-1.txt = 266 (type: Regular File)
+		f11.txt = 260 (type: Regular File)
+		f16.txt = 15 (type: Regular File)
 		f9.txt = 259 (type: Regular File)
-		r0-3.txt = 138 (type: Regular File)
-		f17.txt = 135 (type: Regular File)
-		r1-2.txt = 139 (type: Regular File)
-		f10.txt = 130 (type: Regular File)
-		f19.txt = 136 (type: Regular File)
-		f8.txt = 258 (type: Regular File)
-		r0-2.txt = 397 (type: Regular File)
-		f6.txt = 390 (type: Regular File)
-		f1.txt = 384 (type: Regular File)
+		r1-1.txt = 136 (type: Regular File)
+		f0.txt = 128 (type: Regular File)
+		f7.txt = 387 (type: Regular File)
+		r1-2.txt = 391 (type: Regular File)
+		f4.txt = 131 (type: Regular File)
+		f3.txt = 130 (type: Regular File)
+		r0-2.txt = 22 (type: Regular File)
+		f15.txt = 263 (type: Regular File)
+		f12.txt = 10 (type: Regular File)
+		f2.txt = 384 (type: Regular File)
+		f5.txt = 7 (type: Regular File)
+		r1-3.txt = 267 (type: Regular File)
+		dir = 2 (type: Directory)
+		f13.txt = 262 (type: Regular File)
+		f14.txt = 12 (type: Regular File)
+		r0-3.txt = 23 (type: Regular File)
 Indirect blocks:
-               0 L0 0:3644000:4000 1:3aa0000:4000 800L/800P F=1 B=119/119 cksum=000000219a305d2c:0000237eeeace062:00176dd2bcba6e97:0b91c6d8eab8c564
+               0 L0 0:3708000:4000 1:3ce8000:4000 800L/800P F=1 B=118/118 cksum=00000021c37c05a7:000023d1336aea92:0017bfee5a67cecf:0bc883ed3defc0d4
 
 		segment [0000000000000000, 0000000000000800) size    2K
 
@@ -554,30 +746,30 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 1536 bytes, 22 entries
 
-		ZPL_XATTR =  8000009 : [8:0:9]
-		ZPL_ZNODE_ACL =  5803000f : [88:3:15]
-		ZPL_PAD =  2000000e : [32:0:14]
-		ZPL_SYMLINK =  30011 : [0:3:17]
-		ZPL_FLAGS =  800000b : [8:0:11]
-		ZPL_GID =  800000d : [8:0:13]
-		ZPL_SCANSTAMP =  20030012 : [32:3:18]
 		ZPL_SIZE =  8000006 : [8:0:6]
-		ZPL_MTIME =  10000001 : [16:0:1]
-		ZPL_CTIME =  10000002 : [16:0:2]
-		ZPL_MODE =  8000005 : [8:0:5]
 		ZPL_GEN =  8000004 : [8:0:4]
-		ZPL_CRTIME =  10000003 : [16:0:3]
 		ZPL_DXATTR =  30014 : [0:3:20]
 		ZPL_DACL_COUNT =  8000010 : [8:0:16]
-		ZPL_PROJID =  8000015 : [8:0:21]
+		ZPL_MODE =  8000005 : [8:0:5]
+		ZPL_CRTIME =  10000003 : [16:0:3]
+		ZPL_DACL_ACES =  40013 : [0:4:19]
 		ZPL_ATIME =  10000000 : [16:0:0]
 		ZPL_LINKS =  8000008 : [8:0:8]
-		ZPL_PARENT =  8000007 : [8:0:7]
-		ZPL_RDEV =  800000a : [8:0:10]
-		ZPL_DACL_ACES =  40013 : [0:4:19]
 		ZPL_UID =  800000c : [8:0:12]
+		ZPL_PARENT =  8000007 : [8:0:7]
+		ZPL_PROJID =  8000015 : [8:0:21]
+		ZPL_SYMLINK =  30011 : [0:3:17]
+		ZPL_RDEV =  800000a : [8:0:10]
+		ZPL_ZNODE_ACL =  5803000f : [88:3:15]
+		ZPL_PAD =  2000000e : [32:0:14]
+		ZPL_XATTR =  8000009 : [8:0:9]
+		ZPL_GID =  800000d : [8:0:13]
+		ZPL_MTIME =  10000001 : [16:0:1]
+		ZPL_CTIME =  10000002 : [16:0:2]
+		ZPL_FLAGS =  800000b : [8:0:11]
+		ZPL_SCANSTAMP =  20030012 : [32:3:18]
 Indirect blocks:
-               0 L0 1:2bc000:4000 0:2c0000:4000 600L/600P F=1 B=15/15 cksum=000000122ad552ac:00000d721408f134:00069af587df4090:027bc387b791d49c
+               0 L0 1:2a8000:4000 0:2ac000:4000 600L/600P F=1 B=14/14 cksum=0000001254212d1c:00000dafb338e454:0006c90e1c3d9f00:0292cfd1e6c10c9c
 
 		segment [0000000000000000, 0000000000000600) size 1.50K
 
@@ -598,7 +790,7 @@ Indirect blocks:
 		Total blocks: 2
 		zap_block_type: 0x8000000000000001
 		zap_magic: 0x2f52ab2ab
-		zap_salt: 0x790b239
+		zap_salt: 0x30dc6ed9
 		Leafs with 2^n pointers:
 			  9:      1 *
 		Blocks with n*5 entries:
@@ -615,8 +807,8 @@ Indirect blocks:
 		4 = [ 5  6  4  12  13  7  11  0  1  2  3  8  16  19  17 ]
 		2 = [ 5  6  4  12  13  7  11  0  1  2  3  8  21  16  19 ]
 Indirect blocks:
-               0 L0 0:24b8000:4000 1:2f4c000:4000 4000L/1000P F=1 B=20/20 cksum=00000011aa0eb06a:000045613013aa80:0088647008e7f6e8:b2f0b941b3a99b85
-            4000 L0 0:24b4000:4000 1:2f48000:4000 4000L/1000P F=1 B=20/20 cksum=00000076768045b9:000116fb8c676dbd:017a386e1fb18156:7750bfdadf3e2c38
+               0 L0 0:2318000:4000 1:2ec4000:4000 4000L/1000P F=1 B=17/17 cksum=00000011d35a6d0a:00004604c210cc40:0089a8b3f2385f08:b49db3190608b085
+            4000 L0 0:2314000:4000 1:2ec0000:4000 4000L/1000P F=1 B=17/17 cksum=000000762d92757d:000116486bc845c0:0178f11c84e7a95f:7593baa0fa002e4f
 
 		segment [0000000000000000, 0000000000008000) size   32K
 
@@ -628,11 +820,11 @@ Indirect blocks:
 	path	/f0.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	17
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
 	size	100
 	parent	34
@@ -640,311 +832,95 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/47P B=17
+               0 L0 EMBEDDED et=0 200L/47P B=16
 
 		segment [0000000000000000, 0000000000000200) size   512
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       129    1   128K  8.50K    19K     512  8.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       129    1   128K  4.50K    13K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b4
+	path	/dir/b2
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
-	size	8704
+	size	4608
 	parent	2
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:23a4000:c000 2200L/2200P F=1 B=18/18 cksum=0000043ff5b8e011:0011fdc34ac7d009:32e6c712b3249e15:22db87ed946b2415
+               0 L0 0:88000:8000 1200L/1200P F=1 B=16/16 cksum=0000024c33b6adba:00051f45ff9e6b5c:07ad326d19f69031:a7562e9ae4313142
 
-		segment [0000000000000000, 0000000000002200) size 8.50K
+		segment [0000000000000000, 0000000000001200) size 4.50K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       130    1   128K  39.5K  25.5K     512  39.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       130    1   128K     4K  6.50K     512     4K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/f10.txt
+	path	/f3.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
-	size	40200
+	size	3709
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:194000:10000 9e00L/5000P F=1 B=18/18 cksum=00000396394d19e0:002a302adc3b3698:20d3b83296c2af03:6c2dc8f0d7cea884
+               0 L0 0:390000:4000 1000L/1000P F=1 B=16/16 cksum=000000ccb7ba9a3c:0001bf96eb1a5654:0258a9ea41ba2c00:58bc5bdb4a64f1e5
 
-		segment [0000000000000000, 0000000000009e00) size 39.5K
+		segment [0000000000000000, 0000000000001000) size    4K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       131    1   128K  20.5K  25.5K     512  20.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       131    1   128K  6.50K  6.50K     512  6.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b10
+	path	/f4.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
 	mode	100644
-	size	20992
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:230000:10000 5200L/5200P F=1 B=18/18 cksum=00000a3ff1b6b55f:00690e402e809903:cf699f38c780bf98:aac5c25b159341b2
-
-		segment [0000000000000000, 0000000000005200) size 20.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       132    1   128K  47.5K  25.5K     512  47.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f11.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	48621
+	size	6516
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:c8000:10000 be00L/5000P F=1 B=18/18 cksum=00000471f29db02b:002cc5e2cdd1caf5:29a78e21c531d356:27920a893d5d7d2c
+               0 L0 0:3a4000:4000 1a00L/1000P F=1 B=16/16 cksum=000000ad6c977aab:0001bf8c1f81b71b:027d8d1dce11444b:8c4b19f3dd638ee8
 
-		segment [0000000000000000, 000000000000be00) size 47.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       133    1   128K  24.5K    32K     512  24.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b12
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	25088
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:22e4000:14000 6200L/6200P F=1 B=18/18 cksum=00000c2a74e258d6:0095f32a5c5ba8a5:ce84fabe035b2cef:4d6b72489c71bda2
-
-		segment [0000000000000000, 0000000000006200) size 24.5K
+		segment [0000000000000000, 0000000000001a00) size 6.50K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       134    1   128K  28.5K    32K     512  28.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b14
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	29184
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:22a8000:14000 7200L/7200P F=1 B=18/18 cksum=00000e3c94b3f4db:00cb4c59dcad22a5:88479245fdddd283:5274c8f6bc218de7
-
-		segment [0000000000000000, 0000000000007200) size 28.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       135    1   128K   114K    51K     512   114K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f17.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	115989
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:23cc000:20000 1c600L/c000P F=1 B=18/18 cksum=00000ac1b7ed287b:0104c68154dd711b:2743f2195f3735bc:315736b279415716
-
-		segment [0000000000000000, 000000000001c600) size  114K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       136    2   128K   128K  84.5K     512   256K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 1
-	path	/f19.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	144861
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L1  0:2460000:4000 1:2ef4000:4000 20000L/1000P F=2 B=19/19 cksum=00000088a87b6a4a:0001f242955e080c:038f10930de7ef75:59e96c5b42f15b6b
-               0  L0 0:243c000:24000 20000L/e000P F=1 B=19/19 cksum=00000c211fba082c:016309d1e1215c01:d1f17a8a947cf40f:3fe703e0b7a67788
-           20000  L0 0:26c000:8000 20000L/2000P F=1 B=19/19 cksum=000001c1ce1fff6b:00076d433d97e408:134cfaab0f76827a:07f6d698102b9079
-
-		segment [0000000000000000, 0000000000040000) size  256K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       137    1   128K    512      0     512    512    0.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               185   bonus  System attributes
-	dnode flags: USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/sub/link
-	target	../f1.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	20
-	mode	120777
-	size	9
-	parent	3
-	links	1
-	pflags	40800000104
-Indirect blocks:
-
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       138    1   128K  7.50K     8K     512  7.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r0-3.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	65
-	mode	100644
-	size	7500
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 1:3538000:4000 1e00L/1000P F=1 B=65/65 cksum=000000c6ecb05da8:0001d8688d5fa5bc:028a3e5dce291340:8eef91b352e3ffed
-
-		segment [0000000000000000, 0000000000001e00) size 7.50K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       139    1   128K     6K  6.50K     512     6K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r1-2.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:39 2026
-	mtime	Thu Dec  3 20:03:39 2026
-	ctime	Thu Dec  3 20:03:39 2026
-	crtime	Thu Dec  3 20:03:39 2026
-	gen	108
-	mode	100644
-	size	6000
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:32a4000:4000 1800L/1000P F=1 B=108/108 cksum=000000a13aa8e5b8:0001b187f73c320f:02767c77c5c9439b:8a5c6a42f575ea58
-
-		segment [0000000000000000, 0000000000001800) size    6K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       256    1   128K    512  6.50K     512    512  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b0
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	17
-	mode	100644
-	size	512
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:3b4000:4000 200L/200P F=1 B=17/17 cksum=00000045904ebfcb:00001249b343e65d:0003251d94c71e44:0068396b6b3a9cf8
-
-		segment [0000000000000000, 0000000000000200) size   512
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       257    1   128K  14.5K    19K     512  14.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       132    1   128K  14.5K    19K     512  14.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
 	path	/dir/b7
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
 	size	14848
 	parent	2
@@ -952,23 +928,23 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:2304000:c000 3a00L/3a00P F=1 B=18/18 cksum=0000074a5b3a4121:0034a29d8ec5507b:fee633dc35f3c122:a9ffa00ce1ef55a2
+               0 L0 0:22fc000:c000 3a00L/3a00P F=1 B=17/17 cksum=0000074a5b3a4121:0034a29d8ec5507b:fee633dc35f3c122:a9ffa00ce1ef55a2
 
 		segment [0000000000000000, 0000000000003a00) size 14.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       258    1   128K  25.5K    19K     512  25.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       133    1   128K  25.5K    19K     512  25.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
 	path	/f8.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
 	size	25764
 	parent	34
@@ -976,9 +952,153 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:22f8000:c000 6600L/3000P F=1 B=18/18 cksum=0000025e9edf263c:00100eb09ac0959f:41d5091e7aa8328c:e392f4d7c55c9445
+               0 L0 0:22c8000:c000 6600L/3000P F=1 B=17/17 cksum=0000025e9edf263c:00100eb09ac0959f:41d5091e7aa8328c:e392f4d7c55c9445
 
 		segment [0000000000000000, 0000000000006600) size 25.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       134    1   128K  18.5K  25.5K     512  18.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b9
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	18944
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:110000:10000 4a00L/4a00P F=1 B=17/17 cksum=0000093f0a745158:0055777f94f758de:0fbadadaba7cb349:6999687f903cf54e
+
+		segment [0000000000000000, 0000000000004a00) size 18.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       135    1   128K  39.5K  25.5K     512  39.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f10.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	40200
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:100000:10000 9e00L/5000P F=1 B=17/17 cksum=00000396394d19e0:002a302adc3b3698:20d3b83296c2af03:6c2dc8f0d7cea884
+
+		segment [0000000000000000, 0000000000009e00) size 39.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       136    1   128K  4.50K    13K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r1-1.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:15 2026
+	mtime	Thu Dec  3 20:16:15 2026
+	ctime	Thu Dec  3 20:16:15 2026
+	crtime	Thu Dec  3 20:16:15 2026
+	gen	96
+	mode	100644
+	size	4500
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:1c0000:8000 1200L/1200P F=1 B=96/96 cksum=000000f4984acaf2:00023563696228d8:035439c02067ae32:c3b2200712d988a8
+
+		segment [0000000000000000, 0000000000001200) size 4.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       256    1   128K    512  6.50K     512    512  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f1.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
+	mode	100644
+	size	501
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:39c000:4000 200L/200P F=1 B=16/16 cksum=0000001af103638b:000006e194c16ae6:00012c852296a90e:0026ded5a7cc2bc8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       257    1   128K  10.5K    19K     512  10.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b5
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	10752
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:2344000:c000 2a00L/2a00P F=1 B=17/17 cksum=000005467d7c5a30:001bc9041ad4a2b0:6199a1f8c5c034ea:437a44e4b6ac3229
+
+		segment [0000000000000000, 0000000000002a00) size 10.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       258    1   128K  16.5K  25.5K     512  16.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b8
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	16896
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:200000:10000 4200L/4200P F=1 B=17/17 cksum=00000832cc7c0b3e:00440bcb8e018a2b:767b40253be1e106:3da92f15d7026129
+
+		segment [0000000000000000, 0000000000004200) size 16.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
        259    1   128K    32K    19K     512    32K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
@@ -988,11 +1108,11 @@ Indirect blocks:
 	path	/f9.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
 	size	32581
 	parent	34
@@ -1000,479 +1120,119 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:23b0000:c000 8000L/4000P F=1 B=18/18 cksum=000003191a58d242:001caed311679271:9bf0094eb2ba0c85:3c29a06bf140070f
+               0 L0 0:2308000:c000 8000L/4000P F=1 B=17/17 cksum=000003191a58d242:001caed311679271:9bf0094eb2ba0c85:3c29a06bf140070f
 
 		segment [0000000000000000, 0000000000008000) size   32K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       260    1   128K  56.5K  25.5K     512  56.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       260    1   128K  47.5K  25.5K     512  47.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/f12.txt
+	path	/f11.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	57844
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:128000:10000 e200L/6000P F=1 B=18/18 cksum=0000053525cfb864:003f806c973a675b:fc460bed979e6bba:7926be8190d57069
-
-		segment [0000000000000000, 000000000000e200) size 56.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       261    1   128K  30.5K    32K     512  30.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b15
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	31232
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:2334000:14000 7a00L/7a00P F=1 B=18/18 cksum=00000f4620a18791:00e93c1745a069c9:3e7f506b840a7c5d:4b866f7ea584d5c9
-
-		segment [0000000000000000, 0000000000007a00) size 30.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       262    1   128K  34.5K  38.5K     512  34.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b17
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	35328
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:200000:18000 8a00L/8a00P F=1 B=18/18 cksum=0000112b5beb9a01:0126edf9d8848e42:3281b84d722de544:e679b7caffd03701
-
-		segment [0000000000000000, 0000000000008a00) size 34.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       263    1   128K     3K     8K     512     3K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r0-0.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	32
-	mode	100644
-	size	3000
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 1:306c000:4000 c00L/c00P F=1 B=32/32 cksum=000000a795ed4e5b:0000fed1fa9fcf0b:00fe4c35f1ce89be:bef96867ddc7fe57
-
-		segment [0000000000000000, 0000000000000c00) size    3K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       264    1   128K  4.50K     8K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r0-1.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	43
-	mode	100644
-	size	4500
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 1:3218000:4000 1200L/1200P F=1 B=43/43 cksum=000000f8ab226196:00023c5f70610791:035901939af0ddcb:c1c0f426627ffa66
-
-		segment [0000000000000000, 0000000000001200) size 4.50K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       265    1   128K  4.50K    13K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r1-1.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:39 2026
-	mtime	Thu Dec  3 20:03:39 2026
-	ctime	Thu Dec  3 20:03:39 2026
-	crtime	Thu Dec  3 20:03:39 2026
-	gen	97
-	mode	100644
-	size	4500
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:274000:8000 1200L/1200P F=1 B=97/97 cksum=000000f4984acaf2:00023563696228d8:035439c02067ae32:c3b2200712d988a8
-
-		segment [0000000000000000, 0000000000001200) size 4.50K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       266    1   128K  7.50K  6.50K     512  7.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/r1-3.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:39 2026
-	mtime	Thu Dec  3 20:03:39 2026
-	ctime	Thu Dec  3 20:03:39 2026
-	crtime	Thu Dec  3 20:03:39 2026
-	gen	119
-	mode	100644
-	size	7500
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:3648000:4000 1e00L/1000P F=1 B=119/119 cksum=000000c2362f300b:0001cab8c58e6805:027705a51212dfef:7d7f289625cd1b62
-
-		segment [0000000000000000, 0000000000001e00) size 7.50K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       384    1   128K    512  6.50K     512    512  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f1.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
 	gen	17
 	mode	100644
-	size	501
+	size	48621
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:3ac000:4000 200L/200P F=1 B=17/17 cksum=0000001af103638b:000006e194c16ae6:00012c852296a90e:0026ded5a7cc2bc8
+               0 L0 0:f0000:10000 be00L/5000P F=1 B=17/17 cksum=00000471f29db02b:002cc5e2cdd1caf5:29a78e21c531d356:27920a893d5d7d2c
 
-		segment [0000000000000000, 0000000000000200) size   512
+		segment [0000000000000000, 000000000000be00) size 47.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       385    1   128K  2.50K  6.50K     512  2.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       261    1   128K  24.5K    32K     512  24.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b1
+	path	/dir/b12
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
 	gen	17
 	mode	100644
-	size	2560
+	size	25088
 	parent	2
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:3a8000:4000 a00L/a00P F=1 B=17/17 cksum=0000014c3a7aa3f9:0001a8c90c665669:01694dcd07d50e4a:e5b786934580c75b
+               0 L0 0:2330000:14000 6200L/6200P F=1 B=17/17 cksum=00000c2a74e258d6:0095f32a5c5ba8a5:ce84fabe035b2cef:4d6b72489c71bda2
 
-		segment [0000000000000000, 0000000000000a00) size 2.50K
+		segment [0000000000000000, 0000000000006200) size 24.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       386    1   128K  4.50K    13K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       262    1   128K  66.5K    32K     512  66.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/dir/b2
+	path	/f13.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
 	gen	17
 	mode	100644
-	size	4608
-	parent	2
+	size	67869
+	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:4c000:8000 1200L/1200P F=1 B=17/17 cksum=0000024c33b6adba:00051f45ff9e6b5c:07ad326d19f69031:a7562e9ae4313142
+               0 L0 0:2284000:14000 10a00L/7000P F=1 B=17/17 cksum=0000065982902cd0:0059ea254af25170:4a6e0b022c9ee3d2:b5c096eea2843577
 
-		segment [0000000000000000, 0000000000001200) size 4.50K
+		segment [0000000000000000, 0000000000010a00) size 66.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       387    1   128K     4K  6.50K     512     4K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       263    1   128K  88.5K  44.5K     512  88.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/f3.txt
+	path	/f15.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
 	gen	17
 	mode	100644
-	size	3709
+	size	90325
 	parent	34
 	links	1
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:3b0000:4000 1000L/1000P F=1 B=17/17 cksum=000000ccb7ba9a3c:0001bf96eb1a5654:0258a9ea41ba2c00:58bc5bdb4a64f1e5
+               0 L0 0:2298000:1c000 16200L/a000P F=1 B=17/17 cksum=00000875954225b7:00b5851273d3d07e:6f5b2ffb2b053baf:650036f906a957f4
 
-		segment [0000000000000000, 0000000000001000) size    4K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       388    1   128K  6.50K    13K     512  6.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b3
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	6656
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:264000:8000 1a00L/1a00P F=1 B=18/18 cksum=0000034081a35f43:000a951380bdb296:16ea57f486860c0b:5d4f6ecda88a4427
-
-		segment [0000000000000000, 0000000000001a00) size 6.50K
+		segment [0000000000000000, 0000000000016200) size 88.5K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       389    1   128K  10.5K    19K     512  10.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b5
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	10752
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:231c000:c000 2a00L/2a00P F=1 B=18/18 cksum=000005467d7c5a30:001bc9041ad4a2b0:6199a1f8c5c034ea:437a44e4b6ac3229
-
-		segment [0000000000000000, 0000000000002a00) size 10.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       390    1   128K  14.5K    13K     512  14.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f6.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	14536
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:5c000:8000 3a00L/2000P F=1 B=18/18 cksum=0000016f1b3bd405:00071d187edb1dd3:14015616705d1bd5:d3580af9b2d102b0
-
-		segment [0000000000000000, 0000000000003a00) size 14.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       391    1   128K  16.5K  25.5K     512  16.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b8
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	16896
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:138000:10000 4200L/4200P F=1 B=18/18 cksum=00000832cc7c0b3e:00440bcb8e018a2b:767b40253be1e106:3da92f15d7026129
-
-		segment [0000000000000000, 0000000000004200) size 16.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       392    1   128K  22.5K  25.5K     512  22.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b11
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:37 2026
-	mtime	Thu Dec  3 20:03:37 2026
-	ctime	Thu Dec  3 20:03:37 2026
-	crtime	Thu Dec  3 20:03:37 2026
-	gen	18
-	mode	100644
-	size	23040
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:88000:10000 5a00L/5a00P F=1 B=18/18 cksum=00000b3e2a247db0:007e26687c6ca95d:af43304958db00c1:174e27a44e31132f
-
-		segment [0000000000000000, 0000000000005a00) size 22.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       393    1   128K  26.5K    32K     512  26.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/dir/b13
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	27136
-	parent	2
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:22bc000:14000 6a00L/6a00P F=1 B=18/18 cksum=00000d29b814bc63:00ad8871661faac8:f94f4f1a7eb01e79:8f2b39d91236aa81
-
-		segment [0000000000000000, 0000000000006a00) size 26.5K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       394    1   128K    77K    32K     512    77K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f14.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	78696
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:2388000:14000 13400L/8000P F=1 B=18/18 cksum=00000756aff0859e:0075bb55bf6e73c0:ead4ac93d824ca4a:eabae99f925be87e
-
-		segment [0000000000000000, 0000000000013400) size   77K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       395    1   128K   100K    51K     512   100K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
-                                               176   bonus  System attributes
-	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
-	dnode maxblkid: 0
-	path	/f16.txt
-	uid     0
-	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
-	mode	100644
-	size	102756
-	parent	34
-	links	1
-	pflags	840800000004
-	projid	0
-Indirect blocks:
-               0 L0 0:a8000:20000 19200L/b000P F=1 B=18/18 cksum=00000987834a7637:00db1abe017c8167:843ed936ad1b4a53:acff251948d1d39c
-
-		segment [0000000000000000, 0000000000019200) size  100K
-
-    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       396    1   128K   127K  57.5K     512   127K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       264    1   128K   127K  57.5K     512   127K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
 	path	/f18.txt
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	18
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
 	mode	100644
 	size	130024
 	parent	34
@@ -1480,23 +1240,263 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 0:2348000:24000 1fc00L/e000P F=1 B=18/18 cksum=00000c21c0ade0a6:01668a82c52135d1:18576ce00c7adc27:4ddb8fdaa0da9e23
+               0 L0 0:2388000:24000 1fc00L/e000P F=1 B=17/17 cksum=00000c21c0ade0a6:01668a82c52135d1:18576ce00c7adc27:4ddb8fdaa0da9e23
 
 		segment [0000000000000000, 000000000001fc00) size  127K
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
-       397    1   128K     6K     8K     512     6K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+       265    1   128K  36.5K  44.5K     512  36.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
                                                176   bonus  System attributes
 	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
 	dnode maxblkid: 0
-	path	/r0-2.txt
+	path	/dir/b18
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:38 2026
-	mtime	Thu Dec  3 20:03:38 2026
-	ctime	Thu Dec  3 20:03:38 2026
-	crtime	Thu Dec  3 20:03:38 2026
-	gen	54
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	37376
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:236c000:1c000 9200L/9200P F=1 B=17/17 cksum=00001247f3e8e89d:014e561321ff8f23:e015056d3cd9c486:b06a5b2dbbd2c064
+
+		segment [0000000000000000, 0000000000009200) size 36.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       266    1   128K  4.50K     8K     512  4.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r0-1.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	39
+	mode	100644
+	size	4500
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 1:3220000:4000 1200L/1200P F=1 B=39/39 cksum=000000f8ab226196:00023c5f70610791:035901939af0ddcb:c1c0f426627ffa66
+
+		segment [0000000000000000, 0000000000001200) size 4.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       267    1   128K  7.50K  6.50K     512  7.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r1-3.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:15 2026
+	mtime	Thu Dec  3 20:16:15 2026
+	ctime	Thu Dec  3 20:16:15 2026
+	crtime	Thu Dec  3 20:16:15 2026
+	gen	118
+	mode	100644
+	size	7500
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:3704000:4000 1e00L/1000P F=1 B=118/118 cksum=000000c2362f300b:0001cab8c58e6805:027705a51212dfef:7d7f289625cd1b62
+
+		segment [0000000000000000, 0000000000001e00) size 7.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       384    1   128K     2K  6.50K     512     2K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/hard
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
+	mode	100644
+	size	1704
+	parent	2
+	links	2
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:394000:4000 800L/800P F=1 B=16/16 cksum=0000005f9145dd65:00006dee0b20fd13:004a7bd8e95b5749:254cf0419eb2df27
+
+		segment [0000000000000000, 0000000000000800) size    2K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       385    1   128K  6.50K    13K     512  6.50K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b3
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	16
+	mode	100644
+	size	6656
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:80000:8000 1a00L/1a00P F=1 B=16/16 cksum=0000034081a35f43:000a951380bdb296:16ea57f486860c0b:5d4f6ecda88a4427
+
+		segment [0000000000000000, 0000000000001a00) size 6.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       386    1   128K  12.5K    19K     512  12.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b6
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	12800
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:23d0000:c000 3200L/3200P F=1 B=17/17 cksum=00000630c1bda824:0026c8569f7c83d3:a1fac33e87769952:1c630545f6f22c0a
+
+		segment [0000000000000000, 0000000000003200) size 12.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       387    1   128K  19.5K    19K     512  19.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/f7.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	19749
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:23e0000:c000 4e00L/3000P F=1 B=17/17 cksum=000001e217e82dc4:000edddc6faf29e0:40471415c99e8449:95c2ec9d600cc38e
+
+		segment [0000000000000000, 0000000000004e00) size 19.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       388    1   128K  22.5K  25.5K     512  22.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b11
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	23040
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:210000:10000 5a00L/5a00P F=1 B=17/17 cksum=00000b3e2a247db0:007e26687c6ca95d:af43304958db00c1:174e27a44e31132f
+
+		segment [0000000000000000, 0000000000005a00) size 22.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       389    1   128K  32.5K  38.5K     512  32.5K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/dir/b16
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:13 2026
+	mtime	Thu Dec  3 20:16:13 2026
+	ctime	Thu Dec  3 20:16:13 2026
+	crtime	Thu Dec  3 20:16:13 2026
+	gen	17
+	mode	100644
+	size	33280
+	parent	2
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:c8000:18000 8200L/8200P F=1 B=17/17 cksum=000010418d341b5c:0108d171f960133e:31245188dbd99961:2cdc4e27703add25
+
+		segment [0000000000000000, 0000000000008200) size 32.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       390    1   128K     3K  6.50K     512     3K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r1-0.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:15 2026
+	mtime	Thu Dec  3 20:16:15 2026
+	ctime	Thu Dec  3 20:16:15 2026
+	crtime	Thu Dec  3 20:16:15 2026
+	gen	85
+	mode	100644
+	size	3000
+	parent	34
+	links	1
+	pflags	840800000004
+	projid	0
+Indirect blocks:
+               0 L0 0:2c28000:4000 c00L/c00P F=1 B=85/85 cksum=000000a816147b72:0001016a19ef6178:0102a8fda0af2f4b:c3725f6077413e11
+
+		segment [0000000000000000, 0000000000000c00) size    3K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       391    1   128K     6K  6.50K     512     6K  100.00  ZFS plain file (K=inherit) (Z=inherit=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	path	/r1-2.txt
+	uid     0
+	gid     0
+	atime	Thu Dec  3 20:16:15 2026
+	mtime	Thu Dec  3 20:16:15 2026
+	ctime	Thu Dec  3 20:16:15 2026
+	crtime	Thu Dec  3 20:16:15 2026
+	gen	107
 	mode	100644
 	size	6000
 	parent	34
@@ -1504,12 +1504,12 @@ Indirect blocks:
 	pflags	840800000004
 	projid	0
 Indirect blocks:
-               0 L0 1:33b8000:4000 1800L/1000P F=1 B=54/54 cksum=0000009f510f008c:0001b63bf6b3d2cd:028b76e782db3d82:adb4229eff4b2deb
+               0 L0 0:3360000:4000 1800L/1000P F=1 B=107/107 cksum=000000a13aa8e5b8:0001b187f73c320f:02767c77c5c9439b:8a5c6a42f575ea58
 
 		segment [0000000000000000, 0000000000001800) size    6K
 
     Dnode slots:
 	Total used:            57
-	Max used:             397
-	Percent empty:  85.642317
+	Max used:             391
+	Percent empty:  85.421995
 

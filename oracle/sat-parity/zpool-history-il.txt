@@ -1,68 +1,68 @@
 History for 'sat-parity':
-2026-12-03.20:03:36 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervm5g69j 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set ashift=12 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set autotrim=0 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@async_destroy=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@empty_bpobj=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@lz4_compress=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@spacemap_histogram=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@enabled_txg=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@hole_birth=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@extensible_dataset=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@embedded_data=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@bookmarks=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@filesystem_limits=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@large_blocks=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@large_dnode=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@sha512=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@skein=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@edonr=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@userobj_accounting=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@encryption=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@project_quota=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@device_removal=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@obsolete_counts=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@zpool_checkpoint=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@spacemap_v2=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@allocation_classes=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@resilver_defer=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@bookmark_v2=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@redaction_bookmarks=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@redacted_datasets=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@bookmark_written=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@log_spacemap=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@livelist=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@device_rebuild=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@zstd_compress=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@draid=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@zilsaxattr=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@head_errlog=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@blake3=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@block_cloning=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@redaction_list_spill=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@raidz_expansion=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@fast_dedup=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@longname=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@large_microzap=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@dynamic_gang_header=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@block_cloning_endian=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:4] set feature@physical_rewrite=enabled [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:5] set sat-parity (54) snapdev=1 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:6] set sat-parity (54) compression=15 [on runnervm5g69j]
-2026-12-03.20:03:36 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-parity raidz3 /var/tmp/sat/members/raidz3-0.img /var/tmp/sat/members/raidz3-1.img /var/tmp/sat/members/raidz3-2.img /var/tmp/sat/members/raidz3-3.img /var/tmp/sat/members/raidz3-4.img draid2:2d:7c:1s /var/tmp/sat/members/draid2-0.img /var/tmp/sat/members/draid2-1.img /var/tmp/sat/members/draid2-2.img /var/tmp/sat/members/draid2-3.img /var/tmp/sat/members/draid2-4.img /var/tmp/sat/members/draid2-5.img /var/tmp/sat/members/draid2-6.img [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 [txg:10] create sat-parity/vm (270)   [on runnervm5g69j]
-2026-12-03.20:03:36 (13ms) ioctl create
+2026-12-03.20:16:11 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervm5g69j 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set ashift=12 [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set autotrim=0 [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@async_destroy=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@empty_bpobj=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@lz4_compress=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@spacemap_histogram=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@enabled_txg=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@hole_birth=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@extensible_dataset=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@embedded_data=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@bookmarks=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@filesystem_limits=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@large_blocks=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@large_dnode=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@sha512=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@skein=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@edonr=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@userobj_accounting=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@encryption=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@project_quota=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@device_removal=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@obsolete_counts=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@zpool_checkpoint=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@spacemap_v2=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@allocation_classes=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@resilver_defer=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@bookmark_v2=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@redaction_bookmarks=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@redacted_datasets=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@bookmark_written=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@log_spacemap=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@livelist=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@device_rebuild=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@zstd_compress=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@draid=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@zilsaxattr=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@head_errlog=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@blake3=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@block_cloning=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@redaction_list_spill=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@raidz_expansion=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@fast_dedup=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@longname=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@large_microzap=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@dynamic_gang_header=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@block_cloning_endian=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:4] set feature@physical_rewrite=enabled [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:5] set sat-parity (54) snapdev=1 [on runnervm5g69j]
+2026-12-03.20:16:11 [txg:6] set sat-parity (54) compression=15 [on runnervm5g69j]
+2026-12-03.20:16:11 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-parity raidz3 /var/tmp/sat/members/raidz3-0.img /var/tmp/sat/members/raidz3-1.img /var/tmp/sat/members/raidz3-2.img /var/tmp/sat/members/raidz3-3.img /var/tmp/sat/members/raidz3-4.img draid2:2d:7c:1s /var/tmp/sat/members/draid2-0.img /var/tmp/sat/members/draid2-1.img /var/tmp/sat/members/draid2-2.img /var/tmp/sat/members/draid2-3.img /var/tmp/sat/members/draid2-4.img /var/tmp/sat/members/draid2-5.img /var/tmp/sat/members/draid2-6.img [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:11 [txg:8] create sat-parity/vm (86)   [on runnervm5g69j]
+2026-12-03.20:16:11 (26ms) ioctl create
     input:
         type: 2
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 zfs create sat-parity/vm [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 [txg:11] create sat-parity/vm/disk-8k (278)   [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:12] set sat-parity/vm/disk-8k (278) checksum=7 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:12] set sat-parity/vm/disk-8k (278) compression=15 [on runnervm5g69j]
-2026-12-03.20:03:36 (25ms) ioctl create
+2026-12-03.20:16:11 zfs create sat-parity/vm [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:12 [txg:10] create sat-parity/vm/disk-8k (388)   [on runnervm5g69j]
+2026-12-03.20:16:12 [txg:11] set sat-parity/vm/disk-8k (388) checksum=7 [on runnervm5g69j]
+2026-12-03.20:16:12 [txg:11] set sat-parity/vm/disk-8k (388) compression=15 [on runnervm5g69j]
+2026-12-03.20:16:12 (26ms) ioctl create
     input:
         type: 3
         props:
@@ -71,11 +71,11 @@ History for 'sat-parity':
             compression: 15
             volblocksize: 8192
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-parity/vm/disk-8k [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 [txg:13] create sat-parity/vm/disk-16k (389)   [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:14] set sat-parity/vm/disk-16k (389) checksum=8 [on runnervm5g69j]
-2026-12-03.20:03:36 [txg:14] set sat-parity/vm/disk-16k (389) compression=2 [on runnervm5g69j]
-2026-12-03.20:03:36 (22ms) ioctl create
+2026-12-03.20:16:12 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-parity/vm/disk-8k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:12 [txg:12] create sat-parity/vm/disk-16k (94)   [on runnervm5g69j]
+2026-12-03.20:16:12 [txg:13] set sat-parity/vm/disk-16k (94) checksum=8 [on runnervm5g69j]
+2026-12-03.20:16:12 [txg:13] set sat-parity/vm/disk-16k (94) compression=2 [on runnervm5g69j]
+2026-12-03.20:16:12 (26ms) ioctl create
     input:
         type: 3
         props:
@@ -84,20 +84,20 @@ History for 'sat-parity':
             checksum: 8
             compression: 2
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-parity/vm/disk-16k [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:36 [txg:15] create sat-parity/fs (149)   [on runnervm5g69j]
-2026-12-03.20:03:37 (11ms) ioctl create
+2026-12-03.20:16:12 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-parity/vm/disk-16k [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:12 [txg:14] create sat-parity/fs (261)   [on runnervm5g69j]
+2026-12-03.20:16:12 (8ms) ioctl create
     input:
         type: 2
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:37 zfs create sat-parity/fs [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:38 [txg:68] snapshot sat-parity@s0 (159)   [on runnervm5g69j]
-2026-12-03.20:03:38 [txg:68] snapshot sat-parity/fs@s0 (161)   [on runnervm5g69j]
-2026-12-03.20:03:38 [txg:68] snapshot sat-parity/vm@s0 (163)   [on runnervm5g69j]
-2026-12-03.20:03:38 [txg:68] snapshot sat-parity/vm/disk-16k@s0 (165)   [on runnervm5g69j]
-2026-12-03.20:03:38 [txg:68] snapshot sat-parity/vm/disk-8k@s0 (167)   [on runnervm5g69j]
-2026-12-03.20:03:38 (18ms) ioctl snapshot
+2026-12-03.20:16:12 zfs create sat-parity/fs [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:13 [txg:64] snapshot sat-parity@s0 (104)   [on runnervm5g69j]
+2026-12-03.20:16:13 [txg:64] snapshot sat-parity/fs@s0 (106)   [on runnervm5g69j]
+2026-12-03.20:16:13 [txg:64] snapshot sat-parity/vm@s0 (108)   [on runnervm5g69j]
+2026-12-03.20:16:13 [txg:64] snapshot sat-parity/vm/disk-16k@s0 (110)   [on runnervm5g69j]
+2026-12-03.20:16:13 [txg:64] snapshot sat-parity/vm/disk-8k@s0 (112)   [on runnervm5g69j]
+2026-12-03.20:16:13 (15ms) ioctl snapshot
     input:
         snaps:
             sat-parity@s0
@@ -107,14 +107,14 @@ History for 'sat-parity':
             sat-parity/vm/disk-8k@s0
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:38 zfs snapshot -r sat-parity@s0 [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:38 zpool offline sat-parity /var/tmp/sat/members/draid2-2.img [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:39 [txg:122] snapshot sat-parity@s1 (294)   [on runnervm5g69j]
-2026-12-03.20:03:39 [txg:122] snapshot sat-parity/fs@s1 (296)   [on runnervm5g69j]
-2026-12-03.20:03:39 [txg:122] snapshot sat-parity/vm@s1 (298)   [on runnervm5g69j]
-2026-12-03.20:03:39 [txg:122] snapshot sat-parity/vm/disk-16k@s1 (300)   [on runnervm5g69j]
-2026-12-03.20:03:39 [txg:122] snapshot sat-parity/vm/disk-8k@s1 (302)   [on runnervm5g69j]
-2026-12-03.20:03:39 (18ms) ioctl snapshot
+2026-12-03.20:16:13 zfs snapshot -r sat-parity@s0 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:14 zpool offline sat-parity /var/tmp/sat/members/draid2-6.img [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:15 [txg:121] snapshot sat-parity@s1 (145)   [on runnervm5g69j]
+2026-12-03.20:16:15 [txg:121] snapshot sat-parity/fs@s1 (147)   [on runnervm5g69j]
+2026-12-03.20:16:15 [txg:121] snapshot sat-parity/vm@s1 (149)   [on runnervm5g69j]
+2026-12-03.20:16:15 [txg:121] snapshot sat-parity/vm/disk-16k@s1 (151)   [on runnervm5g69j]
+2026-12-03.20:16:15 [txg:121] snapshot sat-parity/vm/disk-8k@s1 (153)   [on runnervm5g69j]
+2026-12-03.20:16:15 (17ms) ioctl snapshot
     input:
         snaps:
             sat-parity@s1
@@ -124,19 +124,19 @@ History for 'sat-parity':
             sat-parity/vm/disk-8k@s1
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:39 zfs snapshot -r sat-parity@s1 [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:39 [txg:126] rebuild vdev_id=1 vdev_guid=7411913570845706487 started [on runnervm5g69j]
-2026-12-03.20:03:44 [txg:130] rebuild vdev_id=1 vdev_guid=7411913570845706487 complete [on runnervm5g69j]
-2026-12-03.20:03:44 [txg:130] scan setup func=1 mintxg=0 maxtxg=130 [on runnervm5g69j]
-2026-12-03.20:03:39 [txg:130] vdev attach spare in vdev=draid2-1-0 for vdev=/var/tmp/sat/members/draid2-2.img [on runnervm5g69j]
-2026-12-03.20:03:39 zpool replace -s sat-parity /var/tmp/sat/members/draid2-2.img draid2-1-0 [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:44 [txg:132] scan done errors=0 [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:180] snapshot sat-parity@s2 (88)   [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:180] snapshot sat-parity/fs@s2 (90)   [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:180] snapshot sat-parity/vm@s2 (92)   [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:180] snapshot sat-parity/vm/disk-16k@s2 (94)   [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:180] snapshot sat-parity/vm/disk-8k@s2 (96)   [on runnervm5g69j]
-2026-12-03.20:03:47 (18ms) ioctl snapshot
+2026-12-03.20:16:15 zfs snapshot -r sat-parity@s1 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:15 [txg:125] rebuild vdev_id=1 vdev_guid=1374959343355236364 started [on runnervm5g69j]
+2026-12-03.20:16:15 [txg:129] vdev attach spare in vdev=draid2-1-0 for vdev=/var/tmp/sat/members/draid2-6.img [on runnervm5g69j]
+2026-12-03.20:16:15 zpool replace -s sat-parity /var/tmp/sat/members/draid2-6.img draid2-1-0 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:20 [txg:129] rebuild vdev_id=1 vdev_guid=1374959343355236364 complete [on runnervm5g69j]
+2026-12-03.20:16:20 [txg:129] scan setup func=1 mintxg=0 maxtxg=129 [on runnervm5g69j]
+2026-12-03.20:16:21 [txg:131] scan done errors=0 [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:179] snapshot sat-parity@s2 (122)   [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:179] snapshot sat-parity/fs@s2 (124)   [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:179] snapshot sat-parity/vm@s2 (126)   [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:179] snapshot sat-parity/vm/disk-16k@s2 (512)   [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:179] snapshot sat-parity/vm/disk-8k@s2 (514)   [on runnervm5g69j]
+2026-12-03.20:16:23 (10ms) ioctl snapshot
     input:
         snaps:
             sat-parity@s2
@@ -146,16 +146,16 @@ History for 'sat-parity':
             sat-parity/vm/disk-8k@s2
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:47 zfs snapshot -r sat-parity@s2 [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:03:47 [txg:187] scan setup func=2 mintxg=3 maxtxg=187 [on runnervm5g69j]
-2026-12-03.20:03:47 [txg:189] vdev attach replace vdev=/var/tmp/sat/members/new-0.img for vdev=/var/tmp/sat/members/draid2-5.img [on runnervm5g69j]
-2026-12-03.20:03:47 zpool replace sat-parity /var/tmp/sat/members/draid2-5.img /var/tmp/sat/members/new-0.img [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:04:03 [txg:255] snapshot sat-parity@s3 (116)   [on runnervm5g69j]
-2026-12-03.20:04:03 [txg:255] snapshot sat-parity/fs@s3 (119)   [on runnervm5g69j]
-2026-12-03.20:04:03 [txg:255] snapshot sat-parity/vm@s3 (122)   [on runnervm5g69j]
-2026-12-03.20:04:03 [txg:255] snapshot sat-parity/vm/disk-16k@s3 (125)   [on runnervm5g69j]
-2026-12-03.20:04:03 [txg:255] snapshot sat-parity/vm/disk-8k@s3 (512)   [on runnervm5g69j]
-2026-12-03.20:04:03 (1065ms) ioctl snapshot
+2026-12-03.20:16:23 zfs snapshot -r sat-parity@s2 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:23 [txg:189] scan setup func=2 mintxg=3 maxtxg=189 [on runnervm5g69j]
+2026-12-03.20:16:23 [txg:191] vdev attach replace vdev=/var/tmp/sat/members/new-0.img for vdev=/var/tmp/sat/members/draid2-1.img [on runnervm5g69j]
+2026-12-03.20:16:23 zpool replace sat-parity /var/tmp/sat/members/draid2-1.img /var/tmp/sat/members/new-0.img [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:38 [txg:256] snapshot sat-parity@s3 (316)   [on runnervm5g69j]
+2026-12-03.20:16:38 [txg:256] snapshot sat-parity/fs@s3 (319)   [on runnervm5g69j]
+2026-12-03.20:16:38 [txg:256] snapshot sat-parity/vm@s3 (322)   [on runnervm5g69j]
+2026-12-03.20:16:38 [txg:256] snapshot sat-parity/vm/disk-16k@s3 (325)   [on runnervm5g69j]
+2026-12-03.20:16:38 [txg:256] snapshot sat-parity/vm/disk-8k@s3 (328)   [on runnervm5g69j]
+2026-12-03.20:16:38 (1066ms) ioctl snapshot
     input:
         snaps:
             sat-parity@s3
@@ -165,6 +165,6 @@ History for 'sat-parity':
             sat-parity/vm/disk-8k@s3
         props:
  [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:04:03 zfs snapshot -r sat-parity@s3 [user 0 (root) on runnervm5g69j:linux]
-2026-12-03.20:04:12 zpool export sat-parity [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:38 zfs snapshot -r sat-parity@s3 [user 0 (root) on runnervm5g69j:linux]
+2026-12-03.20:16:48 zpool export sat-parity [user 0 (root) on runnervm5g69j:linux]
 

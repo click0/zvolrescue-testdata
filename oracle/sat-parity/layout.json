@@ -1,6 +1,6 @@
 {
  "pool": "sat-parity",
- "image_tag": "sat-parity-v1",
+ "image_tag": "sat-parity-v2",
  "source": "kernel",
  "kernel": true,
  "volumes": true,
@@ -47,8 +47,8 @@
     }
    ],
    "slot_devices": {
-    "t1-draid2-5": [
-     "t1-draid2-5.1"
+    "t1-draid2-1": [
+     "t1-draid2-1.1"
     ]
    }
   }
@@ -56,7 +56,7 @@
  "members": {
   "t0-raidz3-0": {
    "file": "raidz3-0.img",
-   "guid": "7658334092640833312",
+   "guid": "310499293933411391",
    "top": 0,
    "group": 0,
    "group_kind": "raidz3",
@@ -64,7 +64,7 @@
   },
   "t0-raidz3-1": {
    "file": "raidz3-1.img",
-   "guid": "6009692878988701380",
+   "guid": "8462555817776676017",
    "top": 0,
    "group": 0,
    "group_kind": "raidz3",
@@ -72,7 +72,7 @@
   },
   "t0-raidz3-2": {
    "file": "raidz3-2.img",
-   "guid": "10551654517482626051",
+   "guid": "12413237763582464055",
    "top": 0,
    "group": 0,
    "group_kind": "raidz3",
@@ -80,7 +80,7 @@
   },
   "t0-raidz3-3": {
    "file": "raidz3-3.img",
-   "guid": "7340906914839884571",
+   "guid": "7179473929056158860",
    "top": 0,
    "group": 0,
    "group_kind": "raidz3",
@@ -88,7 +88,7 @@
   },
   "t0-raidz3-4": {
    "file": "raidz3-4.img",
-   "guid": "18391465167444903184",
+   "guid": "1612544960616638989",
    "top": 0,
    "group": 0,
    "group_kind": "raidz3",
@@ -96,7 +96,7 @@
   },
   "t1-draid2-0": {
    "file": "draid2-0.img",
-   "guid": "9915233145111848650",
+   "guid": "17346528545465553899",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
@@ -104,15 +104,25 @@
   },
   "t1-draid2-1": {
    "file": "draid2-1.img",
-   "guid": "16473485274746110817",
+   "guid": "4196356581880847618",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
    "index": 1
   },
+  "t1-draid2-1.1": {
+   "file": "new-0.img",
+   "guid": "2087349626870806719",
+   "top": 1,
+   "group": 0,
+   "group_kind": "draid2",
+   "index": 1,
+   "slot": 1,
+   "slot_kind": "replacing"
+  },
   "t1-draid2-2": {
    "file": "draid2-2.img",
-   "guid": "18247498812032782192",
+   "guid": "16548136921971466001",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
@@ -120,7 +130,7 @@
   },
   "t1-draid2-3": {
    "file": "draid2-3.img",
-   "guid": "547041486248012779",
+   "guid": "11410872534749982457",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
@@ -128,7 +138,7 @@
   },
   "t1-draid2-4": {
    "file": "draid2-4.img",
-   "guid": "18068229658724311449",
+   "guid": "11186357710839070430",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
@@ -136,25 +146,15 @@
   },
   "t1-draid2-5": {
    "file": "draid2-5.img",
-   "guid": "15129019308363151047",
+   "guid": "14170274118911286965",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",
    "index": 5
   },
-  "t1-draid2-5.1": {
-   "file": "new-0.img",
-   "guid": "3704273398133432101",
-   "top": 1,
-   "group": 0,
-   "group_kind": "draid2",
-   "index": 5,
-   "slot": 1,
-   "slot_kind": "replacing"
-  },
   "t1-draid2-6": {
    "file": "draid2-6.img",
-   "guid": "13662758305523352631",
+   "guid": "15308321281552342632",
    "top": 1,
    "group": 0,
    "group_kind": "draid2",

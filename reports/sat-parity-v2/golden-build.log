@@ -1,0 +1,37 @@
+== sat-parity (sat-parity-v2)
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+== initial fill
+== draid2-6 holds 16444 KiB, the fullest child of the dRAID 16444 KiB
+== draid2-6 rebuilt onto the distributed spare
+== draid2-1 holds 20964 KiB, the fullest child of the dRAID 20964 KiB
+== oracle
+== export
+split-capture: 2 MiB in 27 files, the largest mos (0 MiB)
+== draid2-0: 24376 KiB written
+== draid2-1: 27132 KiB written
+== draid2-2: 22624 KiB written
+== draid2-3: 11268 KiB written
+== draid2-4: 3752 KiB written
+== draid2-5: 16860 KiB written
+== draid2-6: 16444 KiB written
+== new-0: 7348 KiB written
+== files and history, the pool imported read-only
+sat-parity: 3 entries
+sat-parity@s0: 3 entries, the same as sat-parity
+sat-parity@s1: 3 entries, the same as sat-parity
+sat-parity@s2: 3 entries, the same as sat-parity
+sat-parity@s3: 3 entries, the same as sat-parity
+sat-parity/fs: 61 entries
+sat-parity/fs@s0: 49 entries
+sat-parity/fs@s1: 53 entries
+sat-parity/fs@s2: 57 entries
+sat-parity/fs@s3: 61 entries, the same as sat-parity/fs
+sat-parity/vm: 1 entries
+sat-parity/vm@s0: 1 entries, the same as sat-parity/vm
+sat-parity/vm@s1: 1 entries, the same as sat-parity/vm
+sat-parity/vm@s2: 1 entries, the same as sat-parity/vm
+sat-parity/vm@s3: 1 entries, the same as sat-parity/vm
+15 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

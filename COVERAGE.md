@@ -37,10 +37,10 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | data | past | 1 | — | — | 1 | — | — | 1 | 1 | 1 |
 | data | ? | — | 1 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
-| member | within | — | 2 | — | — | — | — | — | 1 | — |
+| member | within | — | 1 | — | — | — | — | — | 1 | — |
 | member | at | — | — | — | 7 | — | 1 | 6 | 4 | 1 |
 | member | past | — | — | 2 | 1 | 1 | 1 | — | 1 | — |
-| member | ? | — | 3 | — | — | — | — | — | 2 | — |
+| member | ? | — | 4 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
 | older-self | within | — | — | — | — | — | — | — | — | — |
 | older-self | at | — | — | — | — | — | — | — | — | — |
@@ -69,7 +69,7 @@ the pool at all).
 | partition | 3 | — | — | — | 3 | 3 |
 | metadata | 2 | — | — | — | 10 | 0 |
 | data | — | 8 | 13 | 5 | 11 | 26 |
-| member | 3 | 3 | 17 | 3 | 5 | 26 |
+| member | 3 | 2 | 17 | 3 | 6 | 25 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 6 | 1 | 8 | 7 |
 | control | 19 | — | — | — | — | 0 |

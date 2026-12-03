@@ -1,0 +1,965 @@
+[
+ {
+  "id": "control-sat-parity",
+  "description": "Nothing damaged and nothing told, on the satellite of a raidz3 beside a dRAID of double parity whose distributed spare is at work: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/fs@s0": "ok",
+    "sat-parity/fs@s1": "ok",
+    "sat-parity/fs@s2": "ok",
+    "sat-parity/fs@s3": "ok",
+    "sat-parity/vm": "ok",
+    "sat-parity/vm@s0": "ok",
+    "sat-parity/vm@s1": "ok",
+    "sat-parity/vm@s2": "ok",
+    "sat-parity/vm@s3": "ok",
+    "sat-parity@s0": "ok",
+    "sat-parity@s1": "ok",
+    "sat-parity@s2": "ok",
+    "sat-parity@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 274": "ok",
+    "txg 274 features": "ok",
+    "txg 273": "ok",
+    "txg 273 features": "ok",
+    "txg 272": "ok",
+    "txg 272 features": "ok",
+    "txg 271": "ok",
+    "txg 271 features": "ok",
+    "txg 270": "ok",
+    "txg 270 features": "ok",
+    "txg 269": "ok",
+    "txg 269 features": "ok",
+    "txg 268": "ok",
+    "txg 268 features": "ok",
+    "txg 267": "ok",
+    "txg 267 features": "ok",
+    "txg 266": "ok",
+    "txg 266 features": "ok",
+    "txg 265": "ok",
+    "txg 265 features": "ok",
+    "txg 264": "ok",
+    "txg 264 features": "ok",
+    "txg 263": "ok",
+    "txg 263 features": "ok",
+    "txg 262": "ok",
+    "txg 262 features": "ok",
+    "txg 261": "ok",
+    "txg 261 features": "ok",
+    "txg 260": "ok",
+    "txg 260 features": "ok",
+    "txg 259": "ok",
+    "txg 259 features": "ok",
+    "txg 258": "ok",
+    "txg 258 features": "ok",
+    "txg 257": "ok",
+    "txg 257 features": "ok",
+    "txg 256": "ok",
+    "txg 256 features": "ok",
+    "txg 255": "ok",
+    "txg 255 features": "ok",
+    "txg 254": "ok",
+    "txg 254 features": "ok",
+    "txg 253": "ok",
+    "txg 253 features": "ok",
+    "txg 252": "ok",
+    "txg 252 features": "ok",
+    "txg 250": "ok",
+    "txg 250 features": "ok",
+    "txg 249": "ok",
+    "txg 249 features": "ok",
+    "txg 248": "ok",
+    "txg 248 features": "ok",
+    "txg 247": "ok",
+    "txg 247 features": "ok",
+    "txg 246": "ok",
+    "txg 246 features": "ok",
+    "txg 245": "ok",
+    "txg 245 features": "ok",
+    "txg 244": "ok",
+    "txg 244 features": "ok",
+    "txg 243": "ok",
+    "txg 243 features": "ok"
+   },
+   "txgs": [
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity/vm/disk-16k": "ok",
+    "sat-parity/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-parity/vm/disk-16k": [
+     "c0028, born at txg 246"
+    ],
+    "sat-parity/vm/disk-8k": [
+     "c0027, born at txg 241"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "data-sat-parity-draid-two-children",
+  "description": "The written space of two dRAID children overwritten with garbage at once, one of them the disk being replaced: a data column and a parity column that read and are not the block's",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "data-sat-parity-raidz3-four-members",
+  "description": "The written space of four raidz3 members overwritten with garbage at once",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-parity/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "incomplete (entries said not whole)",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "data-sat-parity-raidz3-three-members",
+  "description": "The written space of three raidz3 members overwritten with garbage at once: three columns of every block there that read and are not the block's",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-draid-five-gone",
+  "description": "Five of the dRAID's seven children absent, the stale one and the one being replaced among them: two whole children left, and the new disk of the unfinished replacing",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "incomplete (entries said not whole)",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-draid-three-gone",
+  "description": "Three whole children of the dRAID absent, one of them the disk being replaced",
+  "expected": "refused | bit-exact | reconstructed | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "incomplete (entries said not whole)",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-draid-two-gone",
+  "description": "Two whole children of the dRAID absent, one of them the disk being replaced: a data column and a parity column of every older group they both hold",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-raidz3-three-gone",
+  "description": "Three members of the raidz3 absent: every block there read through all three of its parities",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-replacing-old-side-gone",
+  "description": "The dRAID child being replaced absent: slot 1 has only the new disk, which holds what the last round wrote and nothing older",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "label t1-draid2-6": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "rings t1-draid2-6": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ },
+ {
+  "id": "member-sat-parity-stale-child-gone",
+  "description": "The dRAID child that was taken offline absent: its slot has only the distributed spare, whose slices are on the other children",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-parity/vm/disk-8k": "ok",
+   "sat-parity/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-parity": "ok",
+    "sat-parity/fs": "ok",
+    "sat-parity/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    283
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz3-0": "ok",
+    "label t0-raidz3-1": "ok",
+    "label t0-raidz3-2": "ok",
+    "label t0-raidz3-3": "ok",
+    "label t0-raidz3-4": "ok",
+    "label t1-draid2-0": "ok",
+    "label t1-draid2-1": "ok",
+    "label t1-draid2-1.1": "ok",
+    "label t1-draid2-2": "ok",
+    "label t1-draid2-3": "ok",
+    "label t1-draid2-4": "ok",
+    "label t1-draid2-5": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 283": "ok",
+    "rings t0-raidz3-0": "ok",
+    "rings t0-raidz3-1": "ok",
+    "rings t0-raidz3-2": "ok",
+    "rings t0-raidz3-3": "ok",
+    "rings t0-raidz3-4": "ok",
+    "rings t1-draid2-0": "ok",
+    "rings t1-draid2-1": "ok",
+    "rings t1-draid2-1.1": "ok",
+    "rings t1-draid2-2": "ok",
+    "rings t1-draid2-3": "ok",
+    "rings t1-draid2-4": "ok",
+    "rings t1-draid2-5": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-parity-v2"
+ }
+]

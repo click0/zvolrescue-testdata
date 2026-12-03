@@ -1,10 +1,12 @@
-Dataset sat-parity/vm@s1 [ZPL], ID 298, cr_txg 122, 172K, 6 objects, rootbp DVA[0]=<1:170000:4000> DVA[1]=<0:174000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=10L/10P fill=6 cksum=0000000cc015501e:0000222813f7e92d:00309137ce9f1710:30c2e77029d13bc8
+Dataset sat-parity/vm@s2 [ZPL], ID 126, cr_txg 179, 172K, 6 objects, rootbp DVA[0]=<1:14c000:4000> DVA[1]=<0:150000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique double size=1000L/1000P birth=8L/8P fill=6 cksum=0000000d56852e92:000024dea8716b43:003670e1a909d846:38e5c02fc6831209
 
-    Deadlist: 0 (0/0 comp), 2 entries
+    Deadlist: 0 (0/0 comp), 3 entries
 
-    mintxg 0 -> obj 273: object 273, 0 blkptrs, 0
+    mintxg 0 -> obj 89: object 89, 0 blkptrs, 0
 
-    mintxg 1 -> obj 273: object 273, 0 blkptrs, 0
+    mintxg 1 -> obj 89: object 89, 0 blkptrs, 0
+
+    mintxg 64 -> obj 89: object 89, 0 blkptrs, 0
 
 
     Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
@@ -12,13 +14,13 @@ Dataset sat-parity/vm@s1 [ZPL], ID 298, cr_txg 122, 172K, 6 objects, rootbp DVA[
 	dnode flags: USED_BYTES 
 	dnode maxblkid: 1
 Indirect blocks:
-               0 L5      1:16c000:4000 0:170000:4000 20000L/1000P F=6 B=10/10 cksum=0000008668dbfa1d:0001ee065314de64:038e705f10a81e2f:61aeb3ed902945c4
-               0  L4     1:168000:4000 0:16c000:4000 20000L/1000P F=6 B=10/10 cksum=000000851f586b09:0001e8f804b2ddb5:03847fde123c6d0b:54a484b9a43107d0
-               0   L3    1:164000:4000 0:168000:4000 20000L/1000P F=6 B=10/10 cksum=000000828b23272e:0001dea12919ce5d:036fcd99c3ce0d53:390d5f1cfaca87ad
-               0    L2   1:160000:4000 0:164000:4000 20000L/1000P F=6 B=10/10 cksum=00000084e942c9c9:0001e8221f348154:0382d8810fc3a72e:52755a601b2b92e4
-               0     L1  1:15c000:4000 0:160000:4000 20000L/1000P F=6 B=10/10 cksum=00000089ade14f2e:0001f2a0a2b6d43a:0389b039d9703962:4c0c52eceea9e016
-               0      L0 1:158000:4000 0:15c000:4000 4000L/1000P F=1 B=10/10 cksum=000000167d193aa8:0000574ddbe8da19:00a9a7904f1d533b:dc0951d1ed0c51fb
-            4000      L0 1:154000:4000 0:158000:4000 4000L/1000P F=5 B=10/10 cksum=00000027197d6d30:00008e4821a0db85:01039f8de8d7afc0:3cbe82fbeede3e32
+               0 L5      1:148000:4000 0:14c000:4000 20000L/1000P F=6 B=8/8 cksum=000000859d58b375:0001eae84e2e9edc:0388523de293fdb8:59abaae49998d795
+               0  L4     1:144000:4000 0:148000:4000 20000L/1000P F=6 B=8/8 cksum=00000083ab7e12e5:0001e30c49388f3c:03787a51e986f497:446ad8d18c7a3577
+               0   L3    1:140000:4000 0:144000:4000 20000L/1000P F=6 B=8/8 cksum=0000008594b2089f:0001eac951518d3c:03881b34d381bf9d:596b2f6e95420104
+               0    L2   1:13c000:4000 0:140000:4000 20000L/1000P F=6 B=8/8 cksum=0000008468fc6fc2:0001e62afa269bf6:037efcc306b4185e:4d675c3c5ca7c917
+               0     L1  1:138000:4000 0:13c000:4000 20000L/1000P F=6 B=8/8 cksum=0000008994867569:0001f251f87ef014:03893e4b3b088f74:4babb7933ed47106
+               0      L0 1:134000:4000 0:138000:4000 4000L/1000P F=1 B=8/8 cksum=00000015c8e7d9ed:000054823747adde:00a419e1d06e3ce7:d4ada39f782295fd
+            4000      L0 1:130000:4000 0:134000:4000 4000L/1000P F=5 B=8/8 cksum=00000026ce1219bd:00008d4f3bf4e2b8:010201aeb657daea:3aef070f98aea813
 
 		segment [0000000000000200, 0000000000000400) size   512
 		segment [0000000000004000, 0000000000004a00) size 2.50K
@@ -32,7 +34,7 @@ Indirect blocks:
 		obj-0 = 1 
 		0 = 512 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3cP B=10
+               0 L0 EMBEDDED et=0 200L/3cP B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -42,10 +44,10 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 512 bytes, 2 entries
 
-		0 = 512 
 		obj-0 = 1 
+		0 = 512 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3cP B=10
+               0 L0 EMBEDDED et=0 200L/3cP B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -58,7 +60,7 @@ Indirect blocks:
 		obj-0 = 1 
 		0 = 512 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/3cP B=10
+               0 L0 EMBEDDED et=0 200L/3cP B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -68,21 +70,21 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 1024 bytes, 13 entries
 
-		VERSION = 5 
-		normalization = 0 
-		defaultuserobjquota = 0 
-		ROOT = 34 
+		defaultgroupobjquota = 0 
+		defaultprojectobjquota = 0 
 		SA_ATTRS = 32 
 		defaultgroupquota = 0 
-		casesensitivity = 0 
-		utf8only = 0 
-		defaultgroupobjquota = 0 
-		defaultprojectquota = 0 
-		defaultprojectobjquota = 0 
 		defaultuserquota = 0 
+		defaultuserobjquota = 0 
 		DELETE_QUEUE = 33 
+		defaultprojectquota = 0 
+		casesensitivity = 0 
+		normalization = 0 
+		ROOT = 34 
+		utf8only = 0 
+		VERSION = 5 
 Indirect blocks:
-               0 L0 1:150000:4000 0:154000:4000 400L/400P F=1 B=10/10 cksum=00000012ee80856e:00000b530f889c4d:0003c948f6798f7f:00eab281e591d277
+               0 L0 1:12c000:4000 0:130000:4000 400L/400P F=1 B=8/8 cksum=00000012e94239fe:00000b4ddbb9c32d:0003c6b1a8f46c0f:00e9d5680e860277
 
 		segment [0000000000000000, 0000000000000400) size    1K
 
@@ -95,7 +97,7 @@ Indirect blocks:
 		LAYOUTS = 36 
 		REGISTRY = 35 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/41P B=10
+               0 L0 EMBEDDED et=0 200L/41P B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -106,7 +108,7 @@ Indirect blocks:
 	microzap: 512 bytes, 0 entries
 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/1cP B=10
+               0 L0 EMBEDDED et=0 200L/1cP B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -118,11 +120,11 @@ Indirect blocks:
 	path	/
 	uid     0
 	gid     0
-	atime	Thu Dec  3 20:03:36 2026
-	mtime	Thu Dec  3 20:03:36 2026
-	ctime	Thu Dec  3 20:03:36 2026
-	crtime	Thu Dec  3 20:03:36 2026
-	gen	10
+	atime	Thu Dec  3 20:16:11 2026
+	mtime	Thu Dec  3 20:16:11 2026
+	ctime	Thu Dec  3 20:16:11 2026
+	crtime	Thu Dec  3 20:16:11 2026
+	gen	8
 	mode	40755
 	size	2
 	parent	34
@@ -132,7 +134,7 @@ Indirect blocks:
 	microzap: 512 bytes, 0 entries
 
 Indirect blocks:
-               0 L0 EMBEDDED et=0 200L/1cP B=10
+               0 L0 EMBEDDED et=0 200L/1cP B=8
 
 		segment [0000000000000000, 0000000000000200) size   512
 
@@ -142,30 +144,30 @@ Indirect blocks:
 	dnode maxblkid: 0
 	microzap: 1536 bytes, 22 entries
 
-		ZPL_SIZE =  8000006 : [8:0:6]
-		ZPL_GEN =  8000004 : [8:0:4]
-		ZPL_PARENT =  8000007 : [8:0:7]
-		ZPL_DACL_ACES =  40013 : [0:4:19]
 		ZPL_MODE =  8000005 : [8:0:5]
-		ZPL_PROJID =  8000015 : [8:0:21]
-		ZPL_DACL_COUNT =  8000010 : [8:0:16]
-		ZPL_DXATTR =  30014 : [0:3:20]
-		ZPL_UID =  800000c : [8:0:12]
-		ZPL_CRTIME =  10000003 : [16:0:3]
-		ZPL_ATIME =  10000000 : [16:0:0]
-		ZPL_LINKS =  8000008 : [8:0:8]
-		ZPL_RDEV =  800000a : [8:0:10]
-		ZPL_SCANSTAMP =  20030012 : [32:3:18]
-		ZPL_XATTR =  8000009 : [8:0:9]
-		ZPL_PAD =  2000000e : [32:0:14]
-		ZPL_MTIME =  10000001 : [16:0:1]
-		ZPL_CTIME =  10000002 : [16:0:2]
-		ZPL_GID =  800000d : [8:0:13]
 		ZPL_ZNODE_ACL =  5803000f : [88:3:15]
 		ZPL_SYMLINK =  30011 : [0:3:17]
+		ZPL_SIZE =  8000006 : [8:0:6]
+		ZPL_GID =  800000d : [8:0:13]
+		ZPL_PAD =  2000000e : [32:0:14]
+		ZPL_LINKS =  8000008 : [8:0:8]
+		ZPL_ATIME =  10000000 : [16:0:0]
+		ZPL_SCANSTAMP =  20030012 : [32:3:18]
+		ZPL_XATTR =  8000009 : [8:0:9]
+		ZPL_PROJID =  8000015 : [8:0:21]
+		ZPL_UID =  800000c : [8:0:12]
+		ZPL_PARENT =  8000007 : [8:0:7]
+		ZPL_RDEV =  800000a : [8:0:10]
+		ZPL_DACL_COUNT =  8000010 : [8:0:16]
+		ZPL_CRTIME =  10000003 : [16:0:3]
+		ZPL_DACL_ACES =  40013 : [0:4:19]
 		ZPL_FLAGS =  800000b : [8:0:11]
+		ZPL_CTIME =  10000002 : [16:0:2]
+		ZPL_MTIME =  10000001 : [16:0:1]
+		ZPL_DXATTR =  30014 : [0:3:20]
+		ZPL_GEN =  8000004 : [8:0:4]
 Indirect blocks:
-               0 L0 1:148000:4000 0:14c000:4000 600L/600P F=1 B=10/10 cksum=000000122b32d85c:00000d729f966dd4:00069b5dec35fa40:027bf7b9e2eeac9c
+               0 L0 1:120000:4000 0:124000:4000 600L/600P F=1 B=8/8 cksum=0000001225f4ad2c:00000d6accd1fc34:00069583c242fb10:02790aa4e96f149c
 
 		segment [0000000000000000, 0000000000000600) size 1.50K
 
@@ -186,7 +188,7 @@ Indirect blocks:
 		Total blocks: 2
 		zap_block_type: 0x8000000000000001
 		zap_magic: 0x2f52ab2ab
-		zap_salt: 0x7ee2519
+		zap_salt: 0x2afef69
 		Leafs with 2^n pointers:
 			  9:      1 *
 		Blocks with n*5 entries:
@@ -201,8 +203,8 @@ Indirect blocks:
 
 		2 = [ 5  6  4  12  13  7  11  0  1  2  3  8  21  16  19 ]
 Indirect blocks:
-               0 L0 1:144000:4000 0:148000:4000 4000L/1000P F=1 B=10/10 cksum=0000001174de46c7:000044972806ae78:0086e4e0ba790cdb:b10b7b6de969c773
-            4000 L0 1:14c000:4000 0:150000:4000 4000L/1000P F=1 B=10/10 cksum=00000072b911b273:00011412d9fe40ce:017a9aa3fd2dab88:7a940354a22f0977
+               0 L0 1:124000:4000 0:128000:4000 4000L/1000P F=1 B=8/8 cksum=00000012f90638e2:00004a9365c71269:0092b83117905c33:c0a2fa1929b5239c
+            4000 L0 1:128000:4000 0:12c000:4000 4000L/1000P F=1 B=8/8 cksum=00000071f4f8fa00:0001117c143403f0:0175a83cfa69fa34:74145219dcad2501
 
 		segment [0000000000000000, 0000000000008000) size   32K
 

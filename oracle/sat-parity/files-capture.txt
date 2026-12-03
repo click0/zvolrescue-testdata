@@ -12,8 +12,8 @@ mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under 
 status: One or more devices is currently being resilvered.  The pool will
 	continue to function, possibly in a degraded state.
 action: Wait for the resilver to complete.
-  scan: resilver in progress since Thu Dec  3 20:03:47 2026
-	0B / 93.8M scanned, 0B / 93.8M issued
+  scan: resilver in progress since Thu Dec  3 20:16:23 2026
+	0B / 94M scanned, 0B / 94M issued
 	0B resilvered, 0.00% done, no estimated completion time
 config:
 
@@ -27,16 +27,16 @@ config:
 	    /var/tmp/sat/members/raidz3-4.img    ONLINE       0     0     0
 	  draid2:2d:7c:1s-1                      DEGRADED     0     0     0
 	    /var/tmp/sat/members/draid2-0.img    ONLINE       0     0     0
-	    /var/tmp/sat/members/draid2-1.img    ONLINE       0     0     0
-	    spare-2                              DEGRADED     0     0     0
-	      /var/tmp/sat/members/draid2-2.img  OFFLINE      0     0     0
-	      draid2-1-0                         ONLINE       0     0     0
+	    replacing-1                          ONLINE       0     0    10
+	      /var/tmp/sat/members/draid2-1.img  ONLINE       0     0     0
+	      /var/tmp/sat/members/new-0.img     ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-2.img    ONLINE       0     0     0
 	    /var/tmp/sat/members/draid2-3.img    ONLINE       0     0     0
 	    /var/tmp/sat/members/draid2-4.img    ONLINE       0     0     0
-	    replacing-5                          ONLINE       0     0     0
-	      /var/tmp/sat/members/draid2-5.img  ONLINE       0     0     0
-	      /var/tmp/sat/members/new-0.img     ONLINE       0     0     0
-	    /var/tmp/sat/members/draid2-6.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-5.img    ONLINE       0     0     0
+	    spare-6                              DEGRADED     0     0     0
+	      /var/tmp/sat/members/draid2-6.img  OFFLINE      0     0     0
+	      draid2-1-0                         ONLINE       0     0     0
 	spares
 	  draid2-1-0                             INUSE     currently in use
 
@@ -50,10 +50,10 @@ sat-parity@s2              -        -                                      0B   
 sat-parity@s3              -        -                                      0B   187K
 sat-parity/fs              no       /var/tmp/sat/altroot/sat-parity/fs  1.84M  1.38M
 sat-parity/fs@s0           -        -                                    158K  1.29M
-sat-parity/fs@s1           -        -                                    144K  1.33M
+sat-parity/fs@s1           -        -                                    144K  1.32M
 sat-parity/fs@s2           -        -                                    144K  1.35M
 sat-parity/fs@s3           -        -                                      0B  1.38M
-sat-parity/vm              no       /var/tmp/sat/altroot/sat-parity/vm  41.9M   172K
+sat-parity/vm              no       /var/tmp/sat/altroot/sat-parity/vm  42.0M   172K
 sat-parity/vm@s0           -        -                                      0B   172K
 sat-parity/vm@s1           -        -                                      0B   172K
 sat-parity/vm@s2           -        -                                      0B   172K

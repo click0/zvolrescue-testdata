@@ -4,22 +4,22 @@ LABEL 0
     version: 5000
     name: 'sat-parity'
     state: 1
-    txg: 282
-    pool_guid: 3967193861560243924
+    txg: 283
+    pool_guid: 14567754658531055615
     errata: 0
     min_alloc: 512
     max_alloc: 8192
-    hostid: 786426563
+    hostid: 2109716242
     hostname: 'runnervm5g69j'
-    top_guid: 12189317394511320912
-    guid: 7658334092640833312
+    top_guid: 245274608062590879
+    guid: 310499293933411391
     vdev_children: 2
     vdev_tree:
         type: 'raidz'
         id: 0
-        guid: 12189317394511320912
+        guid: 245274608062590879
         nparity: 3
-        metaslab_array: 263
+        metaslab_array: 135
         metaslab_shift: 27
         ashift: 12
         asize: 1318584320
@@ -29,37 +29,37 @@ LABEL 0
         children[0]:
             type: 'file'
             id: 0
-            guid: 7658334092640833312
+            guid: 310499293933411391
             path: '/var/tmp/sat/members/raidz3-0.img'
-            DTL: 311
+            DTL: 175
             create_txg: 4
         children[1]:
             type: 'file'
             id: 1
-            guid: 6009692878988701380
+            guid: 8462555817776676017
             path: '/var/tmp/sat/members/raidz3-1.img'
-            DTL: 310
+            DTL: 174
             create_txg: 4
         children[2]:
             type: 'file'
             id: 2
-            guid: 10551654517482626051
+            guid: 12413237763582464055
             path: '/var/tmp/sat/members/raidz3-2.img'
-            DTL: 309
+            DTL: 173
             create_txg: 4
         children[3]:
             type: 'file'
             id: 3
-            guid: 7340906914839884571
+            guid: 7179473929056158860
             path: '/var/tmp/sat/members/raidz3-3.img'
-            DTL: 308
+            DTL: 172
             create_txg: 4
         children[4]:
             type: 'file'
             id: 4
-            guid: 18391465167444903184
+            guid: 1612544960616638989
             path: '/var/tmp/sat/members/raidz3-4.img'
-            DTL: 307
+            DTL: 171
             create_txg: 4
     features_for_read:
         com.delphix:hole_birth
