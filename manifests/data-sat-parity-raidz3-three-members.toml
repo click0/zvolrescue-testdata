@@ -1,0 +1,26 @@
+id = "data-sat-parity-raidz3-three-members"
+image = "sat-parity"
+description = "The written space of three raidz3 members overwritten with garbage at once: three columns of every block there that read and are not the block's"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz3-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-2"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-3"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Three members of a raidz3: at its parity, and not past it.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

@@ -1,0 +1,22 @@
+id = "member-sat-parity-draid-three-gone"
+image = "sat-parity"
+description = "Three whole children of the dRAID absent"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-3"
+pattern = "missing"
+
+[expect]
+# Past a draid2's two for every group with a column on each of them,
+# and every volume has such groups.
+outcome = "refused"
+volumes = "all"

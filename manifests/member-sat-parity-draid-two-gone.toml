@@ -1,0 +1,22 @@
+id = "member-sat-parity-draid-two-gone"
+image = "sat-parity"
+description = "Two whole children of the dRAID absent, with them the slices of the distributed spare that lie on them"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[expect]
+# Two of a draid2's children: at its parity. A row's spare slice is on
+# a child that holds no other column of that row, so a group loses a
+# column to each absent child or, where the slice it needs was on one,
+# the rebuilt column instead of that child's own — two at the most.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

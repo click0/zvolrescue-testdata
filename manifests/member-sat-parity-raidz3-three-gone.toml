@@ -1,0 +1,23 @@
+id = "member-sat-parity-raidz3-three-gone"
+image = "sat-parity"
+description = "Three members of the raidz3 absent: every block there read through all three of its parities"
+classes = ["member"]
+
+[[damage]]
+member = "t0-raidz3-1"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-3"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-4"
+pattern = "missing"
+
+[expect]
+# Three of a raidz3's members: at its parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

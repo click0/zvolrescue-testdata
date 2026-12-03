@@ -1,0 +1,17 @@
+id = "member-sat-parity-stale-child-gone"
+image = "sat-parity"
+description = "The dRAID child that was taken offline absent: its slot has only the distributed spare, whose slices are on the other children"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-2"
+pattern = "missing"
+
+[expect]
+# The disk is stale for every block written since it went offline, and
+# the rebuild put all its columns on the spare's slices: nothing is
+# lost with it.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

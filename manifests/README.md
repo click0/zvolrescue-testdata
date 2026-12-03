@@ -356,7 +356,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 137 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 146 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -385,7 +385,13 @@ with garbage, which takes the pieces of gang blocks with it; and 6 the
 pool of gang blocks on one raidz2, where both copies of a gang header
 are columns of the same vdev — a control, the written space of one
 member, of two and of three overwritten with garbage, two members
-absent, and one absent beside one overwritten. Expected
+absent, and one absent beside one overwritten; and 9 the pool of the
+parities the golden pool lacks, a raidz3 beside a dRAID of double
+parity whose distributed spare is at work — a control; three members
+of the raidz3 overwritten, four, and three absent; on the dRAID the
+stale child absent, two whole children absent and three, two
+overwritten, and the old side of an unfinished replacing absent.
+Expected
 outcomes are stated from ZFS redundancy, and against the published
 image every one applies and every one lands in its category: the
 reports of the runs are in [`reports/`](../reports/), and the Results

@@ -1,0 +1,14 @@
+id = "control-sat-parity"
+image = "sat-parity"
+description = "Nothing damaged and nothing told, on the satellite of a raidz3 beside a dRAID of double parity whose distributed spare is at work: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+# A child of the dRAID is offline and stale, its columns on the
+# distributed spare's slices, and another is being replaced, the new
+# disk holding only the last round: each slot read from what holds the
+# block, and no parity needed for any.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

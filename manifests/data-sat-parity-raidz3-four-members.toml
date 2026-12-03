@@ -1,0 +1,33 @@
+id = "data-sat-parity-raidz3-four-members"
+image = "sat-parity"
+description = "The written space of four raidz3 members overwritten with garbage at once"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz3-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-1"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-2"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-4"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Four columns of five. A block of two sectors or more has a column on
+# every member and has lost four of them: past a raidz3's three. A
+# block of one sector has four columns, on four neighbouring members,
+# and keeps one unless its four are these. Every volume has blocks
+# there that are lost either way.
+outcome = "refused"
+volumes = "all"
