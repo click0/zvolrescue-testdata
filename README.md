@@ -80,7 +80,22 @@ under a raw key, encrypted with `checksum=off`; one written with every
 allocation of 8K or more forced, the pieces of a block among them; and
 a filesystem. Headers of both sizes, 512 bytes and 4,096, and gang
 blocks within gang blocks, three headers deep — 290 MB, 6 manifests, 6
-passed.
+passed. And `sat-parity` (2026-12-03), the parities the golden pool
+lacks: a raidz3 of five disks beside a dRAID of double parity
+(`draid2:2d:7c:1s`) whose distributed spare is at work — a child taken
+offline and rebuilt onto the spare's slices, which lie on the other
+children — and on which another child is being replaced — 96 MB, 10
+manifests, 10 passed. It is `sat-parity-v2`: `sat-parity-v1` is
+published too and judged by nothing, the child it took offline having
+held no block of the pool. And two pools an older OpenZFS itself made,
+where `sat-compat20`, `sat-nofeatures` and `sat-v28` are the newest
+told to hold back: `sat-freebsd14`, the raidz1 on GPT partitions that
+`sat-freebsd` is, made by the OpenZFS 2.2.9 of FreeBSD 14.5's base —
+51 MB, 4 manifests, 4 passed; and `sat-debian12`, a mirror beside a
+raidz2 made by the OpenZFS 2.1.11 Debian 12 ships, with an encrypted
+volume, one of zstd, and one written with ganging forced (gang blocks
+as that code lays them out, a header of 512 bytes and up to three
+pieces) — 191 MB, 4 manifests, 4 passed.
 
 **`image-v1`**, the first kernel-built golden image: one pool, `golden`, with
 mirror-2, raidz2-4 and draid1 top-level vdevs at `ashift` 12, eleven

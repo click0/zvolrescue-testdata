@@ -292,6 +292,43 @@ case rather than answering wrongly.
   and of the encrypted volumes 318 of 1,024 and 100 of 128 — within the
   raidz2's parity, every one. Published as `sat-gang-v1`, 290 MB, and
   judged with the others.
+* *Done* (2026-12-03), and not on the plan: **the parities the golden
+  pool lacks**, `sat-parity`. [`COVERAGE.md`](COVERAGE.md) had no
+  column for a raidz3 or a dRAID of double parity, and the golden
+  pool's draid1 has a distributed spare nothing was ever rebuilt onto.
+  A raidz3 of five disks beside `draid2:2d:7c:1s`; on the dRAID a child
+  taken offline, written past, and rebuilt onto the spare, and another
+  being replaced when the pool is exported. 10 manifests, stated from
+  the two parities. What the first build found was in the matrix, not
+  the reader: its judging of `scan` counted a dRAID's members against
+  its children, which a slot under replacement and a spare in use make
+  unequal, and the reader's trace called the spare a missing member.
+  What it found in the manifests: three children of a draid2 gone is
+  not past it under every map — where one of them holds the row's
+  spare slice, or each pair of the row's columns has lost one, no group
+  has lost three — so that case expects either, and five gone is the
+  one that is past it always. And what was found in the image, after
+  it was published: `sat-parity-v1` took offline a child that held no
+  block of the pool (a dRAID lays a group out over 64 MiB on four of
+  its children, and the pool fills little more than one group; that
+  member's file held 596 KiB to another's 26 MB), so its spare stood
+  in for a disk nothing was read from. `sat-parity-v2` fails two
+  children the pool's data columns are on, its builder looking at the
+  members' files first; 10 passed, and its trace has the reads through
+  the spare's slices that v1's had none of. v1 stays published, judged
+  by nothing. 96 MB.
+* *Done* (2026-12-03), and not on the plan: **pools an older OpenZFS
+  itself made**, `sat-freebsd14` and `sat-debian12`. The pools of the
+  older feature sets (stage 3) were made by OpenZFS 2.4 told to hold
+  back; these are made by the code that wrote such pools, in VMs of the
+  systems that still ship it. FreeBSD 14.5 with the 2.2.9 of its base:
+  the raidz1 on GPT partitions that `sat-freebsd` is — 4 manifests, 4
+  passed, 51 MB. Debian 12 with 2.1.11 as `zfs-dkms`: a mirror beside a
+  raidz2, with an encrypted volume, one of zstd, and one written with
+  ganging forced — 28 gang blocks among its data blocks, each under a
+  header of 512 bytes, which the `zdb` of 2.1 prints no mark for (the
+  builder counts `zdb -bb`'s `ganged count` instead: 66 in the pool) —
+  4 manifests, 4 passed, 191 MB.
 
 ## Stage 4 — coverage, stated
 
