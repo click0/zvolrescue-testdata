@@ -1,0 +1,14 @@
+id = "member-sat-freebsd14-missing-one"
+image = "sat-freebsd14"
+description = "One disk of the raidz1 absent, on a pool made by OpenZFS 2.2 on FreeBSD 14"
+classes = ["member"]
+
+[[damage]]
+member = "t0-raidz1-1"
+pattern = "missing"
+
+[expect]
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

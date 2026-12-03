@@ -356,7 +356,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 147 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 155 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -391,7 +391,14 @@ parity whose distributed spare is at work — a control; three members
 of the raidz3 overwritten, four, and three absent; on the dRAID the
 stale child absent, two whole children absent, three (which the
 dRAID's map may or may not let through) and five, two overwritten,
-and the old side of an unfinished replacing absent. Expected
+and the old side of an unfinished replacing absent; and 8 the pools
+an older OpenZFS itself made, where those of the older feature sets
+were made by the newest told to hold back — 4 on the raidz1 FreeBSD 14
+makes on GPT partitions with the 2.2 of its base, as the pool made on
+FreeBSD 15 has them, and 4 on the mirror beside a raidz2 that Debian
+12 makes with its 2.1: a control, a member of each top-level vdev
+absent, two members of the raidz2 and the mirror's first side
+overwritten with garbage. Expected
 outcomes are stated from ZFS redundancy, and against the published
 image every one applies and every one lands in its category: the
 reports of the runs are in [`reports/`](../reports/), and the Results

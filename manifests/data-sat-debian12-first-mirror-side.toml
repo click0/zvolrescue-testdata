@@ -1,0 +1,16 @@
+id = "data-sat-debian12-first-mirror-side"
+image = "sat-debian12"
+description = "The written space of the mirror's first member overwritten with garbage, on a pool made by OpenZFS 2.1"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One side of a two-way mirror: the other is whole.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

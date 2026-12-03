@@ -1,0 +1,19 @@
+id = "member-sat-debian12-one-of-each"
+image = "sat-debian12"
+description = "One half of the mirror and one member of the raidz2 absent, on a pool made by OpenZFS 2.1"
+classes = ["member"]
+
+[[damage]]
+member = "t0-mirror-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-raidz2-2"
+pattern = "missing"
+
+[expect]
+# One loss in each top-level vdev: within both redundancies.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

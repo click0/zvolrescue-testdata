@@ -1,0 +1,16 @@
+id = "data-sat-freebsd14-one-member"
+image = "sat-freebsd14"
+description = "Two fifths of the written space of one disk zeroed, on a pool made by OpenZFS 2.2 on FreeBSD 14"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz1-2"
+range = "data:20%..60%"
+pattern = "zeros"
+
+[expect]
+# One column of a raidz1: within its parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

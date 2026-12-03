@@ -1,0 +1,21 @@
+id = "data-sat-debian12-two-raidz2-members"
+image = "sat-debian12"
+description = "The written space of two raidz2 members overwritten with garbage at once, on a pool made by OpenZFS 2.1: two columns of every block there, the headers and the pieces of its gang blocks among them"
+classes = ["data"]
+
+[[damage]]
+member = "t1-raidz2-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-raidz2-3"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two members of a raidz2: at its parity, for every block there.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
