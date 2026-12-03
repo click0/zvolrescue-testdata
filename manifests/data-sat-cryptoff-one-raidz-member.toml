@@ -1,0 +1,17 @@
+id = "data-sat-cryptoff-one-raidz-member"
+image = "sat-cryptoff"
+description = "The written space of one raidz1 member overwritten with garbage: a column of every block there that reads and is not the block's, the pieces of gang blocks among them"
+classes = ["data"]
+
+[[damage]]
+member = "t1-raidz1-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One member of a raidz1: within its parity, for every block. Where the
+# pointer names no checksum the MAC is what says a column is wrong.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

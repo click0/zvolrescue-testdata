@@ -1,0 +1,22 @@
+id = "data-sat-cryptoff-one-of-each"
+image = "sat-cryptoff"
+description = "The written space of the mirror's first member and of one raidz1 member overwritten with garbage at once: one loss in each top-level vdev"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-raidz1-1"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Each top-level vdev has lost what it can lose once; a gang block may
+# have pieces on both, each within its own vdev's redundancy.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

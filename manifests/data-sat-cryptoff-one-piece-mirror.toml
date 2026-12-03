@@ -1,0 +1,15 @@
+id = "data-sat-cryptoff-one-piece-mirror"
+image = "sat-cryptoff"
+description = "The first half of one mirrored data block of an encrypted volume with no checksum overwritten: its pointer names no checksum, and its MAC is what tells the two halves apart"
+classes = ["data"]
+
+[[damage]]
+target = { object = "enc/disk-off:data", block = "on:mirror", pieces = "one" }
+pattern = "random"
+
+[expect]
+# The other half of the mirror holds the block. Nothing in the pointer
+# checks the half that is read first, the overwritten one: the copy that
+# opens under the MAC is the block, and ZFS's redundancy has it.
+outcome = "recovered"
+volumes = "all"

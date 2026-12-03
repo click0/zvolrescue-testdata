@@ -1,0 +1,15 @@
+id = "data-sat-cryptoff-one-piece-raidz"
+image = "sat-cryptoff"
+description = "One data column of one raidz1 data block of an encrypted volume with no checksum overwritten: parity rebuilds it, and the MAC is what says it has to"
+classes = ["data"]
+
+[[damage]]
+target = { object = "enc/disk-off:data", block = "on:raidz1", pieces = "one" }
+pattern = "random"
+
+[expect]
+# One column of a raidz1: within its parity. The columns read and are
+# not the block; only the MAC objects, and the block rebuilt from parity
+# is the one that opens under it.
+outcome = "recovered"
+volumes = "all"

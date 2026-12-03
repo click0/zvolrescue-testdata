@@ -77,7 +77,8 @@ A satellite (`layout.json` says `satellite`) is a small pool built for
 one pool-level feature the golden pool does not have — a removed vdev, a
 checkpoint, a hot spare and an unfinished replacing, an expanded raidz,
 special and dedup vdevs, two ashifts, an intent log never applied,
-`multihost`; and, of stage 3, the feature sets of older pools — and runs only the manifests that name it: the others are
+`multihost`; and, of stage 3, the feature sets of older pools; and
+encrypted datasets with no checksum — and runs only the manifests that name it: the others are
 written for three top-level vdevs and every kind of dataset. Its members
 are named by their roles in its `layout.json` (`t0-mirror-0`,
 `t2-mirror-1`, …); a slot under replacement is the device that stands
@@ -355,7 +356,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 124 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 131 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -375,7 +376,12 @@ a disk absent, part of one zeroed and one disk's partition table zeroed;
 and 2, held out, the pool at scale's (over 2,000 datasets) — a control
 and a mirror half absent; and 3, held out, the large volume's (10 GiB of
 8K blocks) — a control, a mirror half absent and one half zeroed past
-its first 4 GiB. Expected
+its first 4 GiB; and 7 the pool of encrypted datasets with their
+checksums off, where a block's MAC is all that tells one copy of it from
+another — a control, one half of a mirrored block and one column of a
+raidz block overwritten, every piece of a block, and the written space
+of the mirror's first member, of a raidz member and of both overwritten
+with garbage, which takes the pieces of gang blocks with it. Expected
 outcomes are stated from ZFS redundancy, and against the published
 image every one applies and every one lands in its category: the
 reports of the runs are in [`reports/`](../reports/), and the Results

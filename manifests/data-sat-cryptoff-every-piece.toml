@@ -1,0 +1,16 @@
+id = "data-sat-cryptoff-every-piece"
+image = "sat-cryptoff"
+description = "Every piece of one data block of an encrypted volume with no checksum overwritten: both halves of the mirror, and nothing left that opens under the MAC"
+classes = ["data"]
+
+[[damage]]
+target = { object = "enc/disk-off:data", block = "on:mirror" }
+pattern = "random"
+
+[expect]
+# The block's only copies are gone. The twin of `data-nocsum-block`,
+# where the volume is not encrypted and nothing can tell: here the MAC
+# tells, and the block is lost and said to be — never handed over as
+# the bytes that were written over it.
+outcome = "refused"
+volumes = "all"

@@ -1,0 +1,19 @@
+id = "data-sat-cryptoff-first-mirror-side"
+image = "sat-cryptoff"
+description = "The written space of the mirror's first member overwritten with garbage: every block of the encrypted, checksumless datasets there read first from the side that is not it, the pieces of gang blocks among them"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# The second side of the mirror is whole. A block with a checksum is
+# found there by it; one with none by its MAC; and a gang block with
+# none, whose pieces have neither of their own, by its MAC over the
+# whole of it once the first side is left unasked.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

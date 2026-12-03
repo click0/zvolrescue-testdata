@@ -1,0 +1,12 @@
+id = "control-sat-cryptoff"
+image = "sat-cryptoff"
+description = "Nothing damaged and nothing told, on the satellite of encrypted datasets with their checksums off: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+# No checksum, and nothing wrong: the first copy of every block is the
+# block, and its MAC says so.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"
