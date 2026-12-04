@@ -96,7 +96,8 @@ replaced holds a parity column of each. It has its own oracle,
 which has been v2's since v2 was built), its report in
 `reports/sat-parity-v1/`, and 12 manifests: the four of the raidz3,
 which name the pool and run on either build, and eight that name it —
-88 MB. And two pools an older OpenZFS itself made,
+88 MB, 12 passed ([reports/sat-parity-v1-r2](reports/sat-parity-v1-r2/README.md)).
+And two pools an older OpenZFS itself made,
 where `sat-compat20`, `sat-nofeatures` and `sat-v28` are the newest
 told to hold back: `sat-freebsd14`, the raidz1 on GPT partitions that
 `sat-freebsd` is, made by the OpenZFS 2.2.9 of FreeBSD 14.5's base —

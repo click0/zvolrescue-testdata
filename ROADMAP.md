@@ -341,7 +341,8 @@ case rather than answering wrongly.
   block reads are rebuilt from parity, 17 with the column the new disk
   has (the last round's) and 412 past it. A case that overwrites the
   stale disk's written space has nothing to overwrite, and is not among
-  them.
+  them. Judged with the other published images since: 12 passed
+  (`reports/sat-parity-v1-r2`).
 * *Done* (2026-12-03), and not on the plan: **pools an older OpenZFS
   itself made**, `sat-freebsd14` and `sat-debian12`. The pools of the
   older feature sets (stage 3) were made by OpenZFS 2.4 told to hold
