@@ -17,6 +17,7 @@ Usage: tools/coverage.py [ROOT]            writes ROOT/COVERAGE.md
 import collections
 import importlib.util
 import os
+import re
 import sys
 import tomllib
 
@@ -45,6 +46,26 @@ def images_of(root):
     return images
 
 
+def newest(images):
+    """Of a pool's images the newest: the one whose tag ends in the
+    highest version (`-vN`), and the last in the oracles' order where
+    the tags do not say. `sat-parity` has two, and its directories sort
+    the older one last.
+
+    >>> I = collections.namedtuple("I", "tag")
+    >>> newest([I("sat-parity-v2"), I("sat-parity-v1")]).tag
+    'sat-parity-v2'
+    >>> newest([I("image-v1"), I("golden-v2")]).tag
+    'golden-v2'
+    >>> newest([I("a"), I("b")]).tag
+    'b'
+    """
+    def version(numbered):
+        found = re.search(r"-v(\d+)$", numbered[1].tag or "")
+        return (int(found.group(1)) if found else 0, numbered[0])
+    return max(enumerate(images), key=version)[1]
+
+
 def table(root):
     images = images_of(root)
     folder = os.path.join(root, "manifests")
@@ -60,7 +81,7 @@ def table(root):
         if pool not in images:
             skipped.append(stem)
             continue
-        image = images[pool][-1]       # of a pool's images, the newest
+        image = newest(images[pool])
         total += 1
         tops, case = redundancy.assess(m, image.layout, image.member)
         cases[(cls, case)] += 1

@@ -1,5 +1,5 @@
 id = "control-sat-parity"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "Nothing damaged and nothing told, on the satellite of a raidz3 beside a dRAID of double parity whose distributed spare is at work: every volume, every file of every filesystem and snapshot, the history"
 classes = ["control"]
 

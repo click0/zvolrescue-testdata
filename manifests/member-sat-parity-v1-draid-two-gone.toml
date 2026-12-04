@@ -1,0 +1,22 @@
+id = "member-sat-parity-v1-draid-two-gone"
+image = "sat-parity-v1"
+description = "Two whole children of the dRAID absent, one of them the disk being replaced: a data column and a parity column of every older group"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-5"
+pattern = "missing"
+
+[expect]
+# Two of a draid2's children: at its parity. The slot whose disk is
+# stale adds no loss — that child held no column — so a group has lost
+# a column to each absent child and no third. What the last round
+# wrote has its column of slot 5 on the new disk, and has lost one.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

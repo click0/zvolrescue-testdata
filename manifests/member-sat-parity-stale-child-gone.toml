@@ -1,5 +1,5 @@
 id = "member-sat-parity-stale-child-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The dRAID child that was taken offline absent: its slot has only the distributed spare, whose slices are on the other children"
 classes = ["member"]
 

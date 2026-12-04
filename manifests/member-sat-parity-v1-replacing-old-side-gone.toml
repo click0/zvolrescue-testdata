@@ -1,0 +1,15 @@
+id = "member-sat-parity-v1-replacing-old-side-gone"
+image = "sat-parity-v1"
+description = "The dRAID child being replaced absent: slot 5 has only the new disk, which holds what the last round wrote and nothing older"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-5"
+pattern = "missing"
+
+[expect]
+# One column of every older group: within a draid2's parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

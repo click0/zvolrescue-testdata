@@ -1,0 +1,391 @@
+------------------------------------
+LABEL 0 
+------------------------------------
+    version: 5000
+    name: 'sat-parity'
+    state: 0
+    txg: 4
+    pool_guid: 3967193861560243924
+    errata: 0
+    min_alloc: 4096
+    max_alloc: 8192
+    hostid: 786426563
+    hostname: 'runnervm5g69j'
+    top_guid: 7411913570845706487
+    guid: 18247498812032782192
+    vdev_children: 2
+    vdev_tree:
+        type: 'draid'
+        id: 1
+        guid: 7411913570845706487
+        nparity: 2
+        draid_ndata: 2
+        draid_nspares: 1
+        draid_ngroups: 3
+        metaslab_array: 256
+        metaslab_shift: 27
+        ashift: 12
+        asize: 1275068416
+        min_alloc: 8192
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 9915233145111848650
+            path: '/var/tmp/sat/members/draid2-0.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 16473485274746110817
+            path: '/var/tmp/sat/members/draid2-1.img'
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 18247498812032782192
+            path: '/var/tmp/sat/members/draid2-2.img'
+            create_txg: 4
+        children[3]:
+            type: 'file'
+            id: 3
+            guid: 547041486248012779
+            path: '/var/tmp/sat/members/draid2-3.img'
+            create_txg: 4
+        children[4]:
+            type: 'file'
+            id: 4
+            guid: 18068229658724311449
+            path: '/var/tmp/sat/members/draid2-4.img'
+            create_txg: 4
+        children[5]:
+            type: 'file'
+            id: 5
+            guid: 15129019308363151047
+            path: '/var/tmp/sat/members/draid2-5.img'
+            create_txg: 4
+        children[6]:
+            type: 'file'
+            id: 6
+            guid: 13662758305523352631
+            path: '/var/tmp/sat/members/draid2-6.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+        org.openzfs:draid
+        com.klarasystems:vdev_zaps_v2
+    labels = 0 1 2 3 
+    Uberblock[0]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 32
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:30a0000:4000> DVA[1]=<0:274c000:4000> DVA[2]=<1:8224000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=32L/32P fill=90 cksum=00000001b9c4a1d4:000006a581d9c008:000cd04175b54033:107c68a84f21dafd
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[1]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 65
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3570000:4000> DVA[1]=<0:29c8000:4000> DVA[2]=<1:8380000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=65L/65P fill=89 cksum=00000002915e76af:000009de4f768369:0012fb8def67dd87:185e741007ad7d77
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[3]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 35
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3164000:4000> DVA[1]=<0:2790000:4000> DVA[2]=<1:824c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=35L/35P fill=90 cksum=00000002ee941912:00000b429cb4978d:0015a541d86678e6:1bc4e01c4b6d1690
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[4]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 68
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:35fc000:4000> DVA[1]=<0:2a54000:4000> DVA[2]=<1:840c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=68L/68P fill=99 cksum=0000000248429e1f:000008c7de9ebb69:0010e8cb08351fd5:15bb4b03e32f800e
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[5]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 69
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:362c000:4000> DVA[1]=<0:2a84000:4000> DVA[2]=<1:843c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=69L/69P fill=99 cksum=00000002b8d2797e:00000a7695f09d47:001421b3de32e669:19d99ed5f5e29472
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[6]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 6
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:d0000:4000> DVA[1]=<0:d4000:4000> DVA[2]=<1:8098000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=6L/6P fill=63 cksum=0000000277cd1eb7:0000097ac5ceb413:001239a5f139db40:17626d4a4d00b4b2
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[7]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 39
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3200000:4000> DVA[1]=<0:27d4000:4000> DVA[2]=<1:8274000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=39L/39P fill=90 cksum=00000002bb9ab8b7:00000a7e22bd4bba:00142a37f50f6d17:19dce3d15381bdc7
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[8]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 8
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:13c000:4000> DVA[1]=<0:140000:4000> DVA[2]=<1:80e4000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=8L/8P fill=64 cksum=000000028dd501a7:000009d253c88013:0012e79545fab582:1848beecc1696eaa
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[10]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 10
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:1a0000:4000> DVA[1]=<0:1a4000:4000> DVA[2]=<1:8118000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=10L/10P fill=71 cksum=00000002ef77fe37:00000b44a4b6408c:0015a68416a9d332:1bc31fa1f78f55f8
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[11]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 43
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3250000:4000> DVA[1]=<0:2820000:4000> DVA[2]=<1:8298000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=43L/43P fill=91 cksum=00000003f06a29ca:00000f1f4bd44868:001d0ec2726497e9:2543281ada1b8037
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[12]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 12
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:23c000:4000> DVA[1]=<0:240000:4000> DVA[2]=<1:816c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=12L/12P fill=77 cksum=00000002d4c67d2c:00000ae013327c31:0014e8e8771964e9:1ad49a9bcc84d1f1
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[13]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 13
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:284000:4000> DVA[1]=<0:288000:4000> DVA[2]=<1:8198000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=13L/13P fill=82 cksum=000000025cd055ec:00000915860c9e51:00117b9ad54a6558:16747b354dc34f5d
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[14]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 46
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3310000:4000> DVA[1]=<0:2860000:4000> DVA[2]=<1:82bc000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=46L/46P fill=90 cksum=0000000226855653:00000845435b7e21:000febc50bb0ffa2:1474349dcf9cc71b
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[15]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 15
+	guid_sum = 17989791799387376458
+	timestamp = 1796328216 UTC = Thu Dec  3 20:03:36 2026
+	bp = DVA[0]=<1:310000:4000> DVA[1]=<0:314000:4000> DVA[2]=<1:81f4000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=15L/15P fill=88 cksum=00000003b0286516:00000e237b2320c9:001b211c0e6694cb:22bdae1c3f8213fb
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[16]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 16
+	guid_sum = 17989791799387376458
+	timestamp = 1796328217 UTC = Thu Dec  3 20:03:37 2026
+	bp = DVA[0]=<1:237c000:4000> DVA[1]=<0:384000:4000> DVA[2]=<1:8208000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=16L/16P fill=90 cksum=00000002032e6f18:000007be5203a4b1:000ee9de84a6eb2c:132b460500a5db8f
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[17]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 17
+	guid_sum = 17989791799387376458
+	timestamp = 1796328217 UTC = Thu Dec  3 20:03:37 2026
+	bp = DVA[0]=<0:226c000:4000> DVA[1]=<1:2e70000:4000> DVA[2]=<0:8028000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=17L/17P fill=89 cksum=000000035a5588e5:00000ce01778a596:0018bf5a710fb6ac:1fbe9ca1a60cd11e
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[18]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 50
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3398000:4000> DVA[1]=<0:28ac000:4000> DVA[2]=<1:82ec000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=50L/50P fill=90 cksum=000000028489de4f:000009ab53ead44d:0012964b07eb5ae8:17d865d9a8fc6101
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[19]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 19
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<0:2498000:4000> DVA[1]=<1:2f2c000:4000> DVA[2]=<0:8078000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=19L/19P fill=90 cksum=00000003484afa7d:00000c99f8dfe89b:001836fa2fb94957:1f0da3d9c2cff21c
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[20]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 20
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<0:250c000:4000> DVA[1]=<1:2f84000:4000> DVA[2]=<0:809c000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=20L/20P fill=90 cksum=0000000445bb9d27:00001061fc978878:001f718bb14d3ba6:28469214aa8dc72e
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[22]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 54
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:33ec000:4000> DVA[1]=<0:28fc000:4000> DVA[2]=<1:8314000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=54L/54P fill=90 cksum=00000003d8918475:00000ec384cc83f0:001c5dfc3ae46796:245ff4da5abb983b
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[24]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 24
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:2fc4000:4000> DVA[1]=<0:26bc000:4000> DVA[2]=<1:81d8000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=24L/24P fill=91 cksum=00000003e35c756f:00000eeb73087912:001ca7d60188bdb2:24bafc11c6a1b115
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[25]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 57
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:34e0000:4000> DVA[1]=<0:293c000:4000> DVA[2]=<1:8338000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=57L/57P fill=90 cksum=000000039a759251:00000dd721fdeadd:001a9bb02fa4a8fb:2223857dfd75f961
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[28]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 28
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3050000:4000> DVA[1]=<0:2700000:4000> DVA[2]=<1:8200000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=28L/28P fill=90 cksum=0000000194a1208f:00000616aea151e5:000bbd56c4a4a105:0f1b43205d47ae26
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 
+    Uberblock[29]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 61
+	guid_sum = 17989791799387376458
+	timestamp = 1796328218 UTC = Thu Dec  3 20:03:38 2026
+	bp = DVA[0]=<1:3524000:4000> DVA[1]=<0:2980000:4000> DVA[2]=<1:8360000:4000> [L0 DMU objset] fletcher4 uncompressed unencrypted LE contiguous unique triple size=1000L/1000P birth=61L/61P fill=91 cksum=00000002e699d9dd:00000b243fe0cd17:00156b691327e2a4:1b7b5161bfabb839
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+        labels = 0 1 2 3 

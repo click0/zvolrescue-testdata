@@ -1,5 +1,5 @@
 id = "member-sat-parity-stale-child-and-spare-slices-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The dRAID's stale disk absent, and with it a child the rebuild wrote the spare's slices on: where that child held a row's slice, the slot's column is nowhere"
 classes = ["member"]
 

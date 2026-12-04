@@ -1,0 +1,16 @@
+id = "control-sat-parity-v1"
+image = "sat-parity-v1"
+description = "Nothing damaged and nothing told, on the first build of the satellite of a raidz3 beside a dRAID of double parity: its distributed spare in use for a child that held nothing, another child being replaced"
+classes = ["control"]
+
+[expect]
+# The dRAID child that was taken offline had no column of any block,
+# and the rebuild had nothing of its to put on the distributed spare:
+# the slot is in the pool's tree, a stale disk beside a spare that is
+# no device, and no block is read through it. The child being replaced
+# is whole, the new disk beside it holding the last round. No parity
+# needed for any block.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

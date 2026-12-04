@@ -1,5 +1,5 @@
 id = "member-sat-parity-both-slots-old-side-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The stale disk and the disk being replaced both absent: one slot has only the distributed spare, the other only the new disk, which holds the last round and nothing older"
 classes = ["member"]
 

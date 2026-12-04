@@ -1,0 +1,117 @@
+------------------------------------
+LABEL 0 
+------------------------------------
+    version: 5000
+    name: 'sat-parity'
+    state: 1
+    txg: 282
+    pool_guid: 3967193861560243924
+    errata: 0
+    min_alloc: 512
+    max_alloc: 8192
+    hostid: 786426563
+    hostname: 'runnervm5g69j'
+    top_guid: 7411913570845706487
+    guid: 18068229658724311449
+    vdev_children: 2
+    vdev_tree:
+        type: 'draid'
+        id: 1
+        guid: 7411913570845706487
+        nparity: 2
+        draid_ndata: 2
+        draid_nspares: 1
+        draid_ngroups: 3
+        metaslab_array: 256
+        metaslab_shift: 27
+        ashift: 12
+        asize: 1275068416
+        min_alloc: 8192
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 9915233145111848650
+            path: '/var/tmp/sat/members/draid2-0.img'
+            DTL: 404
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 16473485274746110817
+            path: '/var/tmp/sat/members/draid2-1.img'
+            DTL: 403
+            create_txg: 4
+        children[2]:
+            type: 'spare'
+            id: 2
+            guid: 3152984970194476716
+            whole_disk: 0
+            create_txg: 4
+            children[0]:
+                type: 'file'
+                id: 0
+                guid: 18247498812032782192
+                path: '/var/tmp/sat/members/draid2-2.img'
+                DTL: 402
+                create_txg: 4
+                offline: 1
+            children[1]:
+                type: 'dspare'
+                id: 1
+                guid: 61000318467633307
+                path: 'draid2-1-0'
+                top_guid: 7411913570845706487
+                spareid: 0
+                is_spare: 1
+                DTL: 78
+                create_txg: 4
+        children[3]:
+            type: 'file'
+            id: 3
+            guid: 547041486248012779
+            path: '/var/tmp/sat/members/draid2-3.img'
+            DTL: 401
+            create_txg: 4
+        children[4]:
+            type: 'file'
+            id: 4
+            guid: 18068229658724311449
+            path: '/var/tmp/sat/members/draid2-4.img'
+            DTL: 400
+            create_txg: 4
+        children[5]:
+            type: 'replacing'
+            id: 5
+            guid: 4706410923294436947
+            whole_disk: 0
+            create_txg: 4
+            children[0]:
+                type: 'file'
+                id: 0
+                guid: 15129019308363151047
+                path: '/var/tmp/sat/members/draid2-5.img'
+                DTL: 399
+                create_txg: 4
+            children[1]:
+                type: 'file'
+                id: 1
+                guid: 3704273398133432101
+                path: '/var/tmp/sat/members/new-0.img'
+                DTL: 318
+                create_txg: 4
+                resilver_txg: 184
+        children[6]:
+            type: 'file'
+            id: 6
+            guid: 13662758305523352631
+            path: '/var/tmp/sat/members/draid2-6.img'
+            DTL: 398
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+        org.openzfs:draid
+        com.klarasystems:vdev_zaps_v2
+    labels = 0 1 2 3 

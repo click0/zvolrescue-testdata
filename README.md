@@ -85,9 +85,18 @@ lacks: a raidz3 of five disks beside a dRAID of double parity
 (`draid2:2d:7c:1s`) whose distributed spare is at work — a child taken
 offline and rebuilt onto the spare's slices, which lie on the other
 children — and on which another child is being replaced — 96 MB, 16
-manifests, 16 passed. It is `sat-parity-v2`: `sat-parity-v1`,
-published a day before it, was withdrawn (2026-12-04), the child it
-took offline having held no block of the pool. And two pools an older OpenZFS itself made,
+manifests, 16 passed. That is `sat-parity-v2`, the second build.
+`sat-parity-v1`, published a day before it, stays published as what
+it is: the same two vdevs, and a child taken offline that held no
+block of the pool, so that its distributed spare is in the pool's
+tree and nothing is read through it. Its dRAID blocks lie in two
+groups of four, on five of the seven children, and the child being
+replaced holds a parity column of each. It has its own oracle,
+`oracle/sat-parity-v1/` (the release's notes say `oracle/sat-parity/`,
+which has been v2's since v2 was built), its report in
+`reports/sat-parity-v1/`, and 12 manifests: the four of the raidz3,
+which name the pool and run on either build, and eight that name it —
+88 MB. And two pools an older OpenZFS itself made,
 where `sat-compat20`, `sat-nofeatures` and `sat-v28` are the newest
 told to hold back: `sat-freebsd14`, the raidz1 on GPT partitions that
 `sat-freebsd` is, made by the OpenZFS 2.2.9 of FreeBSD 14.5's base —

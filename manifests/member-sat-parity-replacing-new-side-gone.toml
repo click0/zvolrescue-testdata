@@ -1,5 +1,5 @@
 id = "member-sat-parity-replacing-new-side-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The new disk of the unfinished replacing absent: slot 1 has only the disk being replaced, which is whole"
 classes = ["member"]
 

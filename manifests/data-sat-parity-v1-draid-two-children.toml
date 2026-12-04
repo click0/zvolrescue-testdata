@@ -1,0 +1,23 @@
+id = "data-sat-parity-v1-draid-two-children"
+image = "sat-parity-v1"
+description = "The written space of two dRAID children overwritten with garbage at once, both holding columns of its blocks: two columns of a group that read and are not the block's"
+classes = ["data"]
+
+[[damage]]
+member = "t1-draid2-4"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-draid2-6"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two children of a draid2: at its parity, by the arithmetic of
+# `member-sat-parity-v1-draid-two-gone` — here the columns read and are
+# not the block's, and the checksum has to say which.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

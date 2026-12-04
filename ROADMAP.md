@@ -293,40 +293,55 @@ case rather than answering wrongly.
   raidz2's parity, every one. Published as `sat-gang-v1`, 290 MB, and
   judged with the others.
 * *Done* (2026-12-03), and not on the plan: **the parities the golden
-  pool lacks**, `sat-parity`. [`COVERAGE.md`](COVERAGE.md) had no
-  column for a raidz3 or a dRAID of double parity, and the golden
-  pool's draid1 has a distributed spare nothing was ever rebuilt onto.
-  A raidz3 of five disks beside `draid2:2d:7c:1s`; on the dRAID a child
-  taken offline, written past, and rebuilt onto the spare, and another
-  being replaced when the pool is exported. 10 manifests, stated from
-  the two parities. What the first build found was in the matrix, not
-  the reader: its judging of `scan` counted a dRAID's members against
-  its children, which a slot under replacement and a spare in use make
+  pool lacks**, `sat-parity`. [`COVERAGE.md`](COVERAGE.md) had no column
+  for a raidz3 or a dRAID of double parity, and the golden pool's draid1
+  has a distributed spare nothing was ever rebuilt onto. A raidz3 of
+  five disks beside `draid2:2d:7c:1s`; on the dRAID a child taken
+  offline, written past, and rebuilt onto the spare, and another being
+  replaced when the pool is exported. 10 manifests, stated from the two
+  parities. What the first build found was in the matrix, not the
+  reader: its judging of `scan` counted a dRAID's members against its
+  children, which a slot under replacement and a spare in use make
   unequal, and the reader's trace called the spare a missing member.
-  What it found in the manifests: three children of a draid2 gone is
-  not past it under every map — where one of them holds the row's
-  spare slice, or each pair of the row's columns has lost one, no group
-  has lost three — so that case expects either, and five gone is the
-  one that is past it always. And what was found in the image, after
-  it was published: `sat-parity-v1` took offline a child that held no
-  block of the pool (a dRAID lays a group out over 64 MiB on four of
-  its children, and the pool fills little more than one group; that
-  member's file held 596 KiB to another's 26 MB), so its spare stood
-  in for a disk nothing was read from. `sat-parity-v2` fails two
-  children the pool's data columns are on, its builder looking at the
-  members' files first; 10 passed, and its trace has the reads through
-  the spare's slices that v1's had none of. 96 MB. v1 was withdrawn the
-  next day (2026-12-04) — its report is out of this repository, nothing
-  pins it — and v2 given six more manifests, for what the two slots and
-  the spare's slices can lose: the new disk of the unfinished replacing
-  absent, the old disks of both slots absent, the stale disk
-  overwritten, the stale disk absent with a child the spare's slices
-  are on, that child overwritten, and on the raidz3 two members absent
-  beside one overwritten. 16 passed, and each of the six was run with
-  its trace read: 412 blocks of one volume that did not verify on the
-  overwritten stale disk and did on the spare, 412 rebuilt from parity
-  where the slot's column was nowhere, 16 where both its sides read
-  and neither was the block's.
+  What it found in the manifests: three children of a draid2 gone is not
+  past it under every map — where one of them holds the row's spare
+  slice, or each pair of the row's columns has lost one, no group has
+  lost three — so that case expects either, and five gone is the one
+  that is past it always. And what was found in the image, after it was
+  published: `sat-parity-v1` took offline a child that held no block of
+  the pool (a dRAID lays a group out over 64 MiB on four of its
+  children, and the pool fills little more than one group; that member's
+  file held 596 KiB to another's 26 MB), so its spare stood in for a
+  disk nothing was read from. `sat-parity-v2` fails two children the
+  pool's data columns are on, its builder looking at the members' files
+  first; 10 passed, and its trace has the reads through the spare's
+  slices that v1's had none of. 96 MB. The next day (2026-12-04) v2 was
+  given six more manifests, for what the two slots and the spare's
+  slices can lose: the new disk of the unfinished replacing absent, the
+  old disks of both slots absent, the stale disk overwritten, the stale
+  disk absent with a child the spare's slices are on, that child
+  overwritten, and on the raidz3 two members absent beside one
+  overwritten. 16 passed, and each of the six was run with its trace
+  read: 412 blocks of one volume that did not verify on the overwritten
+  stale disk and did on the spare, 412 rebuilt from parity where the
+  slot's column was nowhere, 16 where both its sides read and neither
+  was the block's. v1 was to be withdrawn that day, and was put right
+  instead. It stays published, as an image of what it holds: its oracle
+  is back as `oracle/sat-parity-v1/` (`oracle/sat-parity/` is v2's) and
+  its report as `reports/sat-parity-v1/`; the four manifests of the
+  raidz3 name the pool and run on both builds, v2's twelve name
+  `sat-parity-v2`, and eight name `sat-parity-v1` — a control, the stale
+  child absent, each side of the unfinished replacing, two children
+  absent, two overwritten, three absent and five. They were written with
+  its trace read, which is what its publishing lacked: every dRAID block
+  of v1 is in one of two groups, children 0, 1, 5, 6 and 1, 4, 5, 6;
+  children 2 (the one taken offline) and 3 hold no column, and no read
+  goes through the spare; the child being replaced holds a parity column
+  of every group, so that with it and a child of data columns absent 429
+  block reads are rebuilt from parity, 17 with the column the new disk
+  has (the last round's) and 412 past it. A case that overwrites the
+  stale disk's written space has nothing to overwrite, and is not among
+  them.
 * *Done* (2026-12-03), and not on the plan: **pools an older OpenZFS
   itself made**, `sat-freebsd14` and `sat-debian12`. The pools of the
   older feature sets (stage 3) were made by OpenZFS 2.4 told to hold

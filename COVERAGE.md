@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-161 manifests.
+169 manifests.
 
 ## Top-level vdevs, by class and position
 
@@ -33,14 +33,14 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | partition | ? | — | — | — | — | — | — | — | 3 | — |
 | data | none | — | — | — | — | — | — | — | — | — |
 | data | within | — | 2 | — | — | — | — | — | 8 | — |
-| data | at | 1 | — | — | 5 | — | — | 5 | 4 | 1 |
+| data | at | 1 | 1 | — | 5 | — | — | 5 | 4 | 1 |
 | data | past | 1 | — | — | 1 | — | — | 1 | 1 | 1 |
 | data | ? | — | 1 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
-| member | within | — | 1 | — | — | — | — | — | 2 | — |
+| member | within | — | 2 | — | — | — | — | — | 2 | — |
 | member | at | — | 1 | — | 8 | — | 1 | 6 | 4 | 1 |
-| member | past | — | — | 2 | 1 | 1 | 1 | — | 1 | — |
-| member | ? | — | 6 | — | — | — | — | — | 2 | — |
+| member | past | — | 1 | 2 | 1 | 1 | 1 | — | 1 | — |
+| member | ? | — | 10 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
 | older-self | within | — | — | — | — | — | — | — | — | — |
 | older-self | at | — | — | — | — | — | — | — | — | — |
@@ -68,8 +68,8 @@ the pool at all).
 | labels | 17 | — | — | — | — | 2 |
 | partition | 3 | — | — | — | 3 | 3 |
 | metadata | 2 | — | — | — | 10 | 0 |
-| data | — | 10 | 15 | 5 | 11 | 30 |
-| member | 3 | 2 | 19 | 3 | 8 | 27 |
+| data | — | 10 | 16 | 5 | 11 | 31 |
+| member | 3 | 3 | 19 | 4 | 12 | 29 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 7 | 1 | 8 | 8 |
-| control | 20 | — | — | — | — | 0 |
+| control | 21 | — | — | — | — | 0 |

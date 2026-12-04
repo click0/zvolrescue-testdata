@@ -1,0 +1,16 @@
+id = "member-sat-parity-v1-stale-child-gone"
+image = "sat-parity-v1"
+description = "The dRAID child that was taken offline absent, in the build where it held nothing: its slot has only the distributed spare"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-2"
+pattern = "missing"
+
+[expect]
+# One child of a draid2: within its parity whatever the disk held, and
+# this one held no column of any block. Nothing is lost with it.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

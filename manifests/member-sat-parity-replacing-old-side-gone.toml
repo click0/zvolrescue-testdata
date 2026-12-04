@@ -1,5 +1,5 @@
 id = "member-sat-parity-replacing-old-side-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The dRAID child being replaced absent: slot 1 has only the new disk, which holds what the last round wrote and nothing older"
 classes = ["member"]
 

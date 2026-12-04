@@ -1,0 +1,33 @@
+id = "member-sat-parity-v1-draid-five-gone"
+image = "sat-parity-v1"
+description = "Five of the dRAID's seven children absent, every one that held a column of its blocks: the stale disk and one more left, which held none, and the new disk of the unfinished replacing"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-4"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-5"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-6"
+pattern = "missing"
+
+[expect]
+# Two whole children left. A group of four is whole enough only with
+# two of its four present: of the three groups a row's columns make, at
+# least one has not both of them, under every map. The new disk of the
+# slot being replaced holds the last round alone, one column of a
+# group at the most. Every volume has blocks in groups that are lost.
+outcome = "refused"
+volumes = "all"

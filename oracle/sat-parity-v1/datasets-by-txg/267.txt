@@ -1,0 +1,47 @@
+Dataset mos [META], ID 0, cr_txg 4, 1.47M, 162 objects
+Dataset sat-parity/fs@s1 [ZPL], ID 296, cr_txg 122, 1.33M, 57 objects
+Dataset sat-parity/fs@s2 [ZPL], ID 90, cr_txg 180, 1.35M, 61 objects
+Dataset sat-parity/fs@s0 [ZPL], ID 161, cr_txg 68, 1.29M, 53 objects
+Dataset sat-parity/fs@s3 [ZPL], ID 119, cr_txg 255, 1.38M, 65 objects
+Dataset sat-parity/fs [ZPL], ID 149, cr_txg 15, 1.38M, 65 objects
+Dataset sat-parity/vm/disk-16k@s1 [ZVOL], ID 300, cr_txg 122, 18.0M, 2 objects
+Dataset sat-parity/vm/disk-16k@s2 [ZVOL], ID 94, cr_txg 180, 18.0M, 2 objects
+Dataset sat-parity/vm/disk-16k@s0 [ZVOL], ID 165, cr_txg 68, 18.1M, 2 objects
+Dataset sat-parity/vm/disk-16k@s3 [ZVOL], ID 125, cr_txg 255, 18.0M, 2 objects
+Dataset sat-parity/vm/disk-16k [ZVOL], ID 389, cr_txg 13, 18.0M, 2 objects
+Dataset sat-parity/vm/disk-8k@s3 [ZVOL], ID 512, cr_txg 255, 15.9M, 2 objects
+Dataset sat-parity/vm/disk-8k@s0 [ZVOL], ID 167, cr_txg 68, 16.2M, 2 objects
+Dataset sat-parity/vm/disk-8k@s2 [ZVOL], ID 96, cr_txg 180, 16.0M, 2 objects
+Dataset sat-parity/vm/disk-8k@s1 [ZVOL], ID 302, cr_txg 122, 16.1M, 2 objects
+Dataset sat-parity/vm/disk-8k [ZVOL], ID 278, cr_txg 11, 15.9M, 2 objects
+Dataset sat-parity/vm@s2 [ZPL], ID 92, cr_txg 180, 172K, 6 objects
+Dataset sat-parity/vm@s1 [ZPL], ID 298, cr_txg 122, 172K, 6 objects
+Dataset sat-parity/vm@s3 [ZPL], ID 122, cr_txg 255, 172K, 6 objects
+Dataset sat-parity/vm@s0 [ZPL], ID 163, cr_txg 68, 172K, 6 objects
+Dataset sat-parity/vm [ZPL], ID 270, cr_txg 10, 172K, 6 objects
+Dataset sat-parity@s0 [ZPL], ID 159, cr_txg 68, 187K, 8 objects
+Dataset sat-parity@s3 [ZPL], ID 116, cr_txg 255, 187K, 8 objects
+Dataset sat-parity@s1 [ZPL], ID 294, cr_txg 122, 187K, 8 objects
+Dataset sat-parity@s2 [ZPL], ID 88, cr_txg 180, 187K, 8 objects
+Dataset sat-parity [ZPL], ID 54, cr_txg 1, 187K, 8 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 15 is correct
+Verified encryption feature refcount of 0 is correct
+Verified project_quota feature refcount of 15 is correct
+Verified redaction_bookmarks feature refcount of 0 is correct
+Verified redacted_datasets feature refcount of 0 is correct
+Verified bookmark_written feature refcount of 0 is correct
+Verified livelist feature refcount of 0 is correct
+Verified zstd_compress feature refcount of 0 is correct
+Verified zilsaxattr feature refcount of 0 is correct
+Verified blake3 feature refcount of 0 is correct
+Verified redaction_list_spill feature refcount of 0 is correct
+Verified longname feature refcount of 0 is correct
+Verified large_microzap feature refcount of 0 is correct
+Verified physical_rewrite feature refcount of 0 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

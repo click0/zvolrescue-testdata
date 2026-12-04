@@ -1,5 +1,5 @@
 id = "data-sat-parity-draid-two-children"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The written space of two dRAID children overwritten with garbage at once, one of them the disk being replaced: a data column and a parity column that read and are not the block's"
 classes = ["data"]
 

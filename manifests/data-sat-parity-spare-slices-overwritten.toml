@@ -1,5 +1,5 @@
 id = "data-sat-parity-spare-slices-overwritten"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The written space of a dRAID child the rebuild wrote the spare's slices on overwritten with garbage: the slot's column reads there and is not the block's, and the stale disk beside it is no better for what was written since"
 classes = ["data"]
 

@@ -1,5 +1,5 @@
 id = "member-sat-parity-draid-five-gone"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "Five of the dRAID's seven children absent, the stale one and the one being replaced among them: two whole children left, and the new disk of the unfinished replacing"
 classes = ["member"]
 

@@ -1,0 +1,71 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1020-azure x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-parity
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-parity
+ state: DEGRADED
+status: One or more devices is currently being resilvered.  The pool will
+	continue to function, possibly in a degraded state.
+action: Wait for the resilver to complete.
+  scan: resilver in progress since Thu Dec  3 20:03:47 2026
+	0B / 93.8M scanned, 0B / 93.8M issued
+	0B resilvered, 0.00% done, no estimated completion time
+config:
+
+	NAME                                     STATE     READ WRITE CKSUM
+	sat-parity                               DEGRADED     0     0     0
+	  raidz3-0                               ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz3-0.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz3-1.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz3-2.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz3-3.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz3-4.img    ONLINE       0     0     0
+	  draid2:2d:7c:1s-1                      DEGRADED     0     0     0
+	    /var/tmp/sat/members/draid2-0.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-1.img    ONLINE       0     0     0
+	    spare-2                              DEGRADED     0     0     0
+	      /var/tmp/sat/members/draid2-2.img  OFFLINE      0     0     0
+	      draid2-1-0                         ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-3.img    ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-4.img    ONLINE       0     0     0
+	    replacing-5                          ONLINE       0     0     0
+	      /var/tmp/sat/members/draid2-5.img  ONLINE       0     0     0
+	      /var/tmp/sat/members/new-0.img     ONLINE       0     0     0
+	    /var/tmp/sat/members/draid2-6.img    ONLINE       0     0     0
+	spares
+	  draid2-1-0                             INUSE     currently in use
+
+errors: No known data errors
+
+NAME                       MOUNTED  MOUNTPOINT                           USED  REFER
+sat-parity                 no       /var/tmp/sat/altroot/sat-parity     45.4M   187K
+sat-parity@s0              -        -                                      0B   187K
+sat-parity@s1              -        -                                      0B   187K
+sat-parity@s2              -        -                                      0B   187K
+sat-parity@s3              -        -                                      0B   187K
+sat-parity/fs              no       /var/tmp/sat/altroot/sat-parity/fs  1.84M  1.38M
+sat-parity/fs@s0           -        -                                    158K  1.29M
+sat-parity/fs@s1           -        -                                    144K  1.33M
+sat-parity/fs@s2           -        -                                    144K  1.35M
+sat-parity/fs@s3           -        -                                      0B  1.38M
+sat-parity/vm              no       /var/tmp/sat/altroot/sat-parity/vm  41.9M   172K
+sat-parity/vm@s0           -        -                                      0B   172K
+sat-parity/vm@s1           -        -                                      0B   172K
+sat-parity/vm@s2           -        -                                      0B   172K
+sat-parity/vm@s3           -        -                                      0B   172K
+sat-parity/vm/disk-16k     -        -                                   22.0M  18.0M
+sat-parity/vm/disk-16k@s0  -        -                                   1.39M  18.1M
+sat-parity/vm/disk-16k@s1  -        -                                    200K  18.0M
+sat-parity/vm/disk-16k@s2  -        -                                    200K  18.0M
+sat-parity/vm/disk-16k@s3  -        -                                      0B  18.0M
+sat-parity/vm/disk-8k      -        -                                   19.8M  15.9M
+sat-parity/vm/disk-8k@s0   -        -                                   1.29M  16.2M
+sat-parity/vm/disk-8k@s1   -        -                                    299K  16.1M
+sat-parity/vm/disk-8k@s2   -        -                                    299K  16.0M
+sat-parity/vm/disk-8k@s3   -        -                                      0B  15.9M
+members: unchanged after the export (their sums against members.sha256)

@@ -2,12 +2,14 @@
 
 The recorded truth for the golden image, captured at build time on the
 kernel that built it, before the pool was exported. Nothing here is ever
-regenerated from the tool under test. One directory per pool:
-`golden/` is the kernel-built image `image-v1` (one pool), with the
-sums of its release files in `golden/SHA256SUMS-release.txt`; `mirror/`,
-`raidz2/` and `draid1/` are the three pools of the interim
-`image-v0-ztest`, which has no release — its builder makes a different
-pool each time.
+regenerated from the tool under test. One directory per pool: `golden/`
+is the kernel-built image `image-v1` (one pool), with the sums of its
+release files in `golden/SHA256SUMS-release.txt`; `mirror/`, `raidz2/`
+and `draid1/` are the three pools of the interim `image-v0-ztest`, which
+has no release — its builder makes a different pool each time. A pool
+built twice with both builds published has a directory for each:
+`sat-parity/` is `sat-parity-v2`, and `sat-parity-v1/` the first build,
+whose release notes were written when `sat-parity/` was its own.
 
 | File | Content |
 |---|---|

@@ -1,5 +1,5 @@
 id = "data-sat-parity-stale-child-overwritten"
-image = "sat-parity"
+image = "sat-parity-v2"
 description = "The written space of the dRAID's stale disk overwritten with garbage: what it still held right, of the blocks older than its going offline, is wrong now too"
 classes = ["data"]
 
