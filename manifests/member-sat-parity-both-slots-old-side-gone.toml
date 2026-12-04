@@ -1,0 +1,21 @@
+id = "member-sat-parity-both-slots-old-side-gone"
+image = "sat-parity"
+description = "The stale disk and the disk being replaced both absent: one slot has only the distributed spare, the other only the new disk, which holds the last round and nothing older"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-6"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-1"
+pattern = "missing"
+
+[expect]
+# The spare's slices hold every column of the stale disk's slot: no
+# loss there. The other slot has lost its column of every group older
+# than the last round: one column, within a draid2's two.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-155 manifests.
+161 manifests.
 
 ## Top-level vdevs, by class and position
 
@@ -32,15 +32,15 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | partition | past | — | — | — | — | — | — | — | — | — |
 | partition | ? | — | — | — | — | — | — | — | 3 | — |
 | data | none | — | — | — | — | — | — | — | — | — |
-| data | within | — | — | — | — | — | — | — | 8 | — |
+| data | within | — | 2 | — | — | — | — | — | 8 | — |
 | data | at | 1 | — | — | 5 | — | — | 5 | 4 | 1 |
 | data | past | 1 | — | — | 1 | — | — | 1 | 1 | 1 |
 | data | ? | — | 1 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
 | member | within | — | 1 | — | — | — | — | — | 2 | — |
-| member | at | — | — | — | 8 | — | 1 | 6 | 4 | 1 |
+| member | at | — | 1 | — | 8 | — | 1 | 6 | 4 | 1 |
 | member | past | — | — | 2 | 1 | 1 | 1 | — | 1 | — |
-| member | ? | — | 4 | — | — | — | — | — | 2 | — |
+| member | ? | — | 6 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
 | older-self | within | — | — | — | — | — | — | — | — | — |
 | older-self | at | — | — | — | — | — | — | — | — | — |
@@ -48,7 +48,7 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | older-self | ? | 1 | — | — | 2 | — | — | — | 1 | — |
 | combo | none | — | — | — | — | — | — | — | 2 | — |
 | combo | within | — | — | — | — | — | — | — | 12 | — |
-| combo | at | — | — | — | 1 | — | — | — | 5 | — |
+| combo | at | — | — | — | 1 | — | — | — | 5 | 1 |
 | combo | past | 1 | — | — | — | — | — | — | — | — |
 | combo | ? | — | — | — | — | — | — | — | 5 | — |
 
@@ -68,8 +68,8 @@ the pool at all).
 | labels | 17 | — | — | — | — | 2 |
 | partition | 3 | — | — | — | 3 | 3 |
 | metadata | 2 | — | — | — | 10 | 0 |
-| data | — | 8 | 15 | 5 | 11 | 28 |
-| member | 3 | 2 | 18 | 3 | 6 | 26 |
+| data | — | 10 | 15 | 5 | 11 | 30 |
+| member | 3 | 2 | 19 | 3 | 8 | 27 |
 | older-self | — | — | — | — | 4 | 0 |
-| combo | 2 | 8 | 6 | 1 | 8 | 7 |
+| combo | 2 | 8 | 7 | 1 | 8 | 8 |
 | control | 20 | — | — | — | — | 0 |

@@ -1,0 +1,16 @@
+id = "member-sat-parity-replacing-new-side-gone"
+image = "sat-parity"
+description = "The new disk of the unfinished replacing absent: slot 1 has only the disk being replaced, which is whole"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-1.1"
+pattern = "missing"
+
+[expect]
+# The disk being replaced was never taken out: every column of the slot
+# is on it, the last round's too. Nothing is lost with the new one.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

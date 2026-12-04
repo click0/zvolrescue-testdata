@@ -1,0 +1,19 @@
+id = "data-sat-parity-stale-child-overwritten"
+image = "sat-parity"
+description = "The written space of the dRAID's stale disk overwritten with garbage: what it still held right, of the blocks older than its going offline, is wrong now too"
+classes = ["data"]
+
+[[damage]]
+member = "t1-draid2-6"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# The rebuild put every column of this disk on the spare's slices, the
+# old ones with the rest: nothing is lost with it. The disk is there
+# and reads, so a reader has the block's checksum to tell it by which
+# side of the slot to take.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

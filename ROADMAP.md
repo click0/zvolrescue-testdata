@@ -315,8 +315,18 @@ case rather than answering wrongly.
   in for a disk nothing was read from. `sat-parity-v2` fails two
   children the pool's data columns are on, its builder looking at the
   members' files first; 10 passed, and its trace has the reads through
-  the spare's slices that v1's had none of. v1 stays published, judged
-  by nothing. 96 MB.
+  the spare's slices that v1's had none of. 96 MB. v1 was withdrawn the
+  next day (2026-12-04) — its report is out of this repository, nothing
+  pins it — and v2 given six more manifests, for what the two slots and
+  the spare's slices can lose: the new disk of the unfinished replacing
+  absent, the old disks of both slots absent, the stale disk
+  overwritten, the stale disk absent with a child the spare's slices
+  are on, that child overwritten, and on the raidz3 two members absent
+  beside one overwritten. 16 passed, and each of the six was run with
+  its trace read: 412 blocks of one volume that did not verify on the
+  overwritten stale disk and did on the spare, 412 rebuilt from parity
+  where the slot's column was nowhere, 16 where both its sides read
+  and neither was the block's.
 * *Done* (2026-12-03), and not on the plan: **pools an older OpenZFS
   itself made**, `sat-freebsd14` and `sat-debian12`. The pools of the
   older feature sets (stage 3) were made by OpenZFS 2.4 told to hold

@@ -1,0 +1,26 @@
+id = "combo-sat-parity-raidz3-two-gone-one-overwritten"
+image = "sat-parity"
+description = "Two members of the raidz3 absent and the written space of a third overwritten with garbage: two columns that are not there and one that is not the block's, under every block there"
+classes = ["member", "data"]
+
+[[damage]]
+member = "t0-raidz3-0"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-2"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-4"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Three losses of two kinds: at a raidz3's parity. The absent columns
+# are known to be lost; the third has to be found out, with one parity
+# left to find it by.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

@@ -1,0 +1,24 @@
+id = "member-sat-parity-stale-child-and-spare-slices-gone"
+image = "sat-parity"
+description = "The dRAID's stale disk absent, and with it a child the rebuild wrote the spare's slices on: where that child held a row's slice, the slot's column is nowhere"
+classes = ["member"]
+
+[[damage]]
+member = "t1-draid2-6"
+pattern = "missing"
+
+[[damage]]
+member = "t1-draid2-2"
+pattern = "missing"
+
+[expect]
+# A row's spare slice is on a child that holds no other column of that
+# row. Where the absent child held the slice, a group has lost the
+# slot's column and none of that child's own; where it did not, the
+# slot's column is on another child's slice and the group has lost the
+# absent child's column at the most. One column either way: within a
+# draid2's two.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

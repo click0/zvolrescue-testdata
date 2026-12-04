@@ -356,7 +356,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 155 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 161 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -385,13 +385,16 @@ with garbage, which takes the pieces of gang blocks with it; and 6 the
 pool of gang blocks on one raidz2, where both copies of a gang header
 are columns of the same vdev — a control, the written space of one
 member, of two and of three overwritten with garbage, two members
-absent, and one absent beside one overwritten; and 10 the pool of the
+absent, and one absent beside one overwritten; and 16 the pool of the
 parities the golden pool lacks, a raidz3 beside a dRAID of double
 parity whose distributed spare is at work — a control; three members
-of the raidz3 overwritten, four, and three absent; on the dRAID the
-stale child absent, two whole children absent, three (which the
-dRAID's map may or may not let through) and five, two overwritten,
-and the old side of an unfinished replacing absent; and 8 the pools
+of the raidz3 overwritten, four, three absent, and two absent beside
+one overwritten; on the dRAID the stale child absent and the same
+overwritten, two whole children absent, three (which the dRAID's map
+may or may not let through) and five, two overwritten, the old side
+of an unfinished replacing absent, its new side, the old sides of
+both slots, and a child the spare's slices lie on absent with the
+stale one and overwritten; and 8 the pools
 an older OpenZFS itself made, where those of the older feature sets
 were made by the newest told to hold back — 4 on the raidz1 FreeBSD 14
 makes on GPT partitions with the 2.2 of its base, as the pool made on

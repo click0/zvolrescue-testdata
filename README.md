@@ -84,10 +84,10 @@ passed. And `sat-parity` (2026-12-03), the parities the golden pool
 lacks: a raidz3 of five disks beside a dRAID of double parity
 (`draid2:2d:7c:1s`) whose distributed spare is at work — a child taken
 offline and rebuilt onto the spare's slices, which lie on the other
-children — and on which another child is being replaced — 96 MB, 10
-manifests, 10 passed. It is `sat-parity-v2`: `sat-parity-v1` is
-published too and judged by nothing, the child it took offline having
-held no block of the pool. And two pools an older OpenZFS itself made,
+children — and on which another child is being replaced — 96 MB, 16
+manifests, 16 passed. It is `sat-parity-v2`: `sat-parity-v1`,
+published a day before it, was withdrawn (2026-12-04), the child it
+took offline having held no block of the pool. And two pools an older OpenZFS itself made,
 where `sat-compat20`, `sat-nofeatures` and `sat-v28` are the newest
 told to hold back: `sat-freebsd14`, the raidz1 on GPT partitions that
 `sat-freebsd` is, made by the OpenZFS 2.2.9 of FreeBSD 14.5's base —

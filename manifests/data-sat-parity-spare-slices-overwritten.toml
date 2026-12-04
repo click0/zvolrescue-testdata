@@ -1,0 +1,20 @@
+id = "data-sat-parity-spare-slices-overwritten"
+image = "sat-parity"
+description = "The written space of a dRAID child the rebuild wrote the spare's slices on overwritten with garbage: the slot's column reads there and is not the block's, and the stale disk beside it is no better for what was written since"
+classes = ["data"]
+
+[[damage]]
+member = "t1-draid2-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One child of a draid2: within its parity, by the arithmetic of
+# `member-sat-parity-stale-child-and-spare-slices-gone` — one column of
+# a group at the most. Here both sides of the slot read, neither is the
+# block's for what was written after the disk went offline, and the
+# column is rebuilt from parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
