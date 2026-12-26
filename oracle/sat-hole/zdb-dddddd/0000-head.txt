@@ -1,0 +1,1874 @@
+
+Metaslabs:
+	vdev          0	  metaslab shift   24   ms_unflushed_phys object 140
+	metaslabs    15   offset                spacemap          free        
+	---------------   -------------------   ---------------   ------------
+	metaslab      0   offset            0   spacemap    142   free    8.46M
+space map object 142:
+  smp_length = 0x388
+  smp_alloc = 0x78a000
+	    [     0] ALLOC: txg 5 pass 1
+	    [     1] A range: 000000000000-00000000afff size: 0000b000
+	    [     2] A range: 00000000c000-000000021fff size: 00016000
+	    [     3] ALLOC: txg 8 pass 1
+	    [     4] A range: 000000026000-000000026fff size: 00001000
+	    [     5] A range: 00000002a000-00000002afff size: 00001000
+	    [     6] A range: 00000002c000-00000002dfff size: 00002000
+	    [     7] A range: 000000034000-000000046fff size: 00013000
+	    [     8] FREE: txg 8 pass 1
+	    [     9] F range: 000000004000-00000000afff size: 00007000
+	    [    10] F range: 00000000c000-00000000cfff size: 00001000
+	    [    11] F range: 00000000e000-00000000efff size: 00001000
+	    [    12] F range: 000000014000-000000014fff size: 00001000
+	    [    13] F range: 000000016000-000000016fff size: 00001000
+	    [    14] F range: 00000001b000-000000021fff size: 00007000
+	    [    15] ALLOC: txg 12 pass 1
+	    [    16] A range: 00000004a000-00000004afff size: 00001000
+	    [    17] A range: 00000004f000-00000005bfff size: 0000d000
+	    [    18] A range: 00000005e000-00000005efff size: 00001000
+	    [    19] A range: 000000060000-000000062fff size: 00003000
+	    [    20] A range: 000000065000-000000065fff size: 00001000
+	    [    21] A range: 00000006a000-000000073fff size: 0000a000
+	    [    22] A range: 000000075000-000000087fff size: 00013000
+	    [    23] FREE: txg 12 pass 1
+	    [    24] F range: 000000002000-000000003fff size: 00002000
+	    [    25] F range: 000000017000-000000017fff size: 00001000
+	    [    26] F range: 000000019000-00000001afff size: 00002000
+	    [    27] F range: 000000026000-000000026fff size: 00001000
+	    [    28] F range: 00000002a000-00000002afff size: 00001000
+	    [    29] F range: 00000002c000-00000002dfff size: 00002000
+	    [    30] F range: 000000034000-000000046fff size: 00013000
+	    [    31] ALLOC: txg 15 pass 1
+	    [    32] A range: 00000008d000-00000008dfff size: 00001000
+	    [    33] A range: 000000091000-000000098fff size: 00008000
+	    [    34] A range: 00000009a000-00000009afff size: 00001000
+	    [    35] A range: 0000000a2000-0000000acfff size: 0000b000
+	    [    36] FREE: txg 15 pass 1
+	    [    37] F range: 00000004a000-00000004afff size: 00001000
+	    [    38] F range: 00000004f000-00000004ffff size: 00001000
+	    [    39] F range: 000000060000-000000060fff size: 00001000
+	    [    40] F range: 00000006a000-00000006afff size: 00001000
+	    [    41] F range: 000000076000-000000078fff size: 00003000
+	    [    42] F range: 000000080000-000000086fff size: 00007000
+	    [    43] ALLOC: txg 18 pass 1
+	    [    44] A range: 000000019000-000000022fff size: 0000a000
+	    [    45] A range: 0000000ad000-0000000b8fff size: 0000c000
+	    [    46] A range: 0000000ba000-0000000bafff size: 00001000
+	    [    47] A range: 0000000be000-0000000befff size: 00001000
+	    [    48] A range: 0000000c2000-000000298fff size: 001d7000
+	    [    49] A range: 00000029b000-0000002a0fff size: 00006000
+	    [    50] A range: 0000002a6000-0000002a6fff size: 00001000
+	    [    51] A range: 0000002a8000-0000002a8fff size: 00001000
+	    [    52] A range: 0000002b0000-0000002b0fff size: 00001000
+	    [    53] A range: 0000002b6000-0000002b7fff size: 00002000
+	    [    54] A range: 0000002ba000-0000004e8fff size: 0022f000
+	    [    55] FREE: txg 18 pass 1
+	    [    56] F range: 00000005e000-00000005efff size: 00001000
+	    [    57] F range: 00000006d000-000000073fff size: 00007000
+	    [    58] F range: 000000075000-000000075fff size: 00001000
+	    [    59] F range: 000000079000-00000007ffff size: 00007000
+	    [    60] F range: 000000087000-000000087fff size: 00001000
+	    [    61] F range: 00000008d000-00000008dfff size: 00001000
+	    [    62] F range: 000000091000-000000091fff size: 00001000
+	    [    63] F range: 00000009a000-00000009afff size: 00001000
+	    [    64] F range: 0000000a2000-0000000acfff size: 0000b000
+	    [    65] ALLOC: txg 21 pass 1
+	    [    66] A range: 0000004eb000-0000004ebfff size: 00001000
+	    [    67] A range: 0000004f0000-0000006eefff size: 001ff000
+	    [    68] A range: 0000006fd000-0000006fefff size: 00002000
+	    [    69] A range: 000000702000-000000702fff size: 00001000
+	    [    70] A range: 000000704000-00000070cfff size: 00009000
+	    [    71] A range: 00000070e000-000000754fff size: 00047000
+	    [    72] A range: 000000756000-0000008f7fff size: 001a2000
+	    [    73] A range: 0000008fa000-0000008fbfff size: 00002000
+	    [    74] A range: 000000908000-000000909fff size: 00002000
+	    [    75] A range: 00000090b000-00000090bfff size: 00001000
+	    [    76] A range: 00000090d000-00000090dfff size: 00001000
+	    [    77] FREE: txg 21 pass 1
+	    [    78] F range: 00000000f000-000000010fff size: 00002000
+	    [    79] F range: 000000019000-000000022fff size: 0000a000
+	    [    80] F range: 0000000be000-0000000befff size: 00001000
+	    [    81] F range: 0000000c2000-0000000c2fff size: 00001000
+	    [    82] F range: 0000002b7000-0000002b7fff size: 00001000
+	    [    83] F range: 0000002ba000-0000002bafff size: 00001000
+	    [    84] F range: 0000004d5000-0000004d6fff size: 00002000
+	    [    85] F range: 0000004d8000-0000004e8fff size: 00011000
+	    [    86] FREE: txg 30 pass 1
+	    [    87] F range: 000000092000-000000098fff size: 00007000
+	    [    88] F range: 0000006fd000-0000006fefff size: 00002000
+	    [    89] F range: 000000908000-000000909fff size: 00002000
+	    [    90] F range: 00000090b000-00000090bfff size: 00001000
+	    [    91] FREE: txg 52 pass 1
+	    [    92] F range: 0000000ad000-0000000aefff size: 00002000
+	    [    93] F range: 0000000b1000-0000000b8fff size: 00008000
+	    [    94] F range: 0000000c3000-0000000e2fff size: 00020000
+	    [    95] F range: 000000242000-000000261fff size: 00020000
+	    [    96] FREE: txg 78 pass 1
+	    [    97] F range: 0000003d6000-0000003d6fff size: 00001000
+	    [    98] F range: 0000003dd000-0000003ddfff size: 00001000
+	    [    99] F range: 0000003df000-0000003dffff size: 00001000
+	    [   100] F range: 0000003e2000-0000003e4fff size: 00003000
+	    [   101] F range: 0000003e8000-0000003eafff size: 00003000
+	    [   102] F range: 0000003ec000-0000003ecfff size: 00001000
+	    [   103] F range: 0000003ee000-0000003fcfff size: 0000f000
+	    [   104] F range: 0000003fe000-000000401fff size: 00004000
+	    [   105] F range: 000000404000-000000405fff size: 00002000
+	    [   106] F range: 000000407000-000000407fff size: 00001000
+	    [   107] F range: 00000056b000-000000588fff size: 0001e000
+	    [   108] F range: 00000058a000-00000058bfff size: 00002000
+	    [   109] FREE: txg 88 pass 1
+	    [   110] F range: 000000015000-000000015fff size: 00001000
+	    [   111] F range: 0000000ba000-0000000bafff size: 00001000
+	    [   112] F range: 0000002b6000-0000002b6fff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      1   offset      1000000   spacemap    141   free    15.4M
+space map object 141:
+  smp_length = 0xb40
+  smp_alloc = 0x8f000
+	    [     0] ALLOC: txg 6 pass 1
+	    [     1] A range: 000001000000-00000100afff size: 0000b000
+	    [     2] A range: 00000100c000-00000100dfff size: 00002000
+	    [     3] A range: 00000100f000-000001015fff size: 00007000
+	    [     4] A range: 000001017000-00000101bfff size: 00005000
+	    [     5] A range: 000001021000-00000102afff size: 0000a000
+	    [     6] ALLOC: txg 10 pass 1
+	    [     7] A range: 00000102d000-00000102dfff size: 00001000
+	    [     8] A range: 000001034000-00000103dfff size: 0000a000
+	    [     9] A range: 000001043000-000001045fff size: 00003000
+	    [    10] A range: 000001047000-00000104ffff size: 00009000
+	    [    11] FREE: txg 10 pass 1
+	    [    12] F range: 000001004000-00000100afff size: 00007000
+	    [    13] F range: 00000100c000-00000100cfff size: 00001000
+	    [    14] F range: 000001014000-000001014fff size: 00001000
+	    [    15] F range: 00000101b000-00000101bfff size: 00001000
+	    [    16] F range: 000001021000-00000102afff size: 0000a000
+	    [    17] ALLOC: txg 13 pass 1
+	    [    18] A range: 000001050000-00000105bfff size: 0000c000
+	    [    19] A range: 00000105e000-00000105efff size: 00001000
+	    [    20] A range: 000001060000-000001062fff size: 00003000
+	    [    21] A range: 000001065000-000001065fff size: 00001000
+	    [    22] A range: 00000106a000-000001073fff size: 0000a000
+	    [    23] A range: 000001075000-000001075fff size: 00001000
+	    [    24] A range: 000001079000-00000107ffff size: 00007000
+	    [    25] A range: 000001081000-000001081fff size: 00001000
+	    [    26] A range: 000001084000-000001084fff size: 00001000
+	    [    27] A range: 000001087000-000001091fff size: 0000b000
+	    [    28] FREE: txg 13 pass 1
+	    [    29] F range: 000001002000-000001003fff size: 00002000
+	    [    30] F range: 000001017000-000001017fff size: 00001000
+	    [    31] F range: 000001019000-00000101afff size: 00002000
+	    [    32] F range: 00000102d000-00000102dfff size: 00001000
+	    [    33] F range: 000001034000-00000103dfff size: 0000a000
+	    [    34] F range: 000001043000-000001045fff size: 00003000
+	    [    35] F range: 000001047000-00000104ffff size: 00009000
+	    [    36] ALLOC: txg 16 pass 1
+	    [    37] A range: 000001092000-000001098fff size: 00007000
+	    [    38] A range: 00000109a000-00000109afff size: 00001000
+	    [    39] A range: 0000010a2000-0000010a2fff size: 00001000
+	    [    40] A range: 0000010a4000-0000010a4fff size: 00001000
+	    [    41] A range: 0000010a9000-0000010a9fff size: 00001000
+	    [    42] A range: 0000010ac000-0000010c2fff size: 00017000
+	    [    43] FREE: txg 16 pass 1
+	    [    44] F range: 00000105e000-00000105efff size: 00001000
+	    [    45] F range: 000001060000-000001060fff size: 00001000
+	    [    46] F range: 00000106a000-00000106afff size: 00001000
+	    [    47] F range: 000001081000-000001081fff size: 00001000
+	    [    48] F range: 000001084000-000001084fff size: 00001000
+	    [    49] F range: 000001088000-000001091fff size: 0000a000
+	    [    50] ALLOC: txg 19 pass 1
+	    [    51] A range: 000001023000-000001032fff size: 00010000
+	    [    52] A range: 0000010c3000-0000010c7fff size: 00005000
+	    [    53] A range: 0000010cd000-0000010cdfff size: 00001000
+	    [    54] A range: 0000010cf000-0000010cffff size: 00001000
+	    [    55] A range: 0000010d7000-0000010d7fff size: 00001000
+	    [    56] A range: 0000010dd000-0000010defff size: 00002000
+	    [    57] A range: 0000010e1000-0000010e1fff size: 00001000
+	    [    58] A range: 0000010ed000-0000010edfff size: 00001000
+	    [    59] A range: 0000010f0000-0000010f0fff size: 00001000
+	    [    60] A range: 0000010f2000-000001102fff size: 00011000
+	    [    61] FREE: txg 19 pass 1
+	    [    62] F range: 00000106d000-000001073fff size: 00007000
+	    [    63] F range: 000001075000-000001075fff size: 00001000
+	    [    64] F range: 000001079000-00000107ffff size: 00007000
+	    [    65] F range: 000001087000-000001087fff size: 00001000
+	    [    66] F range: 00000109a000-00000109afff size: 00001000
+	    [    67] F range: 0000010a2000-0000010a2fff size: 00001000
+	    [    68] F range: 0000010a4000-0000010a4fff size: 00001000
+	    [    69] F range: 0000010a9000-0000010a9fff size: 00001000
+	    [    70] F range: 0000010ac000-0000010acfff size: 00001000
+	    [    71] F range: 0000010b9000-0000010b9fff size: 00001000
+	    [    72] F range: 0000010bb000-0000010c2fff size: 00008000
+	    [    73] ALLOC: txg 25 pass 1
+	    [    74] A range: 00000106d000-000001080fff size: 00014000
+	    [    75] A range: 00000110f000-000001110fff size: 00002000
+	    [    76] A range: 000001112000-000001112fff size: 00001000
+	    [    77] A range: 000001114000-000001119fff size: 00006000
+	    [    78] A range: 000001120000-000001124fff size: 00005000
+	    [    79] A range: 000001128000-000001133fff size: 0000c000
+	    [    80] FREE: txg 25 pass 1
+	    [    81] F range: 00000100f000-000001010fff size: 00002000
+	    [    82] F range: 000001023000-000001032fff size: 00010000
+	    [    83] F range: 0000010de000-0000010defff size: 00001000
+	    [    84] F range: 0000010e1000-0000010e1fff size: 00001000
+	    [    85] F range: 0000010ed000-0000010edfff size: 00001000
+	    [    86] F range: 0000010f0000-0000010f0fff size: 00001000
+	    [    87] F range: 0000010f2000-000001102fff size: 00011000
+	    [    88] ALLOC: txg 31 pass 1
+	    [    89] A range: 000001144000-000001144fff size: 00001000
+	    [    90] A range: 000001146000-000001146fff size: 00001000
+	    [    91] A range: 000001156000-000001156fff size: 00001000
+	    [    92] A range: 000001158000-000001158fff size: 00001000
+	    [    93] A range: 000001168000-000001169fff size: 00002000
+	    [    94] A range: 000001179000-00000117afff size: 00002000
+	    [    95] A range: 00000117e000-00000118efff size: 00011000
+	    [    96] A range: 000001195000-000001196fff size: 00002000
+	    [    97] A range: 000001198000-000001198fff size: 00001000
+	    [    98] A range: 00000119c000-0000011a4fff size: 00009000
+	    [    99] A range: 0000011a6000-0000011b2fff size: 0000d000
+	    [   100] FREE: txg 31 pass 1
+	    [   101] F range: 000001092000-000001098fff size: 00007000
+	    [   102] F range: 0000010b1000-0000010b8fff size: 00008000
+	    [   103] F range: 00000110f000-000001110fff size: 00002000
+	    [   104] F range: 000001112000-000001112fff size: 00001000
+	    [   105] F range: 000001120000-000001120fff size: 00001000
+	    [   106] F range: 000001123000-000001124fff size: 00002000
+	    [   107] F range: 000001129000-000001133fff size: 0000b000
+	    [   108] ALLOC: txg 56 pass 1
+	    [   109] A range: 00000108b000-000001094fff size: 0000a000
+	    [   110] A range: 0000011c1000-0000011c2fff size: 00002000
+	    [   111] A range: 0000011c7000-0000011c7fff size: 00001000
+	    [   112] A range: 0000011c9000-0000011cafff size: 00002000
+	    [   113] A range: 0000011cd000-0000011d0fff size: 00004000
+	    [   114] A range: 0000011dd000-0000011defff size: 00002000
+	    [   115] A range: 0000011ed000-0000011edfff size: 00001000
+	    [   116] A range: 0000011ef000-0000011effff size: 00001000
+	    [   117] A range: 00000120c000-00000120cfff size: 00001000
+	    [   118] A range: 000001211000-000001211fff size: 00001000
+	    [   119] A range: 000001213000-00000121afff size: 00008000
+	    [   120] A range: 00000121c000-00000121cfff size: 00001000
+	    [   121] A range: 000001223000-000001223fff size: 00001000
+	    [   122] A range: 000001225000-000001225fff size: 00001000
+	    [   123] A range: 000001228000-00000122efff size: 00007000
+	    [   124] A range: 000001234000-000001235fff size: 00002000
+	    [   125] A range: 000001237000-000001237fff size: 00001000
+	    [   126] A range: 00000123c000-00000125afff size: 0001f000
+	    [   127] FREE: txg 56 pass 1
+	    [   128] F range: 000001077000-000001080fff size: 0000a000
+	    [   129] F range: 0000010ad000-0000010aefff size: 00002000
+	    [   130] F range: 000001114000-000001119fff size: 00006000
+	    [   131] F range: 000001128000-000001128fff size: 00001000
+	    [   132] F range: 000001144000-000001144fff size: 00001000
+	    [   133] F range: 000001146000-000001146fff size: 00001000
+	    [   134] F range: 000001158000-000001158fff size: 00001000
+	    [   135] F range: 000001168000-000001169fff size: 00002000
+	    [   136] F range: 000001179000-00000117afff size: 00002000
+	    [   137] F range: 00000117e000-00000118efff size: 00011000
+	    [   138] F range: 000001195000-000001196fff size: 00002000
+	    [   139] F range: 000001198000-000001198fff size: 00001000
+	    [   140] F range: 00000119c000-0000011a4fff size: 00009000
+	    [   141] F range: 0000011a6000-0000011b2fff size: 0000d000
+	    [   142] ALLOC: txg 74 pass 1
+	    [   143] A range: 000001095000-0000010a8fff size: 00014000
+	    [   144] A range: 00000125c000-00000125cfff size: 00001000
+	    [   145] A range: 00000126c000-00000126dfff size: 00002000
+	    [   146] A range: 00000127d000-00000127dfff size: 00001000
+	    [   147] A range: 000001280000-000001280fff size: 00001000
+	    [   148] A range: 000001283000-000001294fff size: 00012000
+	    [   149] A range: 00000129b000-00000129bfff size: 00001000
+	    [   150] A range: 00000129d000-00000129dfff size: 00001000
+	    [   151] A range: 0000012a1000-0000012a8fff size: 00008000
+	    [   152] A range: 0000012aa000-0000012aafff size: 00001000
+	    [   153] A range: 0000012af000-0000012b1fff size: 00003000
+	    [   154] A range: 0000012b3000-0000012b3fff size: 00001000
+	    [   155] A range: 0000012b6000-0000012c7fff size: 00012000
+	    [   156] FREE: txg 74 pass 1
+	    [   157] F range: 00000106d000-000001076fff size: 0000a000
+	    [   158] F range: 00000108b000-000001094fff size: 0000a000
+	    [   159] F range: 0000011c1000-0000011c2fff size: 00002000
+	    [   160] F range: 0000011cd000-0000011cdfff size: 00001000
+	    [   161] F range: 0000011dd000-0000011defff size: 00002000
+	    [   162] F range: 0000011ef000-0000011effff size: 00001000
+	    [   163] F range: 00000120c000-00000120cfff size: 00001000
+	    [   164] F range: 000001211000-000001211fff size: 00001000
+	    [   165] F range: 000001213000-00000121afff size: 00008000
+	    [   166] F range: 00000121c000-00000121cfff size: 00001000
+	    [   167] F range: 000001223000-000001223fff size: 00001000
+	    [   168] F range: 000001225000-000001225fff size: 00001000
+	    [   169] F range: 000001228000-00000122efff size: 00007000
+	    [   170] F range: 000001234000-000001235fff size: 00002000
+	    [   171] F range: 000001237000-000001237fff size: 00001000
+	    [   172] F range: 00000123c000-000001257fff size: 0001c000
+	    [   173] F range: 000001259000-00000125afff size: 00002000
+	    [   174] ALLOC: txg 87 pass 1
+	    [   175] A range: 0000012c8000-0000012d9fff size: 00012000
+	    [   176] A range: 0000012e1000-0000012e2fff size: 00002000
+	    [   177] A range: 0000012e6000-0000012edfff size: 00008000
+	    [   178] A range: 0000012ef000-0000012effff size: 00001000
+	    [   179] A range: 0000012f5000-0000012f5fff size: 00001000
+	    [   180] A range: 0000012f7000-0000012f7fff size: 00001000
+	    [   181] A range: 0000012fa000-0000012fafff size: 00001000
+	    [   182] A range: 0000012fc000-0000012fffff size: 00004000
+	    [   183] A range: 000001301000-000001304fff size: 00004000
+	    [   184] A range: 000001306000-00000130bfff size: 00006000
+	    [   185] A range: 00000130d000-00000130ffff size: 00003000
+	    [   186] A range: 000001311000-000001311fff size: 00001000
+	    [   187] A range: 000001316000-000001316fff size: 00001000
+	    [   188] A range: 000001318000-000001319fff size: 00002000
+	    [   189] A range: 000001321000-000001322fff size: 00002000
+	    [   190] A range: 000001329000-00000132afff size: 00002000
+	    [   191] A range: 00000132c000-00000132cfff size: 00001000
+	    [   192] A range: 00000132e000-000001339fff size: 0000c000
+	    [   193] FREE: txg 87 pass 1
+	    [   194] F range: 000001015000-000001015fff size: 00001000
+	    [   195] F range: 0000010ba000-0000010bafff size: 00001000
+	    [   196] F range: 0000010dd000-0000010ddfff size: 00001000
+	    [   197] F range: 000001258000-000001258fff size: 00001000
+	    [   198] F range: 00000125c000-00000125cfff size: 00001000
+	    [   199] F range: 00000126c000-00000126dfff size: 00002000
+	    [   200] F range: 00000127d000-00000127dfff size: 00001000
+	    [   201] F range: 000001280000-000001280fff size: 00001000
+	    [   202] F range: 000001283000-000001294fff size: 00012000
+	    [   203] F range: 00000129b000-00000129bfff size: 00001000
+	    [   204] F range: 00000129d000-00000129dfff size: 00001000
+	    [   205] F range: 0000012a1000-0000012a2fff size: 00002000
+	    [   206] F range: 0000012a4000-0000012a8fff size: 00005000
+	    [   207] F range: 0000012aa000-0000012aafff size: 00001000
+	    [   208] F range: 0000012af000-0000012b1fff size: 00003000
+	    [   209] F range: 0000012b3000-0000012b3fff size: 00001000
+	    [   210] F range: 0000012bd000-0000012c7fff size: 0000b000
+	    [   211] ALLOC: txg 102 pass 1
+	    [   212] A range: 00000133a000-00000133afff size: 00001000
+	    [   213] A range: 00000133f000-00000133ffff size: 00001000
+	    [   214] A range: 000001342000-000001342fff size: 00001000
+	    [   215] FREE: txg 102 pass 1
+	    [   216] F range: 000001156000-000001156fff size: 00001000
+	    [   217] F range: 0000012e1000-0000012e2fff size: 00002000
+	    [   218] F range: 0000012f5000-0000012f5fff size: 00001000
+	    [   219] F range: 0000012f7000-0000012f7fff size: 00001000
+	    [   220] F range: 00000130b000-00000130bfff size: 00001000
+	    [   221] F range: 00000130e000-00000130efff size: 00001000
+	    [   222] F range: 000001316000-000001316fff size: 00001000
+	    [   223] F range: 000001318000-000001319fff size: 00002000
+	    [   224] F range: 000001321000-000001321fff size: 00001000
+	    [   225] F range: 000001329000-00000132afff size: 00002000
+	    [   226] F range: 00000132c000-00000132cfff size: 00001000
+	    [   227] F range: 00000132e000-000001331fff size: 00004000
+	    [   228] F range: 000001333000-000001339fff size: 00007000
+	    [   229] ALLOC: txg 132 pass 1
+	    [   230] A range: 000001349000-000001349fff size: 00001000
+	    [   231] A range: 00000134c000-00000134cfff size: 00001000
+	    [   232] A range: 000001355000-000001356fff size: 00002000
+	    [   233] A range: 00000135d000-00000135dfff size: 00001000
+	    [   234] A range: 000001365000-000001365fff size: 00001000
+	    [   235] A range: 000001367000-000001368fff size: 00002000
+	    [   236] A range: 00000136d000-00000137bfff size: 0000f000
+	    [   237] FREE: txg 132 pass 1
+	    [   238] F range: 0000011ed000-0000011edfff size: 00001000
+	    [   239] F range: 0000012ff000-0000012fffff size: 00001000
+	    [   240] F range: 000001332000-000001332fff size: 00001000
+	    [   241] F range: 00000133f000-00000133ffff size: 00001000
+	    [   242] F range: 000001342000-000001342fff size: 00001000
+	    [   243] ALLOC: txg 155 pass 1
+	    [   244] A range: 00000137c000-00000137cfff size: 00001000
+	    [   245] A range: 000001383000-000001383fff size: 00001000
+	    [   246] A range: 000001387000-000001387fff size: 00001000
+	    [   247] A range: 00000138a000-00000138afff size: 00001000
+	    [   248] A range: 00000138c000-00000138dfff size: 00002000
+	    [   249] A range: 000001391000-000001393fff size: 00003000
+	    [   250] A range: 000001395000-000001397fff size: 00003000
+	    [   251] A range: 000001399000-00000139afff size: 00002000
+	    [   252] A range: 00000139c000-00000139dfff size: 00002000
+	    [   253] A range: 0000013a2000-0000013a4fff size: 00003000
+	    [   254] A range: 0000013a6000-0000013a6fff size: 00001000
+	    [   255] A range: 0000013ae000-0000013b0fff size: 00003000
+	    [   256] A range: 0000013b9000-0000013bffff size: 00007000
+	    [   257] FREE: txg 155 pass 1
+	    [   258] F range: 0000012fc000-0000012fcfff size: 00001000
+	    [   259] F range: 0000012fe000-0000012fefff size: 00001000
+	    [   260] F range: 000001301000-000001301fff size: 00001000
+	    [   261] F range: 000001303000-000001304fff size: 00002000
+	    [   262] F range: 000001307000-000001308fff size: 00002000
+	    [   263] F range: 00000130a000-00000130afff size: 00001000
+	    [   264] F range: 00000130d000-00000130dfff size: 00001000
+	    [   265] F range: 00000130f000-00000130ffff size: 00001000
+	    [   266] F range: 000001311000-000001311fff size: 00001000
+	    [   267] F range: 00000134c000-00000134cfff size: 00001000
+	    [   268] F range: 000001355000-000001356fff size: 00002000
+	    [   269] F range: 000001365000-000001365fff size: 00001000
+	    [   270] F range: 000001367000-000001368fff size: 00002000
+	    [   271] F range: 00000136d000-00000136efff size: 00002000
+	    [   272] F range: 000001370000-000001374fff size: 00005000
+	    [   273] F range: 000001376000-00000137bfff size: 00006000
+	    [   274] FREE: txg 167 pass 1
+	    [   275] F range: 000001121000-000001122fff size: 00002000
+	    [   276] F range: 000001322000-000001322fff size: 00001000
+	    [   277] F range: 00000133a000-00000133afff size: 00001000
+	    [   278] F range: 000001375000-000001375fff size: 00001000
+	    [   279] F range: 000001383000-000001383fff size: 00001000
+	    [   280] F range: 000001387000-000001387fff size: 00001000
+	    [   281] F range: 000001395000-000001395fff size: 00001000
+	    [   282] F range: 000001399000-000001399fff size: 00001000
+	    [   283] F range: 0000013a2000-0000013a4fff size: 00003000
+	    [   284] F range: 0000013a6000-0000013a6fff size: 00001000
+	    [   285] F range: 0000013ae000-0000013b0fff size: 00003000
+	    [   286] F range: 0000013b9000-0000013bffff size: 00007000
+	    [   287] ALLOC: txg 188 pass 1
+	    [   288] A range: 00000139e000-0000013acfff size: 0000f000
+	    [   289] FREE: txg 188 pass 1
+	    [   290] F range: 000001349000-000001349fff size: 00001000
+	    [   291] ALLOC: txg 206 pass 1
+	    [   292] A range: 0000013af000-0000013affff size: 00001000
+	    [   293] A range: 0000013b6000-0000013b7fff size: 00002000
+	    [   294] A range: 0000013c1000-0000013c2fff size: 00002000
+	    [   295] A range: 0000013c8000-0000013c8fff size: 00001000
+	    [   296] A range: 0000013d1000-0000013d2fff size: 00002000
+	    [   297] FREE: txg 206 pass 1
+	    [   298] F range: 00000139e000-0000013acfff size: 0000f000
+	    [   299] ALLOC: txg 224 pass 1
+	    [   300] A range: 0000013b0000-0000013b5fff size: 00006000
+	    [   301] A range: 0000013b8000-0000013befff size: 00007000
+	    [   302] FREE: txg 224 pass 1
+	    [   303] F range: 00000138a000-00000138afff size: 00001000
+	    [   304] F range: 00000138c000-00000138dfff size: 00002000
+	    [   305] F range: 000001391000-000001393fff size: 00003000
+	    [   306] F range: 000001396000-000001397fff size: 00002000
+	    [   307] F range: 00000139a000-00000139afff size: 00001000
+	    [   308] F range: 00000139c000-00000139dfff size: 00002000
+	    [   309] F range: 0000013c1000-0000013c2fff size: 00002000
+	    [   310] F range: 0000013c8000-0000013c8fff size: 00001000
+	    [   311] F range: 0000013d1000-0000013d2fff size: 00002000
+	    [   312] ALLOC: txg 239 pass 1
+	    [   313] A range: 0000013c0000-0000013c0fff size: 00001000
+	    [   314] A range: 0000013ca000-0000013cbfff size: 00002000
+	    [   315] A range: 0000013ce000-0000013cefff size: 00001000
+	    [   316] A range: 0000013d6000-0000013d6fff size: 00001000
+	    [   317] A range: 0000013d8000-0000013d8fff size: 00001000
+	    [   318] A range: 0000013db000-0000013dbfff size: 00001000
+	    [   319] A range: 0000013e1000-0000013e1fff size: 00001000
+	    [   320] A range: 0000013e3000-0000013e3fff size: 00001000
+	    [   321] A range: 0000013e5000-0000013e6fff size: 00002000
+	    [   322] FREE: txg 239 pass 1
+	    [   323] F range: 0000013b1000-0000013b8fff size: 00008000
+	    [   324] F range: 0000013bb000-0000013bcfff size: 00002000
+	    [   325] F range: 0000013be000-0000013befff size: 00001000
+	    [   326] FREE: txg 253 pass 1
+	    [   327] F range: 0000013b0000-0000013b0fff size: 00001000
+	    [   328] F range: 0000013ba000-0000013bafff size: 00001000
+	    [   329] F range: 0000013bd000-0000013bdfff size: 00001000
+	    [   330] F range: 0000013ca000-0000013cbfff size: 00002000
+	    [   331] F range: 0000013ce000-0000013cefff size: 00001000
+	    [   332] F range: 0000013d6000-0000013d6fff size: 00001000
+	    [   333] F range: 0000013d8000-0000013d8fff size: 00001000
+	    [   334] F range: 0000013db000-0000013dbfff size: 00001000
+	    [   335] F range: 0000013e1000-0000013e1fff size: 00001000
+	    [   336] F range: 0000013e3000-0000013e3fff size: 00001000
+	    [   337] F range: 0000013e5000-0000013e6fff size: 00002000
+	    [   338] ALLOC: txg 265 pass 1
+	    [   339] A range: 0000013c3000-0000013c3fff size: 00001000
+	    [   340] A range: 0000013c9000-0000013c9fff size: 00001000
+	    [   341] A range: 0000013cd000-0000013cefff size: 00002000
+	    [   342] A range: 0000013d4000-0000013d4fff size: 00001000
+	    [   343] A range: 0000013d7000-0000013d9fff size: 00003000
+	    [   344] A range: 0000013dc000-0000013f4fff size: 00019000
+	    [   345] ALLOC: txg 284 pass 1
+	    [   346] A range: 0000010ab000-0000010acfff size: 00002000
+	    [   347] A range: 0000013f7000-0000013f7fff size: 00001000
+	    [   348] A range: 0000013f9000-0000013f9fff size: 00001000
+	    [   349] A range: 0000013fe000-0000013fefff size: 00001000
+	    [   350] A range: 000001400000-00000140afff size: 0000b000
+	    [   351] FREE: txg 284 pass 1
+	    [   352] F range: 0000013c9000-0000013c9fff size: 00001000
+	    [   353] F range: 0000013d4000-0000013d4fff size: 00001000
+	    [   354] F range: 0000013d9000-0000013d9fff size: 00001000
+	    [   355] F range: 0000013e1000-0000013e1fff size: 00001000
+	    [   356] F range: 0000013e5000-0000013e5fff size: 00001000
+	    [   357] F range: 0000013e8000-0000013e9fff size: 00002000
+	    [   358] F range: 0000013eb000-0000013ebfff size: 00001000
+	    [   359] F range: 0000013f0000-0000013f3fff size: 00004000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      2   offset      2000000   spacemap    139   free    16.0M
+space map object 139:
+  smp_length = 0x210
+  smp_alloc = 0x8000
+	    [     0] ALLOC: txg 7 pass 1
+	    [     1] A range: 000002000000-000002000fff size: 00001000
+	    [     2] A range: 000002002000-00000200bfff size: 0000a000
+	    [     3] A range: 00000200e000-00000200efff size: 00001000
+	    [     4] A range: 000002014000-000002014fff size: 00001000
+	    [     5] A range: 000002019000-000002019fff size: 00001000
+	    [     6] A range: 00000201d000-000002027fff size: 0000b000
+	    [     7] ALLOC: txg 11 pass 1
+	    [     8] A range: 00000202e000-00000202ffff size: 00002000
+	    [     9] A range: 000002035000-000002035fff size: 00001000
+	    [    10] A range: 00000203a000-000002049fff size: 00010000
+	    [    11] FREE: txg 11 pass 1
+	    [    12] F range: 000002007000-000002008fff size: 00002000
+	    [    13] F range: 00000200a000-00000200bfff size: 00002000
+	    [    14] F range: 000002014000-000002014fff size: 00001000
+	    [    15] F range: 000002019000-000002019fff size: 00001000
+	    [    16] F range: 00000201d000-000002027fff size: 0000b000
+	    [    17] ALLOC: txg 14 pass 1
+	    [    18] A range: 00000204e000-00000204efff size: 00001000
+	    [    19] A range: 000002051000-000002051fff size: 00001000
+	    [    20] A range: 000002054000-000002054fff size: 00001000
+	    [    21] A range: 00000205a000-00000205afff size: 00001000
+	    [    22] A range: 00000205e000-000002068fff size: 0000b000
+	    [    23] FREE: txg 14 pass 1
+	    [    24] F range: 00000202e000-00000202ffff size: 00002000
+	    [    25] F range: 000002035000-000002035fff size: 00001000
+	    [    26] F range: 00000203a000-00000203cfff size: 00003000
+	    [    27] F range: 00000203e000-00000203ffff size: 00002000
+	    [    28] F range: 000002042000-000002043fff size: 00002000
+	    [    29] F range: 000002045000-000002049fff size: 00005000
+	    [    30] ALLOC: txg 17 pass 1
+	    [    31] A range: 00000206a000-00000206afff size: 00001000
+	    [    32] A range: 000002072000-000002072fff size: 00001000
+	    [    33] A range: 000002074000-000002074fff size: 00001000
+	    [    34] A range: 000002078000-000002078fff size: 00001000
+	    [    35] A range: 00000207c000-000002086fff size: 0000b000
+	    [    36] FREE: txg 17 pass 1
+	    [    37] F range: 00000203d000-00000203dfff size: 00001000
+	    [    38] F range: 00000204e000-00000204efff size: 00001000
+	    [    39] F range: 000002051000-000002051fff size: 00001000
+	    [    40] F range: 00000205a000-00000205afff size: 00001000
+	    [    41] F range: 00000205e000-000002068fff size: 0000b000
+	    [    42] ALLOC: txg 20 pass 1
+	    [    43] A range: 00000208b000-00000208bfff size: 00001000
+	    [    44] A range: 00000208e000-00000208efff size: 00001000
+	    [    45] A range: 000002090000-000002090fff size: 00001000
+	    [    46] A range: 000002097000-000002098fff size: 00002000
+	    [    47] A range: 00000209a000-0000020a3fff size: 0000a000
+	    [    48] FREE: txg 20 pass 1
+	    [    49] F range: 000002054000-000002054fff size: 00001000
+	    [    50] F range: 00000206a000-00000206afff size: 00001000
+	    [    51] F range: 000002072000-000002072fff size: 00001000
+	    [    52] F range: 000002078000-000002078fff size: 00001000
+	    [    53] F range: 00000207c000-000002081fff size: 00006000
+	    [    54] F range: 000002083000-000002086fff size: 00004000
+	    [    55] FREE: txg 26 pass 1
+	    [    56] F range: 000002002000-000002003fff size: 00002000
+	    [    57] F range: 00000208b000-00000208bfff size: 00001000
+	    [    58] F range: 00000208e000-00000208efff size: 00001000
+	    [    59] F range: 000002090000-000002090fff size: 00001000
+	    [    60] F range: 000002097000-000002098fff size: 00002000
+	    [    61] F range: 00000209a000-0000020a3fff size: 0000a000
+	    [    62] FREE: txg 91 pass 1
+	    [    63] F range: 00000200e000-00000200efff size: 00001000
+	    [    64] F range: 000002074000-000002074fff size: 00001000
+	    [    65] F range: 000002082000-000002082fff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      3   offset      3000000   spacemap     72   free    2.47M
+space map object 72:
+  smp_length = 0x1a8
+  smp_alloc = 0xd88000
+	    [     0] ALLOC: txg 27 pass 1
+	    [     1] A range: 000003000000-000003035fff size: 00036000
+	    [     2] A range: 000003039000-00000303cfff size: 00004000
+	    [     3] A range: 000003040000-000003040fff size: 00001000
+	    [     4] A range: 000003046000-000003046fff size: 00001000
+	    [     5] A range: 00000304a000-00000304afff size: 00001000
+	    [     6] A range: 00000304c000-0000033a3fff size: 00358000
+	    [     7] A range: 0000033ac000-00000342ffff size: 00084000
+	    [     8] A range: 000003444000-000003444fff size: 00001000
+	    [     9] A range: 000003446000-000003447fff size: 00002000
+	    [    10] A range: 000003449000-000003833fff size: 003eb000
+	    [    11] ALLOC: txg 34 pass 1
+	    [    12] A range: 000003834000-000003ba3fff size: 00370000
+	    [    13] A range: 000003ba8000-000003bbffff size: 00018000
+	    [    14] A range: 000003bc4000-000003bcffff size: 0000c000
+	    [    15] A range: 000003bd8000-000003bdbfff size: 00004000
+	    [    16] A range: 000003bf6000-000003bf7fff size: 00002000
+	    [    17] A range: 000003bfa000-000003f2dfff size: 00334000
+	    [    18] FREE: txg 34 pass 1
+	    [    19] F range: 00000303b000-00000303cfff size: 00002000
+	    [    20] F range: 000003046000-000003046fff size: 00001000
+	    [    21] F range: 00000304a000-00000304afff size: 00001000
+	    [    22] F range: 000003444000-000003444fff size: 00001000
+	    [    23] F range: 000003446000-000003447fff size: 00002000
+	    [    24] F range: 0000037fd000-000003800fff size: 00004000
+	    [    25] F range: 000003809000-000003810fff size: 00008000
+	    [    26] F range: 000003815000-000003818fff size: 00004000
+	    [    27] F range: 00000381d000-00000382ffff size: 00013000
+	    [    28] F range: 000003831000-000003831fff size: 00001000
+	    [    29] F range: 000003833000-000003833fff size: 00001000
+	    [    30] FREE: txg 59 pass 1
+	    [    31] F range: 000003022000-000003035fff size: 00014000
+	    [    32] F range: 000003040000-000003040fff size: 00001000
+	    [    33] F range: 00000304c000-000003087fff size: 0003c000
+	    [    34] F range: 000003348000-000003387fff size: 00040000
+	    [    35] F range: 000003832000-000003832fff size: 00001000
+	    [    36] F range: 000003bf6000-000003bf7fff size: 00002000
+	    [    37] FREE: txg 81 pass 1
+	    [    38] F range: 000003018000-000003021fff size: 0000a000
+	    [    39] F range: 000003655000-000003688fff size: 00034000
+	    [    40] F range: 000003695000-000003698fff size: 00004000
+	    [    41] F range: 00000369d000-0000036a0fff size: 00004000
+	    [    42] F range: 0000036bd000-0000036c0fff size: 00004000
+	    [    43] F range: 000003988000-00000398bfff size: 00004000
+	    [    44] F range: 000003990000-0000039a3fff size: 00014000
+	    [    45] F range: 0000039a8000-0000039bffff size: 00018000
+	    [    46] F range: 0000039c4000-0000039c7fff size: 00004000
+	    [    47] F range: 0000039d0000-0000039d7fff size: 00008000
+	    [    48] F range: 0000039e4000-0000039e7fff size: 00004000
+	    [    49] FREE: txg 113 pass 1
+	    [    50] F range: 000003830000-000003830fff size: 00001000
+	    [    51] FREE: txg 168 pass 1
+	    [    52] F range: 000003039000-00000303afff size: 00002000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      4   offset      4000000   spacemap     71   free    13.7M
+space map object 71:
+  smp_length = 0x6a0
+  smp_alloc = 0x243000
+	    [     0] ALLOC: txg 28 pass 1
+	    [     1] A range: 000004006000-000004009fff size: 00004000
+	    [     2] A range: 000004012000-000004012fff size: 00001000
+	    [     3] A range: 000004016000-000004016fff size: 00001000
+	    [     4] A range: 00000401e000-00000401efff size: 00001000
+	    [     5] A range: 000004020000-000004021fff size: 00002000
+	    [     6] A range: 000004029000-000004029fff size: 00001000
+	    [     7] A range: 00000402b000-00000402bfff size: 00001000
+	    [     8] A range: 00000402d000-000004037fff size: 0000b000
+	    [     9] FREE: txg 37 pass 1
+	    [    10] F range: 000004008000-000004009fff size: 00002000
+	    [    11] F range: 000004012000-000004012fff size: 00001000
+	    [    12] F range: 000004016000-000004016fff size: 00001000
+	    [    13] F range: 00000401e000-00000401efff size: 00001000
+	    [    14] F range: 000004020000-000004021fff size: 00002000
+	    [    15] F range: 00000402b000-00000402bfff size: 00001000
+	    [    16] F range: 00000402d000-000004037fff size: 0000b000
+	    [    17] FREE: txg 117 pass 1
+	    [    18] F range: 000004029000-000004029fff size: 00001000
+	    [    19] ALLOC: txg 172 pass 1
+	    [    20] A range: 000004000000-000004005fff size: 00006000
+	    [    21] A range: 000004008000-00000400bfff size: 00004000
+	    [    22] ALLOC: txg 191 pass 1
+	    [    23] A range: 00000400c000-00000400cfff size: 00001000
+	    [    24] A range: 000004020000-00000402afff size: 0000b000
+	    [    25] A range: 00000402d000-000004030fff size: 00004000
+	    [    26] A range: 000004034000-000004039fff size: 00006000
+	    [    27] A range: 00000403c000-00000403cfff size: 00001000
+	    [    28] A range: 000004045000-000004050fff size: 0000c000
+	    [    29] A range: 000004052000-000004063fff size: 00012000
+	    [    30] A range: 000004066000-000004066fff size: 00001000
+	    [    31] A range: 00000406b000-00000406dfff size: 00003000
+	    [    32] A range: 00000408a000-0000040bcfff size: 00033000
+	    [    33] A range: 0000040be000-0000040befff size: 00001000
+	    [    34] A range: 0000040c5000-0000040c6fff size: 00002000
+	    [    35] A range: 0000040c8000-0000040c8fff size: 00001000
+	    [    36] A range: 0000040ca000-0000040d2fff size: 00009000
+	    [    37] A range: 0000040d4000-0000040e0fff size: 0000d000
+	    [    38] FREE: txg 191 pass 1
+	    [    39] F range: 000004004000-000004004fff size: 00001000
+	    [    40] F range: 000004006000-000004006fff size: 00001000
+	    [    41] ALLOC: txg 210 pass 1
+	    [    42] A range: 0000040bd000-0000040bdfff size: 00001000
+	    [    43] A range: 0000040bf000-0000040c4fff size: 00006000
+	    [    44] A range: 0000040f7000-00000410efff size: 00018000
+	    [    45] A range: 000004110000-00000413afff size: 0002b000
+	    [    46] A range: 00000414a000-00000414bfff size: 00002000
+	    [    47] A range: 000004196000-0000041b1fff size: 0001c000
+	    [    48] A range: 0000041ce000-0000041cffff size: 00002000
+	    [    49] A range: 0000041d2000-0000041dafff size: 00009000
+	    [    50] A range: 0000041dc000-0000041dcfff size: 00001000
+	    [    51] A range: 0000041df000-0000041dffff size: 00001000
+	    [    52] A range: 0000041e4000-0000041e6fff size: 00003000
+	    [    53] A range: 0000041ea000-0000041fcfff size: 00013000
+	    [    54] A range: 0000041fe000-0000041fefff size: 00001000
+	    [    55] A range: 000004201000-000004201fff size: 00001000
+	    [    56] A range: 000004205000-000004206fff size: 00002000
+	    [    57] A range: 000004208000-000004208fff size: 00001000
+	    [    58] A range: 00000420b000-000004228fff size: 0001e000
+	    [    59] FREE: txg 210 pass 1
+	    [    60] F range: 000004029000-00000402afff size: 00002000
+	    [    61] F range: 000004035000-000004035fff size: 00001000
+	    [    62] F range: 000004045000-000004045fff size: 00001000
+	    [    63] F range: 00000404e000-000004050fff size: 00003000
+	    [    64] F range: 000004052000-000004063fff size: 00012000
+	    [    65] F range: 000004066000-000004066fff size: 00001000
+	    [    66] F range: 00000406b000-00000406dfff size: 00003000
+	    [    67] F range: 0000040aa000-0000040bcfff size: 00013000
+	    [    68] F range: 0000040c5000-0000040c6fff size: 00002000
+	    [    69] F range: 0000040c8000-0000040c8fff size: 00001000
+	    [    70] F range: 0000040ca000-0000040cbfff size: 00002000
+	    [    71] F range: 0000040cd000-0000040d2fff size: 00006000
+	    [    72] F range: 0000040d4000-0000040d6fff size: 00003000
+	    [    73] F range: 0000040dc000-0000040defff size: 00003000
+	    [    74] F range: 0000040e0000-0000040e0fff size: 00001000
+	    [    75] ALLOC: txg 228 pass 1
+	    [    76] A range: 0000041ca000-0000041cdfff size: 00004000
+	    [    77] A range: 0000041d0000-0000041d1fff size: 00002000
+	    [    78] A range: 0000041db000-0000041dbfff size: 00001000
+	    [    79] A range: 0000041e0000-0000041e3fff size: 00004000
+	    [    80] A range: 0000041e7000-0000041e7fff size: 00001000
+	    [    81] A range: 0000041ff000-000004200fff size: 00002000
+	    [    82] A range: 000004202000-000004204fff size: 00003000
+	    [    83] A range: 000004207000-000004207fff size: 00001000
+	    [    84] A range: 000004209000-00000420afff size: 00002000
+	    [    85] A range: 000004229000-000004230fff size: 00008000
+	    [    86] A range: 000004232000-000004237fff size: 00006000
+	    [    87] A range: 000004239000-00000423dfff size: 00005000
+	    [    88] A range: 00000423f000-00000423ffff size: 00001000
+	    [    89] A range: 000004241000-000004242fff size: 00002000
+	    [    90] A range: 000004245000-000004247fff size: 00003000
+	    [    91] A range: 000004249000-00000424cfff size: 00004000
+	    [    92] A range: 000004250000-000004250fff size: 00001000
+	    [    93] A range: 000004252000-000004257fff size: 00006000
+	    [    94] A range: 000004259000-000004277fff size: 0001f000
+	    [    95] A range: 000004279000-000004279fff size: 00001000
+	    [    96] A range: 000004280000-000004281fff size: 00002000
+	    [    97] A range: 000004284000-000004284fff size: 00001000
+	    [    98] A range: 00000429d000-0000042d4fff size: 00038000
+	    [    99] FREE: txg 228 pass 1
+	    [   100] F range: 0000040cc000-0000040ccfff size: 00001000
+	    [   101] F range: 0000040df000-0000040dffff size: 00001000
+	    [   102] F range: 00000414a000-00000414bfff size: 00002000
+	    [   103] F range: 0000041d2000-0000041d2fff size: 00001000
+	    [   104] F range: 000004226000-000004228fff size: 00003000
+	    [   105] ALLOC: txg 242 pass 1
+	    [   106] A range: 000004278000-000004278fff size: 00001000
+	    [   107] A range: 00000427a000-00000427ffff size: 00006000
+	    [   108] A range: 000004285000-00000429cfff size: 00018000
+	    [   109] A range: 0000042d6000-0000042d6fff size: 00001000
+	    [   110] A range: 0000042d8000-0000042d8fff size: 00001000
+	    [   111] A range: 0000042e1000-0000042e4fff size: 00004000
+	    [   112] A range: 0000042e8000-0000042e8fff size: 00001000
+	    [   113] A range: 0000042ea000-0000042eafff size: 00001000
+	    [   114] A range: 000004304000-00000434dfff size: 0004a000
+	    [   115] A range: 000004355000-000004355fff size: 00001000
+	    [   116] A range: 000004358000-000004358fff size: 00001000
+	    [   117] A range: 000004373000-00000439ffff size: 0002d000
+	    [   118] A range: 0000043a1000-0000043a2fff size: 00002000
+	    [   119] A range: 0000043a8000-0000043aafff size: 00003000
+	    [   120] A range: 0000043ad000-0000043b4fff size: 00008000
+	    [   121] A range: 0000043b6000-0000043c3fff size: 0000e000
+	    [   122] FREE: txg 242 pass 1
+	    [   123] F range: 000004237000-000004237fff size: 00001000
+	    [   124] F range: 000004239000-000004239fff size: 00001000
+	    [   125] F range: 000004249000-000004249fff size: 00001000
+	    [   126] F range: 000004257000-000004257fff size: 00001000
+	    [   127] F range: 000004259000-000004259fff size: 00001000
+	    [   128] F range: 00000425b000-00000425bfff size: 00001000
+	    [   129] F range: 000004264000-000004264fff size: 00001000
+	    [   130] F range: 000004275000-000004276fff size: 00002000
+	    [   131] F range: 000004281000-000004281fff size: 00001000
+	    [   132] F range: 00000429d000-0000042c6fff size: 0002a000
+	    [   133] F range: 0000042c8000-0000042c8fff size: 00001000
+	    [   134] F range: 0000042d1000-0000042d4fff size: 00004000
+	    [   135] ALLOC: txg 257 pass 1
+	    [   136] A range: 0000043d6000-0000043d6fff size: 00001000
+	    [   137] A range: 0000043dd000-0000043ddfff size: 00001000
+	    [   138] A range: 0000043df000-0000043dffff size: 00001000
+	    [   139] A range: 0000043e5000-0000043f6fff size: 00012000
+	    [   140] A range: 0000043f8000-0000043f8fff size: 00001000
+	    [   141] A range: 000004401000-000004402fff size: 00002000
+	    [   142] A range: 000004406000-00000440efff size: 00009000
+	    [   143] A range: 000004410000-000004410fff size: 00001000
+	    [   144] A range: 000004412000-000004412fff size: 00001000
+	    [   145] A range: 000004418000-00000441afff size: 00003000
+	    [   146] A range: 00000441d000-00000443cfff size: 00020000
+	    [   147] FREE: txg 257 pass 1
+	    [   148] F range: 000004277000-000004277fff size: 00001000
+	    [   149] F range: 000004284000-000004284fff size: 00001000
+	    [   150] F range: 0000042e8000-0000042e8fff size: 00001000
+	    [   151] F range: 0000042ea000-0000042eafff size: 00001000
+	    [   152] F range: 000004304000-00000431afff size: 00017000
+	    [   153] F range: 000004346000-00000434dfff size: 00008000
+	    [   154] F range: 000004355000-000004355fff size: 00001000
+	    [   155] F range: 000004358000-000004358fff size: 00001000
+	    [   156] F range: 000004373000-000004389fff size: 00017000
+	    [   157] F range: 00000438e000-00000439ffff size: 00012000
+	    [   158] F range: 0000043a1000-0000043a2fff size: 00002000
+	    [   159] F range: 0000043a8000-0000043aafff size: 00003000
+	    [   160] F range: 0000043ad000-0000043aefff size: 00002000
+	    [   161] F range: 0000043b0000-0000043b4fff size: 00005000
+	    [   162] F range: 0000043b6000-0000043b7fff size: 00002000
+	    [   163] F range: 0000043b9000-0000043c0fff size: 00008000
+	    [   164] F range: 0000043c2000-0000043c3fff size: 00002000
+	    [   165] ALLOC: txg 275 pass 1
+	    [   166] A range: 00000400d000-00000400efff size: 00002000
+	    [   167] A range: 00000438e000-0000043adfff size: 00020000
+	    [   168] A range: 0000043b0000-0000043b7fff size: 00008000
+	    [   169] A range: 0000043b9000-0000043c0fff size: 00008000
+	    [   170] A range: 0000043c2000-0000043d1fff size: 00010000
+	    [   171] A range: 00000443d000-000004465fff size: 00029000
+	    [   172] A range: 000004468000-000004468fff size: 00001000
+	    [   173] A range: 00000446e000-00000446efff size: 00001000
+	    [   174] A range: 000004472000-000004473fff size: 00002000
+	    [   175] A range: 000004475000-00000447dfff size: 00009000
+	    [   176] A range: 00000447f000-00000447ffff size: 00001000
+	    [   177] A range: 000004487000-000004488fff size: 00002000
+	    [   178] A range: 00000448c000-000004490fff size: 00005000
+	    [   179] A range: 000004492000-000004494fff size: 00003000
+	    [   180] A range: 000004496000-000004497fff size: 00002000
+	    [   181] A range: 00000449a000-00000449afff size: 00001000
+	    [   182] A range: 00000449c000-00000449ffff size: 00004000
+	    [   183] A range: 0000044a4000-0000044b0fff size: 0000d000
+	    [   184] FREE: txg 275 pass 1
+	    [   185] F range: 00000423f000-00000423ffff size: 00001000
+	    [   186] F range: 000004241000-000004242fff size: 00002000
+	    [   187] F range: 000004245000-000004247fff size: 00003000
+	    [   188] F range: 00000424a000-00000424cfff size: 00003000
+	    [   189] F range: 000004250000-000004250fff size: 00001000
+	    [   190] F range: 000004252000-000004252fff size: 00001000
+	    [   191] F range: 00000425a000-00000425afff size: 00001000
+	    [   192] F range: 0000043c1000-0000043c1fff size: 00001000
+	    [   193] F range: 0000043dd000-0000043ddfff size: 00001000
+	    [   194] F range: 0000043df000-0000043dffff size: 00001000
+	    [   195] F range: 0000043e5000-0000043f6fff size: 00012000
+	    [   196] F range: 0000043f8000-0000043f8fff size: 00001000
+	    [   197] F range: 000004401000-000004402fff size: 00002000
+	    [   198] F range: 000004406000-00000440efff size: 00009000
+	    [   199] F range: 000004410000-000004410fff size: 00001000
+	    [   200] F range: 000004418000-00000441afff size: 00003000
+	    [   201] F range: 000004430000-00000443cfff size: 0000d000
+	    [   202] ALLOC: txg 284 pass 1
+	    [   203] A range: 00000400f000-000004010fff size: 00002000
+	    [   204] A range: 0000044b1000-0000044bafff size: 0000a000
+	    [   205] FREE: txg 284 pass 1
+	    [   206] F range: 00000400d000-00000400efff size: 00002000
+	    [   207] F range: 00000446e000-00000446efff size: 00001000
+	    [   208] F range: 0000044a5000-0000044a6fff size: 00002000
+	    [   209] F range: 0000044a8000-0000044a8fff size: 00001000
+	    [   210] F range: 0000044aa000-0000044adfff size: 00004000
+	    [   211] F range: 0000044af000-0000044affff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      5   offset      5000000   spacemap    164   free    10.9M
+space map object 164:
+  smp_length = 0x8e0
+  smp_alloc = 0x518000
+	    [     0] ALLOC: txg 41 pass 1
+	    [     1] A range: 000005000000-00000502ffff size: 00030000
+	    [     2] A range: 000005034000-000005043fff size: 00010000
+	    [     3] A range: 000005048000-00000505dfff size: 00016000
+	    [     4] A range: 000005064000-000005064fff size: 00001000
+	    [     5] A range: 000005068000-0000051d8fff size: 00171000
+	    [     6] A range: 0000051db000-0000051dcfff size: 00002000
+	    [     7] A range: 0000051de000-0000051defff size: 00001000
+	    [     8] A range: 0000051e2000-0000051e2fff size: 00001000
+	    [     9] A range: 0000051e6000-0000051edfff size: 00008000
+	    [    10] A range: 0000051f3000-0000051f3fff size: 00001000
+	    [    11] A range: 0000051f5000-0000051f5fff size: 00001000
+	    [    12] A range: 000005207000-000005208fff size: 00002000
+	    [    13] A range: 00000520a000-00000520afff size: 00001000
+	    [    14] A range: 00000520d000-0000052cbfff size: 000bf000
+	    [    15] A range: 0000052cd000-0000052cdfff size: 00001000
+	    [    16] A range: 0000052d3000-0000052d4fff size: 00002000
+	    [    17] A range: 0000052d8000-000005313fff size: 0003c000
+	    [    18] ALLOC: txg 63 pass 1
+	    [    19] A range: 0000052ce000-0000052d1fff size: 00004000
+	    [    20] A range: 000005314000-00000534ffff size: 0003c000
+	    [    21] A range: 000005362000-000005365fff size: 00004000
+	    [    22] A range: 000005368000-00000536dfff size: 00006000
+	    [    23] A range: 000005370000-000005371fff size: 00002000
+	    [    24] A range: 00000537a000-00000537dfff size: 00004000
+	    [    25] A range: 000005380000-000005380fff size: 00001000
+	    [    26] A range: 000005382000-000005382fff size: 00001000
+	    [    27] A range: 000005385000-0000053a4fff size: 00020000
+	    [    28] A range: 0000053b6000-0000053b7fff size: 00002000
+	    [    29] A range: 0000053bb000-0000053bcfff size: 00002000
+	    [    30] A range: 0000053be000-0000053befff size: 00001000
+	    [    31] A range: 0000053c3000-000005408fff size: 00046000
+	    [    32] A range: 000005410000-000005410fff size: 00001000
+	    [    33] A range: 000005413000-000005413fff size: 00001000
+	    [    34] A range: 000005416000-00000541dfff size: 00008000
+	    [    35] A range: 00000541f000-00000541ffff size: 00001000
+	    [    36] A range: 000005427000-000005429fff size: 00003000
+	    [    37] A range: 00000542b000-000005467fff size: 0003d000
+	    [    38] FREE: txg 63 pass 1
+	    [    39] F range: 000005064000-000005064fff size: 00001000
+	    [    40] F range: 0000051c4000-0000051d4fff size: 00011000
+	    [    41] F range: 0000051db000-0000051dcfff size: 00002000
+	    [    42] F range: 0000051de000-0000051defff size: 00001000
+	    [    43] F range: 0000051e2000-0000051e2fff size: 00001000
+	    [    44] F range: 0000051f3000-0000051f3fff size: 00001000
+	    [    45] F range: 0000051f5000-0000051f5fff size: 00001000
+	    [    46] F range: 000005207000-000005208fff size: 00002000
+	    [    47] F range: 00000520a000-00000520afff size: 00001000
+	    [    48] F range: 00000520f000-00000520ffff size: 00001000
+	    [    49] F range: 0000052c1000-0000052c3fff size: 00003000
+	    [    50] F range: 0000052c7000-0000052cbfff size: 00005000
+	    [    51] F range: 0000052cd000-0000052cdfff size: 00001000
+	    [    52] F range: 0000052d3000-0000052d4fff size: 00002000
+	    [    53] F range: 0000052f8000-00000530cfff size: 00015000
+	    [    54] F range: 00000530e000-00000530efff size: 00001000
+	    [    55] F range: 000005310000-000005313fff size: 00004000
+	    [    56] ALLOC: txg 82 pass 1
+	    [    57] A range: 000005409000-00000540cfff size: 00004000
+	    [    58] A range: 000005420000-000005423fff size: 00004000
+	    [    59] A range: 000005468000-00000549ffff size: 00038000
+	    [    60] A range: 0000054b2000-0000054b5fff size: 00004000
+	    [    61] A range: 0000054b8000-0000054b8fff size: 00001000
+	    [    62] A range: 0000054ba000-0000054bafff size: 00001000
+	    [    63] A range: 0000054bf000-0000054bffff size: 00001000
+	    [    64] A range: 0000054c1000-0000054c1fff size: 00001000
+	    [    65] A range: 0000054c9000-0000054ccfff size: 00004000
+	    [    66] A range: 0000054ce000-0000054cffff size: 00002000
+	    [    67] A range: 0000054d4000-000005504fff size: 00031000
+	    [    68] A range: 000005509000-00000550bfff size: 00003000
+	    [    69] A range: 000005510000-000005559fff size: 0004a000
+	    [    70] A range: 000005561000-000005562fff size: 00002000
+	    [    71] A range: 000005566000-00000556efff size: 00009000
+	    [    72] A range: 000005570000-000005570fff size: 00001000
+	    [    73] A range: 000005576000-000005576fff size: 00001000
+	    [    74] A range: 000005578000-000005579fff size: 00002000
+	    [    75] A range: 00000557b000-000005597fff size: 0001d000
+	    [    76] FREE: txg 82 pass 1
+	    [    77] F range: 00000530f000-00000530ffff size: 00001000
+	    [    78] F range: 000005368000-000005368fff size: 00001000
+	    [    79] F range: 00000536d000-00000536dfff size: 00001000
+	    [    80] F range: 000005371000-000005371fff size: 00001000
+	    [    81] F range: 000005380000-000005380fff size: 00001000
+	    [    82] F range: 000005382000-000005382fff size: 00001000
+	    [    83] F range: 0000053bb000-0000053bcfff size: 00002000
+	    [    84] F range: 0000053be000-0000053befff size: 00001000
+	    [    85] F range: 0000053f7000-000005408fff size: 00012000
+	    [    86] F range: 000005410000-000005410fff size: 00001000
+	    [    87] F range: 000005413000-000005413fff size: 00001000
+	    [    88] F range: 000005416000-00000541dfff size: 00008000
+	    [    89] F range: 00000541f000-00000541ffff size: 00001000
+	    [    90] F range: 000005427000-000005429fff size: 00003000
+	    [    91] F range: 000005455000-000005467fff size: 00013000
+	    [    92] ALLOC: txg 95 pass 1
+	    [    93] A range: 00000559a000-00000559afff size: 00001000
+	    [    94] A range: 0000055a2000-0000055a3fff size: 00002000
+	    [    95] A range: 0000055ab000-0000055abfff size: 00001000
+	    [    96] A range: 0000055ad000-0000055adfff size: 00001000
+	    [    97] A range: 0000055b3000-0000055b4fff size: 00002000
+	    [    98] A range: 0000055bb000-0000055bbfff size: 00001000
+	    [    99] A range: 0000055c0000-0000055c0fff size: 00001000
+	    [   100] A range: 0000055c3000-0000055c3fff size: 00001000
+	    [   101] A range: 0000055c9000-0000055c9fff size: 00001000
+	    [   102] A range: 0000055cc000-0000055ccfff size: 00001000
+	    [   103] A range: 0000055d0000-0000055d1fff size: 00002000
+	    [   104] A range: 0000055d4000-0000055edfff size: 0001a000
+	    [   105] A range: 0000055ef000-0000055f5fff size: 00007000
+	    [   106] FREE: txg 95 pass 1
+	    [   107] F range: 0000054b8000-0000054b8fff size: 00001000
+	    [   108] F range: 0000054ba000-0000054bafff size: 00001000
+	    [   109] F range: 0000054ce000-0000054cffff size: 00002000
+	    [   110] F range: 000005509000-00000550bfff size: 00003000
+	    [   111] F range: 000005561000-000005562fff size: 00002000
+	    [   112] F range: 000005576000-000005576fff size: 00001000
+	    [   113] F range: 000005578000-000005579fff size: 00002000
+	    [   114] F range: 00000557c000-00000557cfff size: 00001000
+	    [   115] F range: 000005581000-000005581fff size: 00001000
+	    [   116] F range: 000005586000-000005586fff size: 00001000
+	    [   117] F range: 00000558c000-00000558dfff size: 00002000
+	    [   118] F range: 00000558f000-00000558ffff size: 00001000
+	    [   119] F range: 000005591000-000005591fff size: 00001000
+	    [   120] F range: 000005593000-000005597fff size: 00005000
+	    [   121] ALLOC: txg 124 pass 1
+	    [   122] A range: 00000555a000-000005565fff size: 0000c000
+	    [   123] A range: 000005571000-000005578fff size: 00008000
+	    [   124] A range: 000005593000-000005599fff size: 00007000
+	    [   125] A range: 00000559b000-0000055a1fff size: 00007000
+	    [   126] A range: 0000055a4000-0000055aafff size: 00007000
+	    [   127] A range: 0000055ac000-0000055acfff size: 00001000
+	    [   128] A range: 0000055ae000-0000055affff size: 00002000
+	    [   129] A range: 0000055b5000-0000055b7fff size: 00003000
+	    [   130] A range: 0000055bc000-0000055bffff size: 00004000
+	    [   131] A range: 0000055c1000-0000055c2fff size: 00002000
+	    [   132] A range: 0000055c4000-0000055c7fff size: 00004000
+	    [   133] A range: 000005611000-000005612fff size: 00002000
+	    [   134] A range: 000005617000-000005617fff size: 00001000
+	    [   135] A range: 000005629000-00000562afff size: 00002000
+	    [   136] A range: 00000562c000-000005636fff size: 0000b000
+	    [   137] A range: 000005645000-000005646fff size: 00002000
+	    [   138] A range: 000005667000-000005667fff size: 00001000
+	    [   139] A range: 000005669000-000005669fff size: 00001000
+	    [   140] A range: 000005678000-000005678fff size: 00001000
+	    [   141] A range: 00000567e000-000005680fff size: 00003000
+	    [   142] A range: 000005684000-000005695fff size: 00012000
+	    [   143] A range: 000005697000-000005697fff size: 00001000
+	    [   144] A range: 00000569d000-00000569efff size: 00002000
+	    [   145] A range: 0000056a5000-0000056a5fff size: 00001000
+	    [   146] A range: 0000056a7000-0000056a7fff size: 00001000
+	    [   147] A range: 0000056ac000-0000056b6fff size: 0000b000
+	    [   148] A range: 0000056b8000-0000056b8fff size: 00001000
+	    [   149] A range: 0000056ba000-0000056bffff size: 00006000
+	    [   150] A range: 0000056c2000-0000056c2fff size: 00001000
+	    [   151] A range: 0000056c4000-0000056c4fff size: 00001000
+	    [   152] A range: 0000056c8000-0000056c9fff size: 00002000
+	    [   153] A range: 0000056cc000-0000056ccfff size: 00001000
+	    [   154] A range: 0000056d0000-0000056d6fff size: 00007000
+	    [   155] A range: 0000056d8000-0000056e5fff size: 0000e000
+	    [   156] FREE: txg 124 pass 1
+	    [   157] F range: 00000530d000-00000530dfff size: 00001000
+	    [   158] F range: 000005580000-000005580fff size: 00001000
+	    [   159] F range: 0000055b3000-0000055b3fff size: 00001000
+	    [   160] F range: 0000055d0000-0000055d1fff size: 00002000
+	    [   161] F range: 0000055d4000-0000055edfff size: 0001a000
+	    [   162] F range: 0000055f0000-0000055f5fff size: 00006000
+	    [   163] ALLOC: txg 145 pass 1
+	    [   164] A range: 0000055cd000-0000055ecfff size: 00020000
+	    [   165] A range: 0000055f0000-00000560ffff size: 00020000
+	    [   166] A range: 0000056e6000-000005718fff size: 00033000
+	    [   167] A range: 000005720000-000005720fff size: 00001000
+	    [   168] A range: 000005722000-000005723fff size: 00002000
+	    [   169] A range: 000005728000-000005739fff size: 00012000
+	    [   170] A range: 00000573c000-00000573dfff size: 00002000
+	    [   171] A range: 000005742000-000005742fff size: 00001000
+	    [   172] A range: 000005745000-000005745fff size: 00001000
+	    [   173] A range: 000005749000-000005751fff size: 00009000
+	    [   174] A range: 000005753000-000005754fff size: 00002000
+	    [   175] A range: 00000575b000-00000575bfff size: 00001000
+	    [   176] A range: 00000575f000-000005760fff size: 00002000
+	    [   177] A range: 000005762000-000005765fff size: 00004000
+	    [   178] A range: 000005769000-00000576bfff size: 00003000
+	    [   179] A range: 00000576d000-00000576ffff size: 00003000
+	    [   180] A range: 000005771000-000005772fff size: 00002000
+	    [   181] A range: 000005774000-000005775fff size: 00002000
+	    [   182] A range: 00000577a000-000005786fff size: 0000d000
+	    [   183] FREE: txg 145 pass 1
+	    [   184] F range: 00000557d000-00000557dfff size: 00001000
+	    [   185] F range: 00000557f000-00000557ffff size: 00001000
+	    [   186] F range: 000005582000-000005582fff size: 00001000
+	    [   187] F range: 000005584000-000005585fff size: 00002000
+	    [   188] F range: 000005588000-000005589fff size: 00002000
+	    [   189] F range: 00000558b000-00000558bfff size: 00001000
+	    [   190] F range: 00000558e000-00000558efff size: 00001000
+	    [   191] F range: 000005590000-000005590fff size: 00001000
+	    [   192] F range: 000005592000-000005592fff size: 00001000
+	    [   193] F range: 0000055c9000-0000055c9fff size: 00001000
+	    [   194] F range: 000005611000-000005612fff size: 00002000
+	    [   195] F range: 000005629000-00000562afff size: 00002000
+	    [   196] F range: 000005645000-000005646fff size: 00002000
+	    [   197] F range: 000005667000-000005667fff size: 00001000
+	    [   198] F range: 000005669000-000005669fff size: 00001000
+	    [   199] F range: 000005678000-000005678fff size: 00001000
+	    [   200] F range: 00000567e000-000005680fff size: 00003000
+	    [   201] F range: 000005684000-000005695fff size: 00012000
+	    [   202] F range: 000005697000-000005697fff size: 00001000
+	    [   203] F range: 0000056a5000-0000056a5fff size: 00001000
+	    [   204] F range: 0000056a7000-0000056a7fff size: 00001000
+	    [   205] F range: 0000056ac000-0000056b6fff size: 0000b000
+	    [   206] F range: 0000056b8000-0000056b8fff size: 00001000
+	    [   207] F range: 0000056ba000-0000056bffff size: 00006000
+	    [   208] F range: 0000056c2000-0000056c2fff size: 00001000
+	    [   209] F range: 0000056c4000-0000056c4fff size: 00001000
+	    [   210] F range: 0000056c8000-0000056c8fff size: 00001000
+	    [   211] F range: 0000056d2000-0000056d6fff size: 00005000
+	    [   212] F range: 0000056d8000-0000056ddfff size: 00006000
+	    [   213] F range: 0000056e0000-0000056e5fff size: 00006000
+	    [   214] ALLOC: txg 164 pass 1
+	    [   215] A range: 000005788000-000005788fff size: 00001000
+	    [   216] A range: 000005791000-000005791fff size: 00001000
+	    [   217] A range: 00000579e000-00000579ffff size: 00002000
+	    [   218] A range: 0000057a1000-0000057a1fff size: 00001000
+	    [   219] A range: 0000057aa000-0000057aafff size: 00001000
+	    [   220] A range: 0000057ad000-0000057aefff size: 00002000
+	    [   221] A range: 0000057b0000-0000057b1fff size: 00002000
+	    [   222] A range: 0000057b8000-0000057b8fff size: 00001000
+	    [   223] A range: 0000057ba000-0000057bafff size: 00001000
+	    [   224] A range: 0000057c0000-0000057c0fff size: 00001000
+	    [   225] A range: 0000057c2000-0000057c3fff size: 00002000
+	    [   226] A range: 0000057c5000-0000057c6fff size: 00002000
+	    [   227] A range: 0000057ca000-0000057d5fff size: 0000c000
+	    [   228] FREE: txg 164 pass 1
+	    [   229] F range: 0000055a3000-0000055a3fff size: 00001000
+	    [   230] F range: 0000055bb000-0000055bbfff size: 00001000
+	    [   231] F range: 00000569d000-00000569dfff size: 00001000
+	    [   232] F range: 0000056cc000-0000056ccfff size: 00001000
+	    [   233] F range: 0000056de000-0000056dffff size: 00002000
+	    [   234] F range: 000005720000-000005720fff size: 00001000
+	    [   235] F range: 000005722000-000005723fff size: 00002000
+	    [   236] F range: 00000573d000-00000573dfff size: 00001000
+	    [   237] F range: 000005742000-000005742fff size: 00001000
+	    [   238] F range: 000005745000-000005745fff size: 00001000
+	    [   239] F range: 00000575b000-00000575bfff size: 00001000
+	    [   240] F range: 00000575f000-000005760fff size: 00002000
+	    [   241] F range: 000005763000-000005763fff size: 00001000
+	    [   242] F range: 00000576d000-00000576dfff size: 00001000
+	    [   243] F range: 000005771000-000005771fff size: 00001000
+	    [   244] F range: 00000577a000-00000577bfff size: 00002000
+	    [   245] F range: 00000577d000-000005786fff size: 0000a000
+	    [   246] ALLOC: txg 184 pass 1
+	    [   247] A range: 0000057d7000-0000057d8fff size: 00002000
+	    [   248] A range: 0000057e1000-0000057e1fff size: 00001000
+	    [   249] A range: 0000057f6000-0000057f6fff size: 00001000
+	    [   250] A range: 0000057fe000-0000057fefff size: 00001000
+	    [   251] A range: 000005800000-000005800fff size: 00001000
+	    [   252] FREE: txg 184 pass 1
+	    [   253] F range: 00000569e000-00000569efff size: 00001000
+	    [   254] F range: 0000056c9000-0000056c9fff size: 00001000
+	    [   255] F range: 00000577c000-00000577cfff size: 00001000
+	    [   256] F range: 000005788000-000005788fff size: 00001000
+	    [   257] F range: 000005791000-000005791fff size: 00001000
+	    [   258] F range: 00000579e000-00000579ffff size: 00002000
+	    [   259] F range: 0000057a1000-0000057a1fff size: 00001000
+	    [   260] F range: 0000057aa000-0000057aafff size: 00001000
+	    [   261] F range: 0000057ad000-0000057aefff size: 00002000
+	    [   262] F range: 0000057b0000-0000057b1fff size: 00002000
+	    [   263] F range: 0000057b8000-0000057b8fff size: 00001000
+	    [   264] F range: 0000057ba000-0000057bafff size: 00001000
+	    [   265] F range: 0000057c0000-0000057c0fff size: 00001000
+	    [   266] F range: 0000057c2000-0000057c2fff size: 00001000
+	    [   267] F range: 0000057c5000-0000057c6fff size: 00002000
+	    [   268] F range: 0000057ca000-0000057cafff size: 00001000
+	    [   269] F range: 0000057cc000-0000057d5fff size: 0000a000
+	    [   270] FREE: txg 202 pass 1
+	    [   271] F range: 0000057d7000-0000057d7fff size: 00001000
+	    [   272] F range: 0000057e1000-0000057e1fff size: 00001000
+	    [   273] F range: 0000057fe000-0000057fefff size: 00001000
+	    [   274] F range: 000005800000-000005800fff size: 00001000
+	    [   275] FREE: txg 220 pass 1
+	    [   276] F range: 000005762000-000005762fff size: 00001000
+	    [   277] F range: 000005764000-000005765fff size: 00002000
+	    [   278] F range: 000005769000-00000576bfff size: 00003000
+	    [   279] F range: 00000576e000-00000576ffff size: 00002000
+	    [   280] F range: 000005772000-000005772fff size: 00001000
+	    [   281] F range: 000005774000-000005775fff size: 00002000
+	    [   282] F range: 0000057d8000-0000057d8fff size: 00001000
+	    [   283] F range: 0000057f6000-0000057f6fff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      6   offset      6000000   spacemap    163   free    16.0M
+space map object 163:
+  smp_length = 0x2e8
+  smp_alloc = 0x5000
+	    [     0] ALLOC: txg 45 pass 1
+	    [     1] A range: 000006007000-000006007fff size: 00001000
+	    [     2] A range: 000006010000-000006011fff size: 00002000
+	    [     3] A range: 000006013000-000006013fff size: 00001000
+	    [     4] A range: 00000601d000-00000601dfff size: 00001000
+	    [     5] A range: 00000601f000-00000601ffff size: 00001000
+	    [     6] A range: 000006028000-000006029fff size: 00002000
+	    [     7] A range: 000006033000-000006034fff size: 00002000
+	    [     8] A range: 00000603c000-00000603cfff size: 00001000
+	    [     9] A range: 00000603e000-00000603efff size: 00001000
+	    [    10] A range: 000006043000-00000604ffff size: 0000d000
+	    [    11] ALLOC: txg 67 pass 1
+	    [    12] A range: 000006056000-000006056fff size: 00001000
+	    [    13] A range: 000006058000-000006058fff size: 00001000
+	    [    14] A range: 000006060000-000006061fff size: 00002000
+	    [    15] A range: 000006063000-000006063fff size: 00001000
+	    [    16] A range: 00000606f000-00000606ffff size: 00001000
+	    [    17] A range: 000006072000-000006072fff size: 00001000
+	    [    18] A range: 00000607c000-00000607dfff size: 00002000
+	    [    19] A range: 000006086000-000006086fff size: 00001000
+	    [    20] A range: 000006089000-000006089fff size: 00001000
+	    [    21] A range: 00000608c000-000006097fff size: 0000c000
+	    [    22] FREE: txg 67 pass 1
+	    [    23] F range: 000006007000-000006007fff size: 00001000
+	    [    24] F range: 000006010000-000006011fff size: 00002000
+	    [    25] F range: 000006013000-000006013fff size: 00001000
+	    [    26] F range: 00000601d000-00000601dfff size: 00001000
+	    [    27] F range: 00000601f000-00000601ffff size: 00001000
+	    [    28] F range: 000006028000-000006029fff size: 00002000
+	    [    29] F range: 000006033000-000006034fff size: 00002000
+	    [    30] F range: 00000603e000-00000603efff size: 00001000
+	    [    31] F range: 000006043000-00000604ffff size: 0000d000
+	    [    32] ALLOC: txg 85 pass 1
+	    [    33] A range: 00000609d000-00000609efff size: 00002000
+	    [    34] A range: 0000060a7000-0000060a9fff size: 00003000
+	    [    35] A range: 0000060b5000-0000060b6fff size: 00002000
+	    [    36] A range: 0000060bf000-0000060bffff size: 00001000
+	    [    37] A range: 0000060c1000-0000060c1fff size: 00001000
+	    [    38] A range: 0000060c4000-0000060c4fff size: 00001000
+	    [    39] A range: 0000060c6000-0000060c9fff size: 00004000
+	    [    40] A range: 0000060cb000-0000060cefff size: 00004000
+	    [    41] A range: 0000060d0000-0000060d9fff size: 0000a000
+	    [    42] A range: 0000060db000-0000060dbfff size: 00001000
+	    [    43] A range: 0000060e0000-0000060ebfff size: 0000c000
+	    [    44] FREE: txg 85 pass 1
+	    [    45] F range: 000006056000-000006056fff size: 00001000
+	    [    46] F range: 000006058000-000006058fff size: 00001000
+	    [    47] F range: 000006060000-000006061fff size: 00002000
+	    [    48] F range: 000006063000-000006063fff size: 00001000
+	    [    49] F range: 00000606f000-00000606ffff size: 00001000
+	    [    50] F range: 000006072000-000006072fff size: 00001000
+	    [    51] F range: 00000607c000-00000607dfff size: 00002000
+	    [    52] F range: 000006086000-000006086fff size: 00001000
+	    [    53] F range: 000006089000-000006089fff size: 00001000
+	    [    54] F range: 00000608c000-000006097fff size: 0000c000
+	    [    55] ALLOC: txg 99 pass 1
+	    [    56] A range: 0000060ec000-0000060ecfff size: 00001000
+	    [    57] A range: 0000060f4000-0000060f4fff size: 00001000
+	    [    58] A range: 0000060f6000-0000060f6fff size: 00001000
+	    [    59] A range: 0000060fc000-0000060fdfff size: 00002000
+	    [    60] A range: 000006104000-000006104fff size: 00001000
+	    [    61] A range: 000006109000-000006109fff size: 00001000
+	    [    62] A range: 00000610c000-00000610cfff size: 00001000
+	    [    63] FREE: txg 99 pass 1
+	    [    64] F range: 00000609d000-00000609efff size: 00002000
+	    [    65] F range: 0000060a7000-0000060a9fff size: 00003000
+	    [    66] F range: 0000060b5000-0000060b6fff size: 00002000
+	    [    67] F range: 0000060bf000-0000060bffff size: 00001000
+	    [    68] F range: 0000060c1000-0000060c1fff size: 00001000
+	    [    69] F range: 0000060d5000-0000060d6fff size: 00002000
+	    [    70] F range: 0000060d8000-0000060d8fff size: 00001000
+	    [    71] F range: 0000060e0000-0000060ebfff size: 0000c000
+	    [    72] FREE: txg 128 pass 1
+	    [    73] F range: 00000603c000-00000603cfff size: 00001000
+	    [    74] F range: 0000060c9000-0000060c9fff size: 00001000
+	    [    75] F range: 0000060f4000-0000060f4fff size: 00001000
+	    [    76] F range: 0000060f6000-0000060f6fff size: 00001000
+	    [    77] F range: 0000060fc000-0000060fdfff size: 00002000
+	    [    78] F range: 000006109000-000006109fff size: 00001000
+	    [    79] F range: 00000610c000-00000610cfff size: 00001000
+	    [    80] FREE: txg 159 pass 1
+	    [    81] F range: 0000060c6000-0000060c6fff size: 00001000
+	    [    82] F range: 0000060c8000-0000060c8fff size: 00001000
+	    [    83] F range: 0000060cb000-0000060cbfff size: 00001000
+	    [    84] F range: 0000060cd000-0000060cefff size: 00002000
+	    [    85] F range: 0000060d1000-0000060d2fff size: 00002000
+	    [    86] F range: 0000060d4000-0000060d4fff size: 00001000
+	    [    87] F range: 0000060d7000-0000060d7fff size: 00001000
+	    [    88] F range: 0000060d9000-0000060d9fff size: 00001000
+	    [    89] F range: 0000060db000-0000060dbfff size: 00001000
+	    [    90] FREE: txg 173 pass 1
+	    [    91] F range: 0000060ec000-0000060ecfff size: 00001000
+	    [    92] F range: 000006104000-000006104fff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      7   offset      7000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      8   offset      8000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      9   offset      9000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     10   offset      a000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     11   offset      b000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     12   offset      c000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     13   offset      d000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     14   offset      e000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+
+	vdev          1	  metaslab shift    0
+	metaslabs     0   offset                spacemap          free        
+	---------------   -------------------   ---------------   ------------
+
+	vdev          2	  metaslab shift   24   ms_unflushed_phys object 398
+	metaslabs    15   offset                spacemap          free        
+	---------------   -------------------   ---------------   ------------
+	metaslab      0   offset            0   spacemap    399   free    12.8M
+space map object 399:
+  smp_length = 0x8c8
+  smp_alloc = 0x327000
+	    [     0] ALLOC: txg 106 pass 1
+	    [     1] A range: 000000002000-000000002fff size: 00001000
+	    [     2] A range: 000000005000-000000005fff size: 00001000
+	    [     3] A range: 000000009000-00000000afff size: 00002000
+	    [     4] A range: 00000000d000-00000002cfff size: 00020000
+	    [     5] A range: 000000048000-00000004afff size: 00003000
+	    [     6] A range: 00000004f000-0000000a0fff size: 00052000
+	    [     7] A range: 0000000a2000-0000000a2fff size: 00001000
+	    [     8] A range: 0000000aa000-0000000abfff size: 00002000
+	    [     9] A range: 0000000af000-0000000b7fff size: 00009000
+	    [    10] A range: 0000000b9000-0000000b9fff size: 00001000
+	    [    11] A range: 0000000bc000-0000000bcfff size: 00001000
+	    [    12] A range: 0000000c3000-0000000c4fff size: 00002000
+	    [    13] A range: 0000000c6000-000000105fff size: 00040000
+	    [    14] ALLOC: txg 135 pass 1
+	    [    15] A range: 000000000000-000000001fff size: 00002000
+	    [    16] A range: 0000000a3000-0000000a6fff size: 00004000
+	    [    17] A range: 0000000bd000-0000000c0fff size: 00004000
+	    [    18] A range: 000000106000-00000013dfff size: 00038000
+	    [    19] A range: 000000159000-000000159fff size: 00001000
+	    [    20] A range: 00000015b000-00000015bfff size: 00001000
+	    [    21] A range: 000000170000-000000172fff size: 00003000
+	    [    22] A range: 000000176000-000000195fff size: 00020000
+	    [    23] A range: 0000001af000-0000001b0fff size: 00002000
+	    [    24] A range: 0000001db000-0000001dbfff size: 00001000
+	    [    25] A range: 0000001de000-0000001defff size: 00001000
+	    [    26] A range: 0000001e2000-0000001e2fff size: 00001000
+	    [    27] A range: 0000001ef000-0000001f0fff size: 00002000
+	    [    28] A range: 0000001f7000-000000209fff size: 00013000
+	    [    29] A range: 000000211000-000000211fff size: 00001000
+	    [    30] A range: 000000213000-000000214fff size: 00002000
+	    [    31] A range: 000000219000-00000022afff size: 00012000
+	    [    32] A range: 00000022d000-00000022efff size: 00002000
+	    [    33] A range: 000000233000-000000233fff size: 00001000
+	    [    34] A range: 000000236000-000000236fff size: 00001000
+	    [    35] A range: 00000023a000-000000241fff size: 00008000
+	    [    36] A range: 000000243000-000000251fff size: 0000f000
+	    [    37] FREE: txg 135 pass 1
+	    [    38] F range: 000000009000-00000000afff size: 00002000
+	    [    39] F range: 000000049000-00000004afff size: 00002000
+	    [    40] F range: 00000008f000-0000000a0fff size: 00012000
+	    [    41] F range: 0000000a2000-0000000a2fff size: 00001000
+	    [    42] F range: 0000000aa000-0000000abfff size: 00002000
+	    [    43] F range: 0000000af000-0000000affff size: 00001000
+	    [    44] F range: 0000000b2000-0000000b7fff size: 00006000
+	    [    45] F range: 0000000b9000-0000000b9fff size: 00001000
+	    [    46] F range: 0000000bc000-0000000bcfff size: 00001000
+	    [    47] F range: 0000000c3000-0000000c4fff size: 00002000
+	    [    48] F range: 0000000f1000-000000105fff size: 00015000
+	    [    49] ALLOC: txg 162 pass 1
+	    [    50] A range: 000000252000-000000252fff size: 00001000
+	    [    51] A range: 000000254000-000000255fff size: 00002000
+	    [    52] A range: 000000259000-00000025bfff size: 00003000
+	    [    53] A range: 00000025d000-00000025ffff size: 00003000
+	    [    54] A range: 000000262000-000000262fff size: 00001000
+	    [    55] A range: 000000264000-000000265fff size: 00002000
+	    [    56] A range: 00000026a000-00000026cfff size: 00003000
+	    [    57] A range: 00000026e000-00000026efff size: 00001000
+	    [    58] A range: 000000276000-000000276fff size: 00001000
+	    [    59] A range: 000000278000-000000278fff size: 00001000
+	    [    60] A range: 000000281000-000000283fff size: 00003000
+	    [    61] A range: 000000289000-000000289fff size: 00001000
+	    [    62] A range: 00000028e000-00000028ffff size: 00002000
+	    [    63] A range: 000000291000-000000291fff size: 00001000
+	    [    64] A range: 00000029a000-00000029bfff size: 00002000
+	    [    65] A range: 00000029d000-0000002abfff size: 0000f000
+	    [    66] FREE: txg 162 pass 1
+	    [    67] F range: 000000002000-000000002fff size: 00001000
+	    [    68] F range: 000000159000-000000159fff size: 00001000
+	    [    69] F range: 00000015b000-00000015bfff size: 00001000
+	    [    70] F range: 000000170000-000000172fff size: 00003000
+	    [    71] F range: 0000001af000-0000001affff size: 00001000
+	    [    72] F range: 0000001de000-0000001defff size: 00001000
+	    [    73] F range: 0000001ef000-0000001f0fff size: 00002000
+	    [    74] F range: 000000211000-000000211fff size: 00001000
+	    [    75] F range: 000000213000-000000214fff size: 00002000
+	    [    76] F range: 00000022e000-00000022efff size: 00001000
+	    [    77] F range: 000000233000-000000233fff size: 00001000
+	    [    78] F range: 000000236000-000000236fff size: 00001000
+	    [    79] F range: 000000245000-000000251fff size: 0000d000
+	    [    80] ALLOC: txg 177 pass 1
+	    [    81] A range: 00000013e000-000000175fff size: 00038000
+	    [    82] A range: 000000196000-00000019dfff size: 00008000
+	    [    83] A range: 0000002b2000-0000002b3fff size: 00002000
+	    [    84] A range: 0000002b5000-0000002b5fff size: 00001000
+	    [    85] A range: 0000002bb000-0000002bbfff size: 00001000
+	    [    86] A range: 0000002bf000-0000002c1fff size: 00003000
+	    [    87] A range: 0000002c7000-0000002c8fff size: 00002000
+	    [    88] A range: 0000002ca000-0000002cafff size: 00001000
+	    [    89] A range: 0000002d1000-0000002d1fff size: 00001000
+	    [    90] A range: 0000002d3000-000000303fff size: 00031000
+	    [    91] A range: 000000305000-000000305fff size: 00001000
+	    [    92] A range: 000000307000-000000307fff size: 00001000
+	    [    93] A range: 00000030f000-00000030ffff size: 00001000
+	    [    94] A range: 000000311000-000000329fff size: 00019000
+	    [    95] A range: 00000032f000-000000330fff size: 00002000
+	    [    96] A range: 000000337000-000000347fff size: 00011000
+	    [    97] A range: 00000034a000-00000034bfff size: 00002000
+	    [    98] A range: 000000354000-000000355fff size: 00002000
+	    [    99] A range: 000000357000-00000037bfff size: 00025000
+	    [   100] FREE: txg 177 pass 1
+	    [   101] F range: 0000001b0000-0000001b0fff size: 00001000
+	    [   102] F range: 0000001db000-0000001dbfff size: 00001000
+	    [   103] F range: 00000025d000-00000025dfff size: 00001000
+	    [   104] F range: 00000026a000-00000026cfff size: 00003000
+	    [   105] F range: 00000026e000-00000026efff size: 00001000
+	    [   106] F range: 000000276000-000000276fff size: 00001000
+	    [   107] F range: 000000278000-000000278fff size: 00001000
+	    [   108] F range: 000000281000-000000283fff size: 00003000
+	    [   109] F range: 000000289000-000000289fff size: 00001000
+	    [   110] F range: 00000028e000-00000028ffff size: 00002000
+	    [   111] F range: 000000291000-000000291fff size: 00001000
+	    [   112] F range: 00000029a000-00000029bfff size: 00002000
+	    [   113] F range: 00000029d000-0000002abfff size: 0000f000
+	    [   114] ALLOC: txg 195 pass 1
+	    [   115] A range: 00000037d000-00000037dfff size: 00001000
+	    [   116] A range: 00000037f000-00000037ffff size: 00001000
+	    [   117] A range: 000000388000-000000388fff size: 00001000
+	    [   118] A range: 000000391000-000000392fff size: 00002000
+	    [   119] A range: 0000003c3000-0000003e2fff size: 00020000
+	    [   120] A range: 0000003fc000-0000003fefff size: 00003000
+	    [   121] A range: 00000041a000-00000042cfff size: 00013000
+	    [   122] A range: 000000435000-000000436fff size: 00002000
+	    [   123] A range: 000000438000-000000438fff size: 00001000
+	    [   124] A range: 00000043b000-000000442fff size: 00008000
+	    [   125] A range: 000000444000-000000444fff size: 00001000
+	    [   126] A range: 000000447000-000000447fff size: 00001000
+	    [   127] A range: 00000044e000-00000044ffff size: 00002000
+	    [   128] A range: 000000451000-000000470fff size: 00020000
+	    [   129] FREE: txg 195 pass 1
+	    [   130] F range: 0000002b2000-0000002b2fff size: 00001000
+	    [   131] F range: 0000002b5000-0000002b5fff size: 00001000
+	    [   132] F range: 0000002bf000-0000002c1fff size: 00003000
+	    [   133] F range: 0000002c7000-0000002c7fff size: 00001000
+	    [   134] F range: 0000002ca000-0000002cafff size: 00001000
+	    [   135] F range: 0000002d1000-0000002d1fff size: 00001000
+	    [   136] F range: 0000002f3000-000000303fff size: 00011000
+	    [   137] F range: 000000305000-000000305fff size: 00001000
+	    [   138] F range: 00000030f000-00000030ffff size: 00001000
+	    [   139] F range: 000000311000-000000329fff size: 00019000
+	    [   140] F range: 000000330000-000000330fff size: 00001000
+	    [   141] F range: 000000337000-000000347fff size: 00011000
+	    [   142] F range: 00000034a000-00000034afff size: 00001000
+	    [   143] F range: 000000354000-000000355fff size: 00002000
+	    [   144] F range: 000000357000-000000375fff size: 0001f000
+	    [   145] F range: 000000378000-00000037bfff size: 00004000
+	    [   146] ALLOC: txg 213 pass 1
+	    [   147] A range: 00000019e000-0000001ddfff size: 00040000
+	    [   148] A range: 00000048d000-00000048efff size: 00002000
+	    [   149] A range: 000000492000-000000492fff size: 00001000
+	    [   150] A range: 00000049d000-00000049dfff size: 00001000
+	    [   151] A range: 0000004a2000-0000004a4fff size: 00003000
+	    [   152] A range: 0000004d6000-00000051ffff size: 0004a000
+	    [   153] A range: 000000521000-000000521fff size: 00001000
+	    [   154] A range: 000000528000-000000529fff size: 00002000
+	    [   155] A range: 000000545000-00000056efff size: 0002a000
+	    [   156] A range: 000000570000-000000570fff size: 00001000
+	    [   157] A range: 000000577000-000000577fff size: 00001000
+	    [   158] A range: 000000579000-000000582fff size: 0000a000
+	    [   159] A range: 000000584000-000000590fff size: 0000d000
+	    [   160] FREE: txg 213 pass 1
+	    [   161] F range: 000000307000-000000307fff size: 00001000
+	    [   162] F range: 000000377000-000000377fff size: 00001000
+	    [   163] F range: 000000388000-000000388fff size: 00001000
+	    [   164] F range: 000000391000-000000392fff size: 00002000
+	    [   165] F range: 0000003fc000-0000003fefff size: 00003000
+	    [   166] F range: 00000041a000-00000042cfff size: 00013000
+	    [   167] F range: 000000435000-000000436fff size: 00002000
+	    [   168] F range: 000000438000-000000438fff size: 00001000
+	    [   169] F range: 00000043b000-000000442fff size: 00008000
+	    [   170] F range: 000000444000-000000444fff size: 00001000
+	    [   171] F range: 00000044e000-00000044ffff size: 00002000
+	    [   172] F range: 00000045c000-000000470fff size: 00015000
+	    [   173] ALLOC: txg 231 pass 1
+	    [   174] A range: 000000591000-000000591fff size: 00001000
+	    [   175] A range: 000000593000-000000594fff size: 00002000
+	    [   176] A range: 000000597000-000000599fff size: 00003000
+	    [   177] A range: 00000059b000-00000059efff size: 00004000
+	    [   178] A range: 0000005a2000-0000005a3fff size: 00002000
+	    [   179] A range: 0000005a9000-0000005a9fff size: 00001000
+	    [   180] A range: 0000005ab000-0000005adfff size: 00003000
+	    [   181] A range: 0000005b6000-0000005b6fff size: 00001000
+	    [   182] A range: 0000005ce000-000000617fff size: 0004a000
+	    [   183] A range: 000000619000-000000619fff size: 00001000
+	    [   184] A range: 000000620000-000000621fff size: 00002000
+	    [   185] A range: 000000624000-000000624fff size: 00001000
+	    [   186] A range: 000000626000-000000637fff size: 00012000
+	    [   187] A range: 000000639000-00000063bfff size: 00003000
+	    [   188] A range: 000000643000-000000644fff size: 00002000
+	    [   189] A range: 000000647000-00000064efff size: 00008000
+	    [   190] A range: 000000650000-00000065dfff size: 0000e000
+	    [   191] FREE: txg 231 pass 1
+	    [   192] F range: 000000252000-000000252fff size: 00001000
+	    [   193] F range: 000000254000-000000255fff size: 00002000
+	    [   194] F range: 000000259000-00000025bfff size: 00003000
+	    [   195] F range: 00000025e000-00000025ffff size: 00002000
+	    [   196] F range: 000000262000-000000262fff size: 00001000
+	    [   197] F range: 000000264000-000000265fff size: 00002000
+	    [   198] F range: 0000002c8000-0000002c8fff size: 00001000
+	    [   199] F range: 00000048d000-00000048efff size: 00002000
+	    [   200] F range: 0000004a2000-0000004a4fff size: 00003000
+	    [   201] F range: 0000004d6000-0000004ecfff size: 00017000
+	    [   202] F range: 000000528000-000000529fff size: 00002000
+	    [   203] F range: 000000545000-00000055bfff size: 00017000
+	    [   204] F range: 000000570000-000000570fff size: 00001000
+	    [   205] F range: 000000577000-000000577fff size: 00001000
+	    [   206] F range: 000000579000-000000579fff size: 00001000
+	    [   207] F range: 000000585000-000000590fff size: 0000c000
+	    [   208] ALLOC: txg 246 pass 1
+	    [   209] A range: 000000002000-000000003fff size: 00002000
+	    [   210] A range: 00000065e000-000000668fff size: 0000b000
+	    [   211] A range: 000000678000-000000678fff size: 00001000
+	    [   212] A range: 00000067b000-00000067bfff size: 00001000
+	    [   213] A range: 00000067f000-000000690fff size: 00012000
+	    [   214] A range: 000000693000-000000693fff size: 00001000
+	    [   215] A range: 000000699000-00000069bfff size: 00003000
+	    [   216] A range: 00000069e000-0000006a5fff size: 00008000
+	    [   217] A range: 0000006a7000-0000006a7fff size: 00001000
+	    [   218] A range: 0000006a9000-0000006a9fff size: 00001000
+	    [   219] A range: 0000006b1000-0000006b2fff size: 00002000
+	    [   220] A range: 0000006cc000-000000723fff size: 00058000
+	    [   221] FREE: txg 246 pass 1
+	    [   222] F range: 00000059b000-00000059bfff size: 00001000
+	    [   223] F range: 0000005a9000-0000005a9fff size: 00001000
+	    [   224] F range: 0000005ab000-0000005abfff size: 00001000
+	    [   225] F range: 0000005ad000-0000005adfff size: 00001000
+	    [   226] F range: 0000005b6000-0000005b6fff size: 00001000
+	    [   227] F range: 0000005ce000-0000005e4fff size: 00017000
+	    [   228] F range: 000000605000-000000617fff size: 00013000
+	    [   229] F range: 000000619000-000000619fff size: 00001000
+	    [   230] F range: 000000621000-000000621fff size: 00001000
+	    [   231] F range: 000000626000-000000637fff size: 00012000
+	    [   232] F range: 00000063a000-00000063bfff size: 00002000
+	    [   233] F range: 000000643000-000000644fff size: 00002000
+	    [   234] F range: 000000647000-000000648fff size: 00002000
+	    [   235] F range: 00000064a000-00000064efff size: 00005000
+	    [   236] F range: 000000650000-00000065dfff size: 0000e000
+	    [   237] ALLOC: txg 261 pass 1
+	    [   238] A range: 0000001de000-0000001e1fff size: 00004000
+	    [   239] A range: 0000001e3000-0000001f6fff size: 00014000
+	    [   240] A range: 00000020a000-000000215fff size: 0000c000
+	    [   241] A range: 00000022e000-000000239fff size: 0000c000
+	    [   242] A range: 000000245000-000000254fff size: 00010000
+	    [   243] A range: 00000076e000-00000076ffff size: 00002000
+	    [   244] A range: 000000774000-00000077cfff size: 00009000
+	    [   245] A range: 00000077e000-00000077efff size: 00001000
+	    [   246] A range: 000000780000-000000780fff size: 00001000
+	    [   247] A range: 000000786000-000000786fff size: 00001000
+	    [   248] A range: 000000788000-000000788fff size: 00001000
+	    [   249] A range: 0000007a2000-0000007ebfff size: 0004a000
+	    [   250] A range: 0000007f2000-0000007f3fff size: 00002000
+	    [   251] A range: 0000007f5000-0000007f5fff size: 00001000
+	    [   252] FREE: txg 261 pass 1
+	    [   253] F range: 000000624000-000000624fff size: 00001000
+	    [   254] F range: 000000678000-000000678fff size: 00001000
+	    [   255] F range: 00000067b000-00000067bfff size: 00001000
+	    [   256] F range: 00000067f000-000000690fff size: 00012000
+	    [   257] F range: 000000693000-000000693fff size: 00001000
+	    [   258] F range: 000000699000-00000069bfff size: 00003000
+	    [   259] F range: 00000069e000-00000069ffff size: 00002000
+	    [   260] F range: 0000006a1000-0000006a5fff size: 00005000
+	    [   261] F range: 0000006a7000-0000006a7fff size: 00001000
+	    [   262] F range: 0000006b1000-0000006b2fff size: 00002000
+	    [   263] F range: 0000006cc000-0000006e2fff size: 00017000
+	    [   264] F range: 000000703000-000000714fff size: 00012000
+	    [   265] F range: 000000716000-000000723fff size: 0000e000
+	    [   266] FREE: txg 284 pass 1
+	    [   267] F range: 000000591000-000000591fff size: 00001000
+	    [   268] F range: 000000593000-000000594fff size: 00002000
+	    [   269] F range: 000000597000-000000599fff size: 00003000
+	    [   270] F range: 00000059c000-00000059efff size: 00003000
+	    [   271] F range: 0000005a2000-0000005a3fff size: 00002000
+	    [   272] F range: 0000005ac000-0000005acfff size: 00001000
+	    [   273] F range: 00000076e000-00000076ffff size: 00002000
+	    [   274] F range: 000000774000-000000774fff size: 00001000
+	    [   275] F range: 000000776000-00000077cfff size: 00007000
+	    [   276] F range: 00000077e000-00000077efff size: 00001000
+	    [   277] F range: 000000786000-000000786fff size: 00001000
+	    [   278] F range: 000000788000-000000788fff size: 00001000
+	    [   279] F range: 0000007f2000-0000007f3fff size: 00002000
+	    [   280] F range: 0000007f5000-0000007f5fff size: 00001000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      1   offset      1000000   spacemap    397   free    15.9M
+space map object 397:
+  smp_length = 0x4b8
+  smp_alloc = 0xf000
+	    [     0] ALLOC: txg 110 pass 1
+	    [     1] A range: 000001002000-000001002fff size: 00001000
+	    [     2] A range: 000001005000-000001005fff size: 00001000
+	    [     3] A range: 00000100a000-00000100afff size: 00001000
+	    [     4] A range: 000001016000-000001018fff size: 00003000
+	    [     5] A range: 000001026000-000001027fff size: 00002000
+	    [     6] A range: 00000102d000-00000102dfff size: 00001000
+	    [     7] A range: 000001034000-000001035fff size: 00002000
+	    [     8] A range: 000001037000-000001037fff size: 00001000
+	    [     9] A range: 00000103e000-00000103ffff size: 00002000
+	    [    10] A range: 000001045000-000001053fff size: 0000f000
+	    [    11] ALLOC: txg 136 pass 1
+	    [    12] A range: 00000105b000-00000105bfff size: 00001000
+	    [    13] A range: 00000105d000-00000105dfff size: 00001000
+	    [    14] A range: 000001068000-000001069fff size: 00002000
+	    [    15] FREE: txg 136 pass 1
+	    [    16] F range: 000001002000-000001002fff size: 00001000
+	    [    17] F range: 00000100a000-00000100afff size: 00001000
+	    [    18] F range: 000001017000-000001018fff size: 00002000
+	    [    19] F range: 000001026000-000001027fff size: 00002000
+	    [    20] F range: 00000102d000-00000102dfff size: 00001000
+	    [    21] F range: 000001034000-000001035fff size: 00002000
+	    [    22] F range: 000001037000-000001037fff size: 00001000
+	    [    23] F range: 00000103e000-00000103ffff size: 00002000
+	    [    24] F range: 000001045000-000001053fff size: 0000f000
+	    [    25] ALLOC: txg 163 pass 1
+	    [    26] A range: 000001070000-000001070fff size: 00001000
+	    [    27] A range: 000001072000-000001072fff size: 00001000
+	    [    28] A range: 00000107b000-00000107bfff size: 00001000
+	    [    29] A range: 00000107e000-00000107efff size: 00001000
+	    [    30] A range: 000001080000-000001081fff size: 00002000
+	    [    31] A range: 000001088000-000001088fff size: 00001000
+	    [    32] A range: 00000108a000-00000108afff size: 00001000
+	    [    33] A range: 00000108c000-00000109afff size: 0000f000
+	    [    34] FREE: txg 163 pass 1
+	    [    35] F range: 00000105b000-00000105bfff size: 00001000
+	    [    36] F range: 00000105d000-00000105dfff size: 00001000
+	    [    37] F range: 000001068000-000001068fff size: 00001000
+	    [    38] ALLOC: txg 180 pass 1
+	    [    39] A range: 00000109b000-00000109bfff size: 00001000
+	    [    40] A range: 00000109f000-00000109ffff size: 00001000
+	    [    41] A range: 0000010a1000-0000010a1fff size: 00001000
+	    [    42] A range: 0000010a7000-0000010a8fff size: 00002000
+	    [    43] A range: 0000010b1000-0000010b2fff size: 00002000
+	    [    44] A range: 0000010b4000-0000010b4fff size: 00001000
+	    [    45] A range: 0000010bc000-0000010bcfff size: 00001000
+	    [    46] A range: 0000010be000-0000010befff size: 00001000
+	    [    47] A range: 0000010c4000-0000010c5fff size: 00002000
+	    [    48] A range: 0000010cc000-0000010cdfff size: 00002000
+	    [    49] A range: 0000010d6000-0000010d7fff size: 00002000
+	    [    50] A range: 0000010da000-0000010dafff size: 00001000
+	    [    51] A range: 0000010df000-0000010e1fff size: 00003000
+	    [    52] A range: 0000010e6000-0000010f3fff size: 0000e000
+	    [    53] FREE: txg 180 pass 1
+	    [    54] F range: 000001069000-000001069fff size: 00001000
+	    [    55] F range: 000001070000-000001070fff size: 00001000
+	    [    56] F range: 000001072000-000001072fff size: 00001000
+	    [    57] F range: 00000107b000-00000107bfff size: 00001000
+	    [    58] F range: 00000107e000-00000107efff size: 00001000
+	    [    59] F range: 000001080000-000001081fff size: 00002000
+	    [    60] F range: 000001088000-000001088fff size: 00001000
+	    [    61] F range: 00000108a000-00000108afff size: 00001000
+	    [    62] F range: 00000108c000-000001092fff size: 00007000
+	    [    63] F range: 000001094000-00000109afff size: 00007000
+	    [    64] ALLOC: txg 199 pass 1
+	    [    65] A range: 0000010fb000-0000010fcfff size: 00002000
+	    [    66] FREE: txg 199 pass 1
+	    [    67] F range: 00000109f000-00000109ffff size: 00001000
+	    [    68] F range: 0000010a1000-0000010a1fff size: 00001000
+	    [    69] F range: 0000010a7000-0000010a7fff size: 00001000
+	    [    70] F range: 0000010b1000-0000010b2fff size: 00002000
+	    [    71] F range: 0000010bc000-0000010bcfff size: 00001000
+	    [    72] F range: 0000010be000-0000010befff size: 00001000
+	    [    73] F range: 0000010c5000-0000010c5fff size: 00001000
+	    [    74] F range: 0000010cc000-0000010ccfff size: 00001000
+	    [    75] F range: 0000010d6000-0000010d7fff size: 00002000
+	    [    76] F range: 0000010da000-0000010dafff size: 00001000
+	    [    77] F range: 0000010df000-0000010dffff size: 00001000
+	    [    78] F range: 0000010e1000-0000010e1fff size: 00001000
+	    [    79] F range: 0000010e6000-0000010e6fff size: 00001000
+	    [    80] F range: 0000010e8000-0000010f3fff size: 0000c000
+	    [    81] ALLOC: txg 214 pass 1
+	    [    82] A range: 0000010ff000-0000010fffff size: 00001000
+	    [    83] A range: 000001104000-000001104fff size: 00001000
+	    [    84] A range: 000001106000-000001106fff size: 00001000
+	    [    85] A range: 00000110a000-00000110afff size: 00001000
+	    [    86] A range: 00000110c000-00000110cfff size: 00001000
+	    [    87] A range: 000001113000-000001114fff size: 00002000
+	    [    88] A range: 000001119000-000001119fff size: 00001000
+	    [    89] A range: 000001122000-000001122fff size: 00001000
+	    [    90] A range: 000001124000-000001124fff size: 00001000
+	    [    91] A range: 000001129000-000001129fff size: 00001000
+	    [    92] A range: 00000112b000-00000112bfff size: 00001000
+	    [    93] A range: 000001131000-00000114afff size: 0001a000
+	    [    94] FREE: txg 214 pass 1
+	    [    95] F range: 0000010a8000-0000010a8fff size: 00001000
+	    [    96] F range: 0000010b4000-0000010b4fff size: 00001000
+	    [    97] F range: 0000010e7000-0000010e7fff size: 00001000
+	    [    98] F range: 0000010fb000-0000010fcfff size: 00002000
+	    [    99] ALLOC: txg 235 pass 1
+	    [   100] A range: 00000114b000-00000114cfff size: 00002000
+	    [   101] A range: 000001156000-000001156fff size: 00001000
+	    [   102] FREE: txg 235 pass 1
+	    [   103] F range: 000001104000-000001104fff size: 00001000
+	    [   104] F range: 000001106000-000001106fff size: 00001000
+	    [   105] F range: 000001113000-000001114fff size: 00002000
+	    [   106] F range: 000001122000-000001122fff size: 00001000
+	    [   107] F range: 000001124000-000001124fff size: 00001000
+	    [   108] F range: 000001129000-000001129fff size: 00001000
+	    [   109] F range: 00000112b000-00000112bfff size: 00001000
+	    [   110] F range: 000001132000-000001132fff size: 00001000
+	    [   111] F range: 000001135000-000001136fff size: 00002000
+	    [   112] F range: 00000113a000-00000113bfff size: 00002000
+	    [   113] F range: 00000113f000-000001141fff size: 00003000
+	    [   114] F range: 000001143000-000001143fff size: 00001000
+	    [   115] F range: 000001145000-00000114afff size: 00006000
+	    [   116] ALLOC: txg 250 pass 1
+	    [   117] A range: 00000115f000-000001160fff size: 00002000
+	    [   118] A range: 000001165000-000001165fff size: 00001000
+	    [   119] A range: 00000116d000-00000116efff size: 00002000
+	    [   120] A range: 000001171000-000001172fff size: 00002000
+	    [   121] A range: 000001178000-000001178fff size: 00001000
+	    [   122] A range: 00000117a000-00000117afff size: 00001000
+	    [   123] A range: 000001180000-00000118ffff size: 00010000
+	    [   124] FREE: txg 250 pass 1
+	    [   125] F range: 00000114b000-00000114bfff size: 00001000
+	    [   126] F range: 000001156000-000001156fff size: 00001000
+	    [   127] ALLOC: txg 264 pass 1
+	    [   128] A range: 000001191000-000001191fff size: 00001000
+	    [   129] A range: 000001197000-000001197fff size: 00001000
+	    [   130] A range: 000001199000-000001199fff size: 00001000
+	    [   131] A range: 00000119c000-00000119cfff size: 00001000
+	    [   132] A range: 0000011a3000-0000011a4fff size: 00002000
+	    [   133] FREE: txg 264 pass 1
+	    [   134] F range: 00000115f000-000001160fff size: 00002000
+	    [   135] F range: 00000116d000-00000116efff size: 00002000
+	    [   136] F range: 000001172000-000001172fff size: 00001000
+	    [   137] F range: 000001178000-000001178fff size: 00001000
+	    [   138] F range: 00000117a000-00000117afff size: 00001000
+	    [   139] F range: 000001180000-00000118ffff size: 00010000
+	    [   140] FREE: txg 284 pass 1
+	    [   141] F range: 000001131000-000001131fff size: 00001000
+	    [   142] F range: 000001133000-000001134fff size: 00002000
+	    [   143] F range: 000001137000-000001139fff size: 00003000
+	    [   144] F range: 00000113c000-00000113efff size: 00003000
+	    [   145] F range: 000001142000-000001142fff size: 00001000
+	    [   146] F range: 000001144000-000001144fff size: 00001000
+	    [   147] F range: 00000114c000-00000114cfff size: 00001000
+	    [   148] F range: 000001197000-000001197fff size: 00001000
+	    [   149] F range: 000001199000-000001199fff size: 00001000
+	    [   150] F range: 0000011a3000-0000011a4fff size: 00002000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      2   offset      2000000   spacemap     93   free    15.8M
+space map object 93:
+  smp_length = 0x90
+  smp_alloc = 0x40000
+	    [     0] ALLOC: txg 284 pass 1
+	    [     1] A range: 000002000000-000002011fff size: 00012000
+	    [     2] A range: 000002014000-000002014fff size: 00001000
+	    [     3] A range: 000002017000-000002018fff size: 00002000
+	    [     4] A range: 00000201e000-00000201ffff size: 00002000
+	    [     5] A range: 000002021000-000002028fff size: 00008000
+	    [     6] A range: 00000202a000-00000202afff size: 00001000
+	    [     7] A range: 000002032000-000002033fff size: 00002000
+	    [     8] A range: 000002037000-00000203bfff size: 00005000
+	    [     9] A range: 00000203d000-00000203ffff size: 00003000
+	    [    10] A range: 000002041000-000002042fff size: 00002000
+	    [    11] A range: 000002045000-000002045fff size: 00001000
+	    [    12] A range: 000002047000-00000204afff size: 00004000
+	    [    13] A range: 00000204f000-00000204ffff size: 00001000
+	    [    14] A range: 000002052000-000002052fff size: 00001000
+	    [    15] A range: 000002054000-000002054fff size: 00001000
+	    [    16] A range: 000002059000-000002059fff size: 00001000
+	    [    17] A range: 00000205b000-000002065fff size: 0000b000
+	Flush data:
+	unflushed txg=284
+
+	metaslab      3   offset      3000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      4   offset      4000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      5   offset      5000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      6   offset      6000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      7   offset      7000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      8   offset      8000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab      9   offset      9000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     10   offset      a000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     11   offset      b000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     12   offset      c000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     13   offset      d000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+	metaslab     14   offset      e000000   spacemap      0   free      16M
+	Flush data:
+	unflushed txg=0
+
+
+
+Log Space Maps in Pool:
+Log Spacemap object 318 txg 284
+space map object 318:
+  smp_length = 0x3b8
+  smp_alloc = 0xffffffffffff7000
+	    [     0] FREE: txg 284 pass 1
+	    [     1] F range: 00000109b000-00000109bfff size: 00001000 vdev: 2
+	    [     2] FREE: txg 284 pass 1
+	    [     3] F range: 0000002bb000-0000002bbfff size: 00001000 vdev: 2
+	    [     4] ALLOC: txg 284 pass 1
+	    [     5] A range: 000002066000-00000206bfff size: 00006000 vdev: 2
+	    [     6] FREE: txg 284 pass 1
+	    [     7] F range: 000002062000-000002064fff size: 00003000 vdev: 2
+	    [     8] FREE: txg 284 pass 1
+	    [     9] F range: 0000057cb000-0000057cbfff size: 00001000 vdev: 0
+	    [    10] FREE: txg 284 pass 1
+	    [    11] F range: 000002009000-000002009fff size: 00001000 vdev: 0
+	    [    12] F range: 000002044000-000002044fff size: 00001000 vdev: 0
+	    [    13] FREE: txg 284 pass 1
+	    [    14] F range: 000000018000-000000018fff size: 00001000 vdev: 0
+	    [    15] F range: 000000065000-000000065fff size: 00001000 vdev: 0
+	    [    16] ALLOC: txg 284 pass 1
+	    [    17] A range: 00000140b000-000001410fff size: 00006000 vdev: 0
+	    [    18] FREE: txg 284 pass 1
+	    [    19] F range: 000001018000-000001018fff size: 00001000 vdev: 0
+	    [    20] F range: 000001065000-000001065fff size: 00001000 vdev: 0
+	    [    21] F range: 000001407000-000001409fff size: 00003000 vdev: 0
+	    [    22] ALLOC: txg 284 pass 1
+	    [    23] A range: 0000044bb000-0000044c0fff size: 00006000 vdev: 0
+	    [    24] FREE: txg 284 pass 1
+	    [    25] F range: 0000044b7000-0000044b9fff size: 00003000 vdev: 0
+	    [    26] ALLOC: txg 284 pass 2
+	    [    27] A range: 00000206c000-00000207afff size: 0000f000 vdev: 2
+	    [    28] FREE: txg 284 pass 2
+	    [    29] F range: 00000201e000-00000201efff size: 00001000 vdev: 2
+	    [    30] F range: 000002032000-000002033fff size: 00002000 vdev: 2
+	    [    31] F range: 000002037000-000002037fff size: 00001000 vdev: 2
+	    [    32] F range: 00000203b000-00000203bfff size: 00001000 vdev: 2
+	    [    33] F range: 000002045000-000002045fff size: 00001000 vdev: 2
+	    [    34] F range: 00000204f000-00000204ffff size: 00001000 vdev: 2
+	    [    35] F range: 000002052000-000002052fff size: 00001000 vdev: 2
+	    [    36] F range: 000002054000-000002054fff size: 00001000 vdev: 2
+	    [    37] F range: 000002059000-000002059fff size: 00001000 vdev: 2
+	    [    38] F range: 00000205b000-000002061fff size: 00007000 vdev: 2
+	    [    39] F range: 000002065000-000002065fff size: 00001000 vdev: 2
+	    [    40] ALLOC: txg 284 pass 2
+	    [    41] A range: 000001411000-00000141ffff size: 0000f000 vdev: 0
+	    [    42] FREE: txg 284 pass 2
+	    [    43] F range: 0000013cd000-0000013cdfff size: 00001000 vdev: 0
+	    [    44] F range: 0000013d7000-0000013d8fff size: 00002000 vdev: 0
+	    [    45] F range: 0000013dc000-0000013dcfff size: 00001000 vdev: 0
+	    [    46] F range: 0000013e0000-0000013e0fff size: 00001000 vdev: 0
+	    [    47] F range: 0000013ea000-0000013eafff size: 00001000 vdev: 0
+	    [    48] F range: 0000013f4000-0000013f4fff size: 00001000 vdev: 0
+	    [    49] F range: 0000013f7000-0000013f7fff size: 00001000 vdev: 0
+	    [    50] F range: 0000013f9000-0000013f9fff size: 00001000 vdev: 0
+	    [    51] F range: 0000013fe000-0000013fefff size: 00001000 vdev: 0
+	    [    52] F range: 000001400000-000001406fff size: 00007000 vdev: 0
+	    [    53] F range: 00000140a000-00000140afff size: 00001000 vdev: 0
+	    [    54] ALLOC: txg 284 pass 2
+	    [    55] A range: 0000044c1000-0000044cffff size: 0000f000 vdev: 0
+	    [    56] FREE: txg 284 pass 2
+	    [    57] F range: 000004472000-000004472fff size: 00001000 vdev: 0
+	    [    58] F range: 000004487000-000004488fff size: 00002000 vdev: 0
+	    [    59] F range: 00000448c000-00000448cfff size: 00001000 vdev: 0
+	    [    60] F range: 000004490000-000004490fff size: 00001000 vdev: 0
+	    [    61] F range: 00000449a000-00000449afff size: 00001000 vdev: 0
+	    [    62] F range: 0000044a4000-0000044a4fff size: 00001000 vdev: 0
+	    [    63] F range: 0000044a7000-0000044a7fff size: 00001000 vdev: 0
+	    [    64] F range: 0000044a9000-0000044a9fff size: 00001000 vdev: 0
+	    [    65] F range: 0000044ae000-0000044aefff size: 00001000 vdev: 0
+	    [    66] F range: 0000044b0000-0000044b6fff size: 00007000 vdev: 0
+	    [    67] F range: 0000044ba000-0000044bafff size: 00001000 vdev: 0
+
+Log Space Map Obsolete Entry Statistics:
+51       valid entries out of 51       - txg 284
+51       valid entries out of 51       - total
+

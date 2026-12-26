@@ -1,0 +1,89 @@
+
+MOS Configuration:
+        version: 5000
+        name: 'sat-hole'
+        state: 0
+        txg: 163
+        pool_guid: 9676280443052463280
+        errata: 0
+        min_alloc: 4096
+        max_alloc: 4096
+        hostid: 1570255613
+        hostname: 'runnervmee2he'
+        com.delphix:has_per_vdev_zaps
+        hole_array[0]: 1
+        vdev_children: 3
+        vdev_tree:
+            type: 'root'
+            id: 0
+            guid: 9676280443052463280
+            create_txg: 4
+            com.klarasystems:vdev_zap_root: 129
+            children[0]:
+                type: 'mirror'
+                id: 0
+                guid: 17654737205132875631
+                metaslab_array: 136
+                metaslab_shift: 24
+                ashift: 12
+                asize: 263716864
+                min_alloc: 4096
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_top: 130
+                children[0]:
+                    type: 'file'
+                    id: 0
+                    guid: 13746667108714538183
+                    path: '/var/tmp/sat/members/mirror-0a.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 131
+                children[1]:
+                    type: 'file'
+                    id: 1
+                    guid: 8875451506772068039
+                    path: '/var/tmp/sat/members/mirror-0b.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 132
+            children[1]:
+                type: 'hole'
+                id: 1
+                guid: 0
+                whole_disk: 0
+                metaslab_array: 0
+                metaslab_shift: 0
+                ashift: 0
+                asize: 0
+                min_alloc: 1
+                is_log: 0
+                is_hole: 1
+            children[2]:
+                type: 'mirror'
+                id: 2
+                guid: 8483827652718001873
+                metaslab_array: 396
+                metaslab_shift: 24
+                ashift: 12
+                asize: 263716864
+                min_alloc: 4096
+                is_log: 0
+                create_txg: 85
+                com.delphix:vdev_zap_top: 166
+                children[0]:
+                    type: 'file'
+                    id: 0
+                    guid: 14723853241323558903
+                    path: '/var/tmp/sat/members/mirror-2a.img'
+                    create_txg: 85
+                    com.delphix:vdev_zap_leaf: 167
+                children[1]:
+                    type: 'file'
+                    id: 1
+                    guid: 10176456135785009607
+                    path: '/var/tmp/sat/members/mirror-2b.img'
+                    create_txg: 85
+                    com.delphix:vdev_zap_leaf: 168
+        features_for_read:
+            com.delphix:hole_birth
+            com.delphix:embedded_data
+            com.klarasystems:vdev_zaps_v2

@@ -1,0 +1,79 @@
+{
+ "pool": "sat-hole",
+ "image_tag": "sat-hole-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "mirror",
+   "members": [
+    "t0-mirror-0",
+    "t0-mirror-1"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "kind": "hole",
+   "members": [],
+   "groups": []
+  },
+  {
+   "index": 2,
+   "kind": "mirror",
+   "members": [
+    "t2-mirror-0",
+    "t2-mirror-1"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 2
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-mirror-0": {
+   "file": "mirror-0a.img",
+   "guid": "13746667108714538183",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t0-mirror-1": {
+   "file": "mirror-0b.img",
+   "guid": "8875451506772068039",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  },
+  "t2-mirror-0": {
+   "file": "mirror-2a.img",
+   "guid": "14723853241323558903",
+   "top": 2,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t2-mirror-1": {
+   "file": "mirror-2b.img",
+   "guid": "10176456135785009607",
+   "top": 2,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  }
+ }
+}

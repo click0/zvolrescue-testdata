@@ -1,0 +1,28 @@
+== sat-hole (sat-hole-v1)
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+== initial fill
+== a second mirror added
+== the log device removed
+== oracle
+== export
+split-capture: 2 MiB in 27 files, the largest mos (0 MiB)
+== files and history, the pool imported read-only
+sat-hole: 3 entries
+sat-hole@s0: 3 entries, the same as sat-hole
+sat-hole@s1: 3 entries, the same as sat-hole
+sat-hole@s2: 3 entries, the same as sat-hole
+sat-hole@s3: 3 entries, the same as sat-hole
+sat-hole/fs: 61 entries
+sat-hole/fs@s0: 49 entries
+sat-hole/fs@s1: 53 entries
+sat-hole/fs@s2: 57 entries
+sat-hole/fs@s3: 61 entries, the same as sat-hole/fs
+sat-hole/vm: 1 entries
+sat-hole/vm@s0: 1 entries, the same as sat-hole/vm
+sat-hole/vm@s1: 1 entries, the same as sat-hole/vm
+sat-hole/vm@s2: 1 entries, the same as sat-hole/vm
+sat-hole/vm@s3: 1 entries, the same as sat-hole/vm
+15 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

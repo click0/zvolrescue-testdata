@@ -1,0 +1,520 @@
+[
+ {
+  "id": "control-sat-hole",
+  "description": "Nothing damaged and nothing told, on the satellite of two mirrors with a hole between them, where a log device was removed: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "ok",
+   "sat-hole/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "ok",
+    "sat-hole/fs@s0": "ok",
+    "sat-hole/fs@s1": "ok",
+    "sat-hole/fs@s2": "ok",
+    "sat-hole/fs@s3": "ok",
+    "sat-hole/vm": "ok",
+    "sat-hole/vm@s0": "ok",
+    "sat-hole/vm@s1": "ok",
+    "sat-hole/vm@s2": "ok",
+    "sat-hole/vm@s3": "ok",
+    "sat-hole@s0": "ok",
+    "sat-hole@s1": "ok",
+    "sat-hole@s2": "ok",
+    "sat-hole@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 275": "ok",
+    "txg 275 features": "ok",
+    "txg 265": "ok",
+    "txg 265 features": "ok",
+    "txg 264": "ok",
+    "txg 264 features": "ok",
+    "txg 261": "ok",
+    "txg 261 features": "ok",
+    "txg 257": "ok",
+    "txg 257 features": "ok",
+    "txg 253": "ok",
+    "txg 253 features": "ok",
+    "txg 250": "ok",
+    "txg 250 features": "ok",
+    "txg 246": "ok",
+    "txg 246 features": "ok",
+    "txg 242": "ok",
+    "txg 242 features": "ok",
+    "txg 239": "ok",
+    "txg 239 features": "ok",
+    "txg 235": "ok",
+    "txg 235 features": "ok",
+    "txg 231": "ok",
+    "txg 231 features": "ok",
+    "txg 228": "ok",
+    "txg 228 features": "ok",
+    "txg 224": "ok",
+    "txg 224 features": "ok",
+    "txg 213": "ok",
+    "txg 213 features": "ok",
+    "txg 206": "ok",
+    "txg 206 features": "ok",
+    "txg 202": "ok",
+    "txg 202 features": "ok",
+    "txg 195": "ok",
+    "txg 195 features": "ok",
+    "txg 191": "ok",
+    "txg 191 features": "ok",
+    "txg 184": "ok",
+    "txg 184 features": "ok",
+    "txg 180": "ok",
+    "txg 180 features": "ok",
+    "txg 177": "ok",
+    "txg 177 features": "ok",
+    "txg 173": "ok",
+    "txg 173 features": "ok",
+    "txg 172": "ok",
+    "txg 172 features": "ok",
+    "txg 162": "ok",
+    "txg 162 features": "ok"
+   },
+   "txgs": [
+    162,
+    172,
+    173,
+    177,
+    180,
+    184,
+    191,
+    195,
+    202,
+    206,
+    213,
+    224,
+    228,
+    231,
+    235,
+    239,
+    242,
+    246,
+    250,
+    253,
+    257,
+    261,
+    264,
+    265,
+    275,
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole/vm/disk-16k": "ok",
+    "sat-hole/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-hole/vm/disk-16k": [
+     "c0028, born at txg 257"
+    ],
+    "sat-hole/vm/disk-8k": [
+     "c0027, born at txg 253"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t2-mirror-0": "ok",
+    "label t2-mirror-1": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 284": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t2-mirror-0": "ok",
+    "rings t2-mirror-1": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ },
+ {
+  "id": "labels-sat-hole-all-hints-roots",
+  "description": "Every label of every member zeroed whole on the pool with a hole where its log device was \u2014 configuration and rings \u2014 the layout given by hand and the pool read at the object-set headers zvolcarve roots finds",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout",
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "ok",
+   "sat-hole/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "ok",
+    "sat-hole/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t2-mirror-0": "refused",
+    "label t2-mirror-1": "refused",
+    "uberblock txg 265": "refused",
+    "uberblock txg 284": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t2-mirror-0": "refused",
+    "rings t2-mirror-1": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ },
+ {
+  "id": "labels-sat-hole-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the pool with a hole where its log device was, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "ok",
+   "sat-hole/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "ok",
+    "sat-hole/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t2-mirror-0": "ok",
+    "label t2-mirror-1": "ok",
+    "uberblock txg 265": "refused",
+    "uberblock txg 284": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t2-mirror-0": "refused",
+    "rings t2-mirror-1": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ },
+ {
+  "id": "labels-sat-hole-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the pool with a hole where its log device was, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "ok",
+   "sat-hole/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "ok",
+    "sat-hole/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t2-mirror-0": "refused",
+    "label t2-mirror-1": "refused",
+    "uberblock txg 265": "ok",
+    "uberblock txg 284": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t2-mirror-0": "ok",
+    "rings t2-mirror-1": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ },
+ {
+  "id": "member-sat-hole-one-of-each-mirror",
+  "description": "One half of each mirror absent, on the pool with a hole between them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "ok",
+   "sat-hole/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "ok",
+    "sat-hole/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t2-mirror-1": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 284": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t2-mirror-1": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ },
+ {
+  "id": "member-sat-hole-second-mirror-gone",
+  "description": "Both halves of the mirror after the hole absent",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-hole/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-hole/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-hole": "ok",
+    "sat-hole/fs": "incomplete (entries said not whole)",
+    "sat-hole/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    284
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "uberblock txg 265": "ok",
+    "uberblock txg 284": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-hole-v1"
+ }
+]

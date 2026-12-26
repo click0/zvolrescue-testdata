@@ -15,13 +15,13 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-225 manifests; not counted, their pool having no oracle here: combo-sat-mirror3-two-sides-everywhere, control-sat-hole, control-sat-mirror3, control-sat-stripe, control-sat-ubuntu18, control-sat-ubuntu20, data-sat-mirror3-all-three-sides, data-sat-mirror3-one-side, data-sat-mirror3-two-sides, data-sat-stripe-block-of-one-copy, data-sat-stripe-one-disk-overwritten-copies2, data-sat-stripe-one-disk-overwritten, data-sat-ubuntu18-first-mirror-side, data-sat-ubuntu18-one-raidz1-member, data-sat-ubuntu18-two-raidz1-members, data-sat-ubuntu20-first-mirror-side, data-sat-ubuntu20-two-raidz2-members, labels-sat-hole-all-hints-roots, labels-sat-hole-rings-roots, labels-sat-hole-vdev-phys-hints, labels-sat-mirror3-rings-roots, labels-sat-mirror3-vdev-phys-hints, labels-sat-stripe-rings-roots, labels-sat-stripe-vdev-phys-hints, labels-sat-ubuntu18-all-hints-roots, labels-sat-ubuntu18-rings-roots, labels-sat-ubuntu18-vdev-phys-hints, labels-sat-ubuntu20-all-hints-roots, labels-sat-ubuntu20-rings-roots, labels-sat-ubuntu20-vdev-phys-hints, member-sat-hole-one-of-each-mirror, member-sat-hole-second-mirror-gone, member-sat-mirror3-one-gone, member-sat-mirror3-two-gone, member-sat-stripe-one-gone-copies2, member-sat-stripe-one-gone, member-sat-ubuntu18-one-of-each, member-sat-ubuntu18-two-raidz1-gone, member-sat-ubuntu20-one-of-each, metadata-sat-stripe-mos-one-copy, metadata-sat-ubuntu18-mos-one-copy, metadata-sat-ubuntu20-key-none, metadata-sat-ubuntu20-key-wrong, metadata-sat-ubuntu20-mos-one-copy.
+231 manifests; not counted, their pool having no oracle here: combo-sat-mirror3-two-sides-everywhere, control-sat-mirror3, control-sat-stripe, control-sat-ubuntu18, control-sat-ubuntu20, data-sat-mirror3-all-three-sides, data-sat-mirror3-one-side, data-sat-mirror3-two-sides, data-sat-stripe-block-of-one-copy, data-sat-stripe-one-disk-overwritten-copies2, data-sat-stripe-one-disk-overwritten, data-sat-ubuntu18-first-mirror-side, data-sat-ubuntu18-one-raidz1-member, data-sat-ubuntu18-two-raidz1-members, data-sat-ubuntu20-first-mirror-side, data-sat-ubuntu20-two-raidz2-members, labels-sat-mirror3-rings-roots, labels-sat-mirror3-vdev-phys-hints, labels-sat-stripe-rings-roots, labels-sat-stripe-vdev-phys-hints, labels-sat-ubuntu18-all-hints-roots, labels-sat-ubuntu18-rings-roots, labels-sat-ubuntu18-vdev-phys-hints, labels-sat-ubuntu20-all-hints-roots, labels-sat-ubuntu20-rings-roots, labels-sat-ubuntu20-vdev-phys-hints, member-sat-mirror3-one-gone, member-sat-mirror3-two-gone, member-sat-stripe-one-gone-copies2, member-sat-stripe-one-gone, member-sat-ubuntu18-one-of-each, member-sat-ubuntu18-two-raidz1-gone, member-sat-ubuntu20-one-of-each, metadata-sat-stripe-mos-one-copy, metadata-sat-ubuntu18-mos-one-copy, metadata-sat-ubuntu20-key-none, metadata-sat-ubuntu20-key-wrong, metadata-sat-ubuntu20-mos-one-copy.
 
 ## Top-level vdevs, by class and position
 
 | Class | Position | `draid1` | `draid2` | `file (log)` | `mirror` | `mirror (dedup)` | `mirror (special)` | `raidz1` | `raidz2` | `raidz3` |
 |---|---|---|---|---|---|---|---|---|---|---|
-| labels | none | 9 | — | 1 | 25 | 3 | 3 | 22 | 22 | 2 |
+| labels | none | 9 | — | 1 | 31 | 3 | 3 | 22 | 22 | 2 |
 | labels | within | — | — | — | — | — | — | — | — | — |
 | labels | at | — | — | — | — | — | — | — | — | — |
 | labels | past | — | — | — | — | — | — | — | — | — |
@@ -38,8 +38,8 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | data | ? | — | 2 | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — |
 | member | within | — | 2 | — | — | — | — | — | 2 | 2 |
-| member | at | 1 | 1 | — | 8 | — | 1 | 7 | 4 | 1 |
-| member | past | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 |
+| member | at | 1 | 1 | — | 10 | — | 1 | 7 | 4 | 1 |
+| member | past | 1 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 1 |
 | member | ? | — | 10 | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — |
 | older-self | within | — | — | — | — | — | — | — | — | — |
@@ -65,11 +65,11 @@ the pool at all).
 
 | Class | none | within | at | past | ? | outcome decided |
 |---|---|---|---|---|---|---|
-| labels | 50 | — | — | — | 5 | 2 |
+| labels | 53 | — | — | — | 5 | 2 |
 | partition | 5 | — | — | — | 3 | 5 |
 | metadata | 2 | — | — | — | 10 | 0 |
 | data | 1 | 12 | 18 | 7 | 12 | 38 |
-| member | 3 | 5 | 21 | 7 | 12 | 36 |
+| member | 3 | 5 | 22 | 8 | 12 | 38 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 7 | 1 | 8 | 8 |
-| control | 22 | — | — | — | — | 0 |
+| control | 23 | — | — | — | — | 0 |

@@ -1,0 +1,10 @@
+# Damage matrix: sat-hole-v1
+
+| Manifest | Expected | Actual | Files | Timeline | Datasets | Scan | Report | Carve | Verdict | Inputs unchanged | Detail |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `control-sat-hole` | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | bit-exact | pass | yes |  |
+| `labels-sat-hole-all-hints-roots` | bit-exact \| reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | refused | bit-exact | — | pass | yes | hints from the oracle's layout; object-set headers from zvolcarve roots; scan label t0-mirror-0: refused; scan label t0-mirror-1: refused; scan label t2-mirror-0: refused; scan label t2-mirror-1: refused; scan uberblock txg 265: refused; scan uberblock txg 284: refused; scan rings t0-mirror-0: refused; scan rings t0-mirror-1: refused; scan rings t2-mirror-0: refused; scan rings t2-mirror-1: refused |
+| `labels-sat-hole-rings-roots` | bit-exact \| reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | refused | bit-exact | — | pass | yes | object-set headers from zvolcarve roots; scan uberblock txg 265: refused; scan uberblock txg 284: refused; scan rings t0-mirror-0: refused; scan rings t0-mirror-1: refused; scan rings t2-mirror-0: refused; scan rings t2-mirror-1: refused |
+| `labels-sat-hole-vdev-phys-hints` | bit-exact \| reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | refused | bit-exact | — | pass | yes | hints from the oracle's layout; scan label t0-mirror-0: refused; scan label t0-mirror-1: refused; scan label t2-mirror-0: refused; scan label t2-mirror-1: refused |
+| `member-sat-hole-one-of-each-mirror` | bit-exact \| reconstructed | reconstructed | reconstructed | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes |  |
+| `member-sat-hole-second-mirror-gone` | refused \| partial | partial | partial | bit-exact | bit-exact | bit-exact | bit-exact | — | pass | yes | sat-hole/vm/disk-8k: incomplete (blocks written as zeros); sat-hole/vm/disk-16k: incomplete (blocks written as zeros); files sat-hole/fs: incomplete (entries said not whole) |

@@ -1,0 +1,163 @@
+History for 'sat-hole':
+2026-12-26.06:54:35 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervmee2he 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set ashift=12 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set autotrim=0 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@async_destroy=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@empty_bpobj=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@lz4_compress=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@spacemap_histogram=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@enabled_txg=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@hole_birth=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@extensible_dataset=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@embedded_data=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@bookmarks=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@filesystem_limits=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@large_blocks=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@large_dnode=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@sha512=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@skein=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@edonr=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@userobj_accounting=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@encryption=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@project_quota=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@device_removal=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@obsolete_counts=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@zpool_checkpoint=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@spacemap_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@allocation_classes=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@resilver_defer=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@bookmark_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@redaction_bookmarks=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@redacted_datasets=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@bookmark_written=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@log_spacemap=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@livelist=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@device_rebuild=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@zstd_compress=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@draid=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@zilsaxattr=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@head_errlog=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@blake3=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@block_cloning=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@redaction_list_spill=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@raidz_expansion=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@fast_dedup=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@longname=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@large_microzap=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@dynamic_gang_header=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@block_cloning_endian=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:4] set feature@physical_rewrite=enabled [on runnervmee2he]
+2026-12-26.06:54:35 [txg:5] set sat-hole (54) snapdev=1 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:6] set sat-hole (54) compression=15 [on runnervmee2he]
+2026-12-26.06:54:35 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-hole mirror /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0b.img log /var/tmp/sat/members/log-0.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:10] create sat-hole/vm (259)   [on runnervmee2he]
+2026-12-26.06:54:35 (8ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 zfs create sat-hole/vm [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:11] create sat-hole/vm/disk-8k (267)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:12] set sat-hole/vm/disk-8k (267) checksum=7 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:12] set sat-hole/vm/disk-8k (267) compression=15 [on runnervmee2he]
+2026-12-26.06:54:35 (17ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-hole/vm/disk-8k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:13] create sat-hole/vm/disk-16k (149)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:14] set sat-hole/vm/disk-16k (149) checksum=8 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:14] set sat-hole/vm/disk-16k (149) compression=2 [on runnervmee2he]
+2026-12-26.06:54:35 (18ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-hole/vm/disk-16k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:15] create sat-hole/fs (156)   [on runnervmee2he]
+2026-12-26.06:54:35 (9ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 zfs create sat-hole/fs [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:37 [txg:81] snapshot sat-hole@s0 (278)   [on runnervmee2he]
+2026-12-26.06:54:37 [txg:81] snapshot sat-hole/fs@s0 (280)   [on runnervmee2he]
+2026-12-26.06:54:37 [txg:81] snapshot sat-hole/vm@s0 (282)   [on runnervmee2he]
+2026-12-26.06:54:37 [txg:81] snapshot sat-hole/vm/disk-16k@s0 (284)   [on runnervmee2he]
+2026-12-26.06:54:37 [txg:81] snapshot sat-hole/vm/disk-8k@s0 (286)   [on runnervmee2he]
+2026-12-26.06:54:37 (13ms) ioctl snapshot
+    input:
+        snaps:
+            sat-hole@s0
+            sat-hole/fs@s0
+            sat-hole/vm@s0
+            sat-hole/vm/disk-16k@s0
+            sat-hole/vm/disk-8k@s0
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:37 zfs snapshot -r sat-hole@s0 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:37 zpool add sat-hole mirror /var/tmp/sat/members/mirror-2a.img /var/tmp/sat/members/mirror-2b.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:38 [txg:135] snapshot sat-hole@s1 (401)   [on runnervmee2he]
+2026-12-26.06:54:38 [txg:135] snapshot sat-hole/fs@s1 (403)   [on runnervmee2he]
+2026-12-26.06:54:38 [txg:135] snapshot sat-hole/vm@s1 (405)   [on runnervmee2he]
+2026-12-26.06:54:38 [txg:135] snapshot sat-hole/vm/disk-16k@s1 (407)   [on runnervmee2he]
+2026-12-26.06:54:38 [txg:135] snapshot sat-hole/vm/disk-8k@s1 (409)   [on runnervmee2he]
+2026-12-26.06:54:38 (13ms) ioctl snapshot
+    input:
+        snaps:
+            sat-hole@s1
+            sat-hole/fs@s1
+            sat-hole/vm@s1
+            sat-hole/vm/disk-16k@s1
+            sat-hole/vm/disk-8k@s1
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:38 zfs snapshot -r sat-hole@s1 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:48 [txg:164] vdev remove sat-hole vdev (log) /var/tmp/sat/members/log-0.img [on runnervmee2he]
+2026-12-26.06:54:48 zpool remove sat-hole /var/tmp/sat/members/log-0.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:49 [txg:213] snapshot sat-hole@s2 (299)   [on runnervmee2he]
+2026-12-26.06:54:49 [txg:213] snapshot sat-hole/fs@s2 (301)   [on runnervmee2he]
+2026-12-26.06:54:49 [txg:213] snapshot sat-hole/vm@s2 (303)   [on runnervmee2he]
+2026-12-26.06:54:49 [txg:213] snapshot sat-hole/vm/disk-16k@s2 (305)   [on runnervmee2he]
+2026-12-26.06:54:49 [txg:213] snapshot sat-hole/vm/disk-8k@s2 (307)   [on runnervmee2he]
+2026-12-26.06:54:49 (13ms) ioctl snapshot
+    input:
+        snaps:
+            sat-hole@s2
+            sat-hole/fs@s2
+            sat-hole/vm@s2
+            sat-hole/vm/disk-16k@s2
+            sat-hole/vm/disk-8k@s2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:49 zfs snapshot -r sat-hole@s2 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:50 [txg:264] snapshot sat-hole@s3 (94)   [on runnervmee2he]
+2026-12-26.06:54:50 [txg:264] snapshot sat-hole/fs@s3 (96)   [on runnervmee2he]
+2026-12-26.06:54:50 [txg:264] snapshot sat-hole/vm@s3 (98)   [on runnervmee2he]
+2026-12-26.06:54:50 [txg:264] snapshot sat-hole/vm/disk-16k@s3 (100)   [on runnervmee2he]
+2026-12-26.06:54:50 [txg:264] snapshot sat-hole/vm/disk-8k@s3 (102)   [on runnervmee2he]
+2026-12-26.06:54:50 (13ms) ioctl snapshot
+    input:
+        snaps:
+            sat-hole@s3
+            sat-hole/fs@s3
+            sat-hole/vm@s3
+            sat-hole/vm/disk-16k@s3
+            sat-hole/vm/disk-8k@s3
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:50 zfs snapshot -r sat-hole@s3 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:55 zpool export sat-hole [user 0 (root) on runnervmee2he:linux]
+

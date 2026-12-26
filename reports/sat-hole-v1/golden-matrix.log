@@ -1,0 +1,8 @@
+sat-hole-v1 pass       control-sat-hole                 expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-hole-v1 pass       labels-sat-hole-all-hints-roots  expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-hole-v1 pass       labels-sat-hole-rings-roots      expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-hole-v1 pass       labels-sat-hole-vdev-phys-hints  expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-hole-v1 pass       member-sat-hole-one-of-each-mirror expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-hole-v1 pass       member-sat-hole-second-mirror-gone expected refused | partial actual partial  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-hole-v1: 243 manifest(s) written for another pool, not run here
+sat-hole-v1: 6 pass
