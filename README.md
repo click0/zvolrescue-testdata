@@ -128,11 +128,17 @@ manifests, for all of them but the two held out and `sat-expand`, which
 is refused whole; `sat-slog`, frozen, has no last state without its rings
 and is read through a layout alone
 ([manifests/README.md](manifests/README.md)). And 14 manifests fill the
-cells [COVERAGE.md](COVERAGE.md) showed empty. Two more pools have their
-manifests here, 20 of them, and no release yet: `sat-ubuntu20` and
-`sat-ubuntu18`, made by the ZFS on Linux 0.8.3 and 0.7.5 in the kernels
-of Ubuntu 20.04 and 18.04, built and judged in zvolrescue's
-`realworld.yml` ([ROADMAP.md](ROADMAP.md), stage 5).
+cells [COVERAGE.md](COVERAGE.md) showed empty. And two pools made by ZFS
+on Linux before it was OpenZFS 2.0, each in a VM of the Ubuntu release
+whose kernel ships it, where the pools of stage 3 go back to OpenZFS 2.1:
+`sat-ubuntu20`, a mirror beside a raidz2 made by the 0.8.3 of Ubuntu
+20.04, the first release with encryption, with volumes of aes-256-ccm
+under a passphrase and one of gzip — 173 MB, 10 manifests, 10 passed; and
+`sat-ubuntu18`, a mirror beside a raidz1 made by the 0.7.5 of Ubuntu
+18.04, before encryption, device removal and project quotas, where every
+dataset's header is of 2 KiB and not of 4 — 84 MB, 10 manifests, 10
+passed. No program had to change for either ([ROADMAP.md](ROADMAP.md),
+stage 5).
 
 **`image-v1`**, the first kernel-built golden image: one pool, `golden`, with
 mirror-2, raidz2-4 and draid1 top-level vdevs at `ashift` 12, eleven

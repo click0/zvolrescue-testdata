@@ -445,29 +445,32 @@ pool alone.
   which has no header of its own to be found by — 7 of 7 at its first
   build.
 
-* *Built and judged; not yet published.* **Pools the oldest code still
-  in use made**, 20 manifests. The pools of stage 3 go back to OpenZFS
-  2.1; these are made by ZFS on Linux before it was OpenZFS 2.0, each in
-  a VM of the Ubuntu release whose kernel ships it (the `satellite-vm`
-  job of `realworld.yml`, as Debian 12's). `sat-ubuntu20`, a mirror
-  beside a raidz2 made by 0.8.3, the first release with encryption:
-  volumes of aes-256-ccm under a passphrase — 10 of 10 at its first
-  build, run 51912915775. `sat-ubuntu18`, a mirror beside a raidz1 made
-  by 0.7.5, before encryption, device removal and project quotas: every
-  dataset's header is of 2 KiB, which the build checks (36 of them, none
-  of 4) — a newer OpenZFS told to hold back does not write those,
-  `sat-v28` and `sat-nofeatures`, made by 2.4, having headers of four.
-  Every volume, file and event of it read at the first build that got as
-  far, the pool found at its headers with the rings gone; the ten cases
-  were `defect` all the same, for a size: the zdb of 0.7 rounds what a
-  dataset references another way than zdb has since 0.8, and the matrix
-  renders it now as the zdb that wrote the oracle does. 10 of 10 since,
-  run 51915975705. The builder had two things to learn from 0.7 besides:
+* *Done* (2026-12-26). **Pools the oldest code still in use made**,
+  published as `sat-ubuntu20-v1` and `sat-ubuntu18-v1`, 20 manifests,
+  all in their category. The pools of stage 3 go back to OpenZFS 2.1;
+  these are made by ZFS on Linux before it was OpenZFS 2.0, each in a VM
+  of the Ubuntu release whose kernel ships it (the `satellite-vm` job of
+  `realworld.yml`, as Debian 12's). `sat-ubuntu20`, a mirror beside a
+  raidz2 made by 0.8.3, the first release with encryption: volumes of
+  aes-256-ccm under a passphrase — 10 of 10 at its first build, run
+  51912915775. `sat-ubuntu18`, a mirror beside a raidz1 made by 0.7.5,
+  before encryption, device removal and project quotas: every dataset's
+  header is of 2 KiB, which the build checks (36 of them, none of 4) — a
+  newer OpenZFS told to hold back does not write those, `sat-v28` and
+  `sat-nofeatures`, made by 2.4, having headers of four. Every volume,
+  file and event of it read at the first build that got as far, the pool
+  found at its headers with the rings gone; the ten cases were `defect`
+  all the same, for a size: the zdb of 0.7 rounds what a dataset
+  references another way than zdb has since 0.8, and the matrix renders
+  it now as the zdb that wrote the oracle does. 10 of 10 since, run
+  51915975705. The builder had two things to learn from 0.7 besides:
   `zfs version` is not yet a command there, and its zdb does not open a
   pool that has just been exported, finding its name in the cache file
-  the export left it in. Both pools wait for the token
-  `publish-golden.yml` writes here with: it stopped being accepted on
-  2026-12-26, between two runs. Their runs' artifacts keep 14 days.
+  the export left it in. Both waited some hours for the token
+  `publish-golden.yml` writes here with: it stopped being accepted
+  between two runs, and when it had been renewed the secret still held
+  the string of before. That workflow says now what it can of a secret
+  GitHub refuses, and of one it accepts the day it lapses: 2027-01-25.
 
 * *Planned.* **A pool carried across versions**: made by the oldest of
   those, exported, imported and upgraded by the newest, and written
