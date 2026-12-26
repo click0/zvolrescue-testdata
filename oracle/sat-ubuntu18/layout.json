@@ -1,0 +1,83 @@
+{
+ "pool": "sat-ubuntu18",
+ "image_tag": "sat-ubuntu18-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "mirror",
+   "members": [
+    "t0-mirror-0",
+    "t0-mirror-1"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "kind": "raidz1",
+   "members": [
+    "t1-raidz1-0",
+    "t1-raidz1-1",
+    "t1-raidz1-2"
+   ],
+   "groups": [
+    {
+     "kind": "raidz1",
+     "nparity": 1,
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-mirror-0": {
+   "file": "mirror-0a.img",
+   "guid": "353604517592098686",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t0-mirror-1": {
+   "file": "mirror-0b.img",
+   "guid": "4683726711524401424",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  },
+  "t1-raidz1-0": {
+   "file": "raidz1-0.img",
+   "guid": "7259118760152547673",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 0
+  },
+  "t1-raidz1-1": {
+   "file": "raidz1-1.img",
+   "guid": "16638569551764487969",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 1
+  },
+  "t1-raidz1-2": {
+   "file": "raidz1-2.img",
+   "guid": "6749227710307492838",
+   "top": 1,
+   "group": 0,
+   "group_kind": "raidz1",
+   "index": 2
+  }
+ }
+}

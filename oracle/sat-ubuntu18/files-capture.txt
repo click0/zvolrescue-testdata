@@ -1,0 +1,63 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 4.15.0-212-generic x86_64
+openzfs: zfs-0.7.5-1ubuntu16.12
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-ubuntu18
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-ubuntu18
+ state: ONLINE
+  scan: none requested
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-ubuntu18                            ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	  raidz1-1                              ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-0.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-1.img   ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-2.img   ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                          MOUNTED  MOUNTPOINT                             USED  REFER
+sat-ubuntu18                       no  /var/tmp/sat/altroot/sat-ubuntu18     71.5M   112K
+sat-ubuntu18@s0                     -  -                                        0B   112K
+sat-ubuntu18@s1                     -  -                                        0B   112K
+sat-ubuntu18@s2                     -  -                                        0B   112K
+sat-ubuntu18@s3                     -  -                                        0B   112K
+sat-ubuntu18/fs                    no  /var/tmp/sat/altroot/sat-ubuntu18/fs  1.45M  1.18M
+sat-ubuntu18/fs@s0                  -  -                                     93.3K  1.11M
+sat-ubuntu18/fs@s1                  -  -                                     93.3K  1.13M
+sat-ubuntu18/fs@s2                  -  -                                     93.3K  1.16M
+sat-ubuntu18/fs@s3                  -  -                                        0B  1.18M
+sat-ubuntu18/vm                    no  /var/tmp/sat/altroot/sat-ubuntu18/vm  68.8M   112K
+sat-ubuntu18/vm@s0                  -  -                                        0B   112K
+sat-ubuntu18/vm@s1                  -  -                                        0B   112K
+sat-ubuntu18/vm@s2                  -  -                                        0B   112K
+sat-ubuntu18/vm@s3                  -  -                                        0B   112K
+sat-ubuntu18/vm/disk-16k            -  -                                     19.6M  16.1M
+sat-ubuntu18/vm/disk-16k@s0         -  -                                     1.15M  16.1M
+sat-ubuntu18/vm/disk-16k@s1         -  -                                      157K  16.1M
+sat-ubuntu18/vm/disk-16k@s2         -  -                                      157K  16.1M
+sat-ubuntu18/vm/disk-16k@s3         -  -                                        0B  16.1M
+sat-ubuntu18/vm/disk-4k             -  -                                     24.0M  19.4M
+sat-ubuntu18/vm/disk-4k@s0          -  -                                     1.58M  19.6M
+sat-ubuntu18/vm/disk-4k@s1          -  -                                      240K  19.5M
+sat-ubuntu18/vm/disk-4k@s2          -  -                                      249K  19.4M
+sat-ubuntu18/vm/disk-4k@s3          -  -                                        0B  19.4M
+sat-ubuntu18/vm/disk-8k             -  -                                     12.5M  9.97M
+sat-ubuntu18/vm/disk-8k@s0          -  -                                      852K  10.1M
+sat-ubuntu18/vm/disk-8k@s1          -  -                                      249K  10.1M
+sat-ubuntu18/vm/disk-8k@s2          -  -                                      249K  10.1M
+sat-ubuntu18/vm/disk-8k@s3          -  -                                        0B  9.97M
+sat-ubuntu18/vm/disk-gzip           -  -                                     12.5M  9.97M
+sat-ubuntu18/vm/disk-gzip@s0        -  -                                      930K  10.1M
+sat-ubuntu18/vm/disk-gzip@s1        -  -                                      249K  9.97M
+sat-ubuntu18/vm/disk-gzip@s2        -  -                                      249K  10.0M
+sat-ubuntu18/vm/disk-gzip@s3        -  -                                        0B  9.97M
+members: unchanged after the export (their sums against members.sha256)

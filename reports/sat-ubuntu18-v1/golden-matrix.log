@@ -1,0 +1,12 @@
+sat-ubuntu18-v1 pass       control-sat-ubuntu18             expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-ubuntu18-v1 pass       data-sat-ubuntu18-first-mirror-side expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1 pass       data-sat-ubuntu18-one-raidz1-member expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1 pass       data-sat-ubuntu18-two-raidz1-members expected refused | partial actual partial  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1 pass       labels-sat-ubuntu18-all-hints-roots expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu18-v1 pass       labels-sat-ubuntu18-rings-roots  expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu18-v1 pass       labels-sat-ubuntu18-vdev-phys-hints expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu18-v1 pass       member-sat-ubuntu18-one-of-each  expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1 pass       member-sat-ubuntu18-two-raidz1-gone expected refused | partial actual partial  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1 pass       metadata-sat-ubuntu18-mos-one-copy expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu18-v1: 259 manifest(s) written for another pool, not run here
+sat-ubuntu18-v1: 10 pass

@@ -1,0 +1,39 @@
+------------------------------------
+LABEL 0
+------------------------------------
+    version: 5000
+    name: 'sat-ubuntu18'
+    state: 1
+    txg: 169
+    pool_guid: 4468321498512029152
+    errata: 0
+    hostname: 'sat'
+    top_guid: 4330115719023698656
+    guid: 4683726711524401424
+    vdev_children: 2
+    vdev_tree:
+        type: 'mirror'
+        id: 0
+        guid: 4330115719023698656
+        metaslab_array: 139
+        metaslab_shift: 24
+        ashift: 12
+        asize: 263716864
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 353604517592098686
+            path: '/var/tmp/sat/members/mirror-0a.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 4683726711524401424
+            path: '/var/tmp/sat/members/mirror-0b.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+    labels = 0 1 2 3 

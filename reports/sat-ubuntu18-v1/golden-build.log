@@ -1,0 +1,26 @@
+Warning: Permanently added '[127.0.0.1]:2222' (ED25519) to the list of known hosts.
+== sat-ubuntu18 (sat-ubuntu18-v1)
+== initial fill
+== oracle
+== export
+split-capture: 3 MiB in 37 files, the largest sat-ubuntu18_vm_disk-4k@s3 (0 MiB)
+== dataset headers of 2 KiB: 36, of 4 KiB: 0
+== files and history, the pool imported read-only
+sat-ubuntu18: 3 entries
+sat-ubuntu18@s0: 3 entries, the same as sat-ubuntu18
+sat-ubuntu18@s1: 3 entries, the same as sat-ubuntu18
+sat-ubuntu18@s2: 3 entries, the same as sat-ubuntu18
+sat-ubuntu18@s3: 3 entries, the same as sat-ubuntu18
+sat-ubuntu18/fs: 61 entries
+sat-ubuntu18/fs@s0: 49 entries
+sat-ubuntu18/fs@s1: 53 entries
+sat-ubuntu18/fs@s2: 57 entries
+sat-ubuntu18/fs@s3: 61 entries, the same as sat-ubuntu18/fs
+sat-ubuntu18/vm: 1 entries
+sat-ubuntu18/vm@s0: 1 entries, the same as sat-ubuntu18/vm
+sat-ubuntu18/vm@s1: 1 entries, the same as sat-ubuntu18/vm
+sat-ubuntu18/vm@s2: 1 entries, the same as sat-ubuntu18/vm
+sat-ubuntu18/vm@s3: 1 entries, the same as sat-ubuntu18/vm
+15 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

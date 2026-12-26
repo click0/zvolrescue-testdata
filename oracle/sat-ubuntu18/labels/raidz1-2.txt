@@ -1,0 +1,46 @@
+------------------------------------
+LABEL 0
+------------------------------------
+    version: 5000
+    name: 'sat-ubuntu18'
+    state: 1
+    txg: 169
+    pool_guid: 4468321498512029152
+    errata: 0
+    hostname: 'sat'
+    top_guid: 14420971576625838175
+    guid: 6749227710307492838
+    vdev_children: 2
+    vdev_tree:
+        type: 'raidz'
+        id: 1
+        guid: 14420971576625838175
+        nparity: 1
+        metaslab_array: 136
+        metaslab_shift: 24
+        ashift: 12
+        asize: 791150592
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 7259118760152547673
+            path: '/var/tmp/sat/members/raidz1-0.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 16638569551764487969
+            path: '/var/tmp/sat/members/raidz1-1.img'
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 6749227710307492838
+            path: '/var/tmp/sat/members/raidz1-2.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+    labels = 0 1 2 3 

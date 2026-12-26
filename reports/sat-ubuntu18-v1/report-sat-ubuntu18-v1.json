@@ -1,0 +1,769 @@
+[
+ {
+  "id": "control-sat-ubuntu18",
+  "description": "Nothing damaged and nothing told, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/fs@s0": "ok",
+    "sat-ubuntu18/fs@s1": "ok",
+    "sat-ubuntu18/fs@s2": "ok",
+    "sat-ubuntu18/fs@s3": "ok",
+    "sat-ubuntu18/vm": "ok",
+    "sat-ubuntu18/vm@s0": "ok",
+    "sat-ubuntu18/vm@s1": "ok",
+    "sat-ubuntu18/vm@s2": "ok",
+    "sat-ubuntu18/vm@s3": "ok",
+    "sat-ubuntu18@s0": "ok",
+    "sat-ubuntu18@s1": "ok",
+    "sat-ubuntu18@s2": "ok",
+    "sat-ubuntu18@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18/vm/disk-16k": "ok",
+    "sat-ubuntu18/vm/disk-4k": "ok",
+    "sat-ubuntu18/vm/disk-8k": "ok",
+    "sat-ubuntu18/vm/disk-gzip": "ok"
+   },
+   "detail": {
+    "sat-ubuntu18/vm/disk-16k": [
+     "c0056, born at txg 153"
+    ],
+    "sat-ubuntu18/vm/disk-4k": [
+     "c0058, born at txg 155"
+    ],
+    "sat-ubuntu18/vm/disk-8k": [
+     "c0055, born at txg 152"
+    ],
+    "sat-ubuntu18/vm/disk-gzip": [
+     "c0057, born at txg 154"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "data-sat-ubuntu18-first-mirror-side",
+  "description": "The written space of the mirror's first member overwritten with garbage, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "data-sat-ubuntu18-one-raidz1-member",
+  "description": "The written space of one raidz1 member overwritten with garbage, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: one column of every block there",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "data-sat-ubuntu18-two-raidz1-members",
+  "description": "The written space of two raidz1 members overwritten with garbage at once, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: two columns of every block there, with parity for one",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-16k": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-gzip": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-4k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "incomplete (entries said not whole)",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu18-all-hints-roots",
+  "description": "Every label of every member zeroed whole on the mirror beside a raidz1 that Ubuntu 18.04 made with ZFS on Linux 0.7 \u2014 configuration and rings \u2014 the layout given by hand and the pool read at the object-set headers zvolcarve roots finds",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout",
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t1-raidz1-0": "refused",
+    "label t1-raidz1-1": "refused",
+    "label t1-raidz1-2": "refused",
+    "uberblock txg 160": "refused",
+    "uberblock txg 169": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t1-raidz1-0": "refused",
+    "rings t1-raidz1-1": "refused",
+    "rings t1-raidz1-2": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu18-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the mirror beside a raidz1 that Ubuntu 18.04 made with ZFS on Linux 0.7, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "refused",
+    "uberblock txg 169": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t1-raidz1-0": "refused",
+    "rings t1-raidz1-1": "refused",
+    "rings t1-raidz1-2": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu18-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the mirror beside a raidz1 that Ubuntu 18.04 made with ZFS on Linux 0.7, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t1-raidz1-0": "refused",
+    "label t1-raidz1-1": "refused",
+    "label t1-raidz1-2": "refused",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "member-sat-ubuntu18-one-of-each",
+  "description": "One half of the mirror and one member of the raidz1 absent, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "member-sat-ubuntu18-two-raidz1-gone",
+  "description": "Two of the three raidz1 members absent, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-16k": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-gzip": "incomplete (blocks written as zeros)",
+   "sat-ubuntu18/vm/disk-4k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "incomplete (entries said not whole)",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ },
+ {
+  "id": "metadata-sat-ubuntu18-mos-one-copy",
+  "description": "One copy of the MOS's header overwritten with garbage, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu18/vm/disk-8k": "ok",
+   "sat-ubuntu18/vm/disk-16k": "ok",
+   "sat-ubuntu18/vm/disk-gzip": "ok",
+   "sat-ubuntu18/vm/disk-4k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu18": "ok",
+    "sat-ubuntu18/fs": "ok",
+    "sat-ubuntu18/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    169
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz1-0": "ok",
+    "label t1-raidz1-1": "ok",
+    "label t1-raidz1-2": "ok",
+    "uberblock txg 160": "ok",
+    "uberblock txg 169": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz1-0": "ok",
+    "rings t1-raidz1-1": "ok",
+    "rings t1-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu18-v1"
+ }
+]

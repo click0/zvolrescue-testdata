@@ -1,0 +1,10 @@
+
+Uberblock:
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 160
+	guid_sum = 3563423824373939725
+	timestamp = 1798270432 UTC = Sat Dec 26 07:33:52 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+

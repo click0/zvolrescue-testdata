@@ -15,13 +15,13 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-259 manifests; not counted, their pool having no oracle here: control-sat-ubuntu18, data-sat-ubuntu18-first-mirror-side, data-sat-ubuntu18-one-raidz1-member, data-sat-ubuntu18-two-raidz1-members, labels-sat-ubuntu18-all-hints-roots, labels-sat-ubuntu18-rings-roots, labels-sat-ubuntu18-vdev-phys-hints, member-sat-ubuntu18-one-of-each, member-sat-ubuntu18-two-raidz1-gone, metadata-sat-ubuntu18-mos-one-copy.
+269 manifests.
 
 ## Top-level vdevs, by class and position
 
 | Class | Position | `draid1` | `draid2` | `file` | `file (log)` | `mirror` | `mirror (dedup)` | `mirror (special)` | `raidz1` | `raidz2` | `raidz3` |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| labels | none | 9 | — | 4 | 1 | 36 | 3 | 3 | 22 | 25 | 2 |
+| labels | none | 9 | — | 4 | 1 | 39 | 3 | 3 | 25 | 25 | 2 |
 | labels | within | — | — | — | — | — | — | — | — | — | — |
 | labels | at | — | — | — | — | — | — | — | — | — | — |
 | labels | past | — | — | — | — | — | — | — | — | — | — |
@@ -33,13 +33,13 @@ rows here. An empty cell (—) is a combination no manifest tests.
 | partition | ? | — | — | — | — | — | — | — | — | 3 | — |
 | data | none | — | — | — | — | — | — | — | — | — | — |
 | data | within | — | 2 | — | — | 1 | — | — | — | 8 | 2 |
-| data | at | 1 | 1 | — | — | 7 | — | 1 | 6 | 5 | 1 |
-| data | past | 1 | — | 2 | — | 2 | 1 | 1 | 2 | 1 | 1 |
+| data | at | 1 | 1 | — | — | 8 | — | 1 | 7 | 5 | 1 |
+| data | past | 1 | — | 2 | — | 2 | 1 | 1 | 3 | 1 | 1 |
 | data | ? | — | 2 | — | — | — | — | — | — | — | — |
 | member | none | — | — | — | — | — | — | — | — | — | — |
 | member | within | — | 2 | — | — | 1 | — | — | — | 3 | 2 |
-| member | at | 1 | 1 | — | — | 12 | — | 1 | 7 | 4 | 1 |
-| member | past | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 1 | 1 | 1 |
+| member | at | 1 | 1 | — | — | 13 | — | 1 | 8 | 4 | 1 |
+| member | past | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | 1 | 1 |
 | member | ? | — | 10 | — | — | — | — | — | — | 2 | — |
 | older-self | none | — | — | — | — | — | — | — | — | — | — |
 | older-self | within | — | — | — | — | — | — | — | — | — | — |
@@ -65,11 +65,11 @@ the pool at all).
 
 | Class | none | within | at | past | ? | outcome decided |
 |---|---|---|---|---|---|---|
-| labels | 60 | — | — | — | 5 | 2 |
+| labels | 63 | — | — | — | 5 | 2 |
 | partition | 5 | — | — | — | 3 | 5 |
-| metadata | 4 | — | — | — | 12 | 0 |
-| data | 1 | 13 | 21 | 10 | 13 | 45 |
-| member | 3 | 6 | 24 | 10 | 12 | 43 |
+| metadata | 4 | — | — | — | 13 | 0 |
+| data | 1 | 13 | 23 | 11 | 13 | 48 |
+| member | 3 | 6 | 25 | 11 | 12 | 45 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 8 | 1 | 8 | 9 |
-| control | 26 | — | — | — | — | 0 |
+| control | 27 | — | — | — | — | 0 |
