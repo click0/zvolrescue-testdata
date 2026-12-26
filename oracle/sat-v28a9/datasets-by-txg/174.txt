@@ -1,0 +1,23 @@
+Dataset mos [META], ID 0, cr_txg 4, 388K, 142 objects
+Dataset sat-v28a9/fs@s2 [ZPL], ID 81, cr_txg 174, 992K, 61 objects
+Dataset sat-v28a9/fs@s1 [ZPL], ID 409, cr_txg 123, 979K, 57 objects
+Dataset sat-v28a9/fs@s0 [ZPL], ID 388, cr_txg 72, 964K, 53 objects
+Dataset sat-v28a9/fs [ZPL], ID 136, cr_txg 12, 992K, 61 objects
+Dataset sat-v28a9/vm/disk-8k@s0 [ZVOL], ID 396, cr_txg 72, 8.22M, 2 objects
+Dataset sat-v28a9/vm/disk-8k@s2 [ZVOL], ID 93, cr_txg 174, 8.22M, 2 objects
+Dataset sat-v28a9/vm/disk-8k@s1 [ZVOL], ID 419, cr_txg 123, 8.22M, 2 objects
+Dataset sat-v28a9/vm/disk-8k [ZVOL], ID 64, cr_txg 8, 8.22M, 2 objects
+Dataset sat-v28a9/vm/disk-16k@s2 [ZVOL], ID 99, cr_txg 174, 16.1M, 2 objects
+Dataset sat-v28a9/vm/disk-16k@s1 [ZVOL], ID 424, cr_txg 123, 16.1M, 2 objects
+Dataset sat-v28a9/vm/disk-16k@s0 [ZVOL], ID 400, cr_txg 72, 16.1M, 2 objects
+Dataset sat-v28a9/vm/disk-16k [ZVOL], ID 71, cr_txg 10, 16.1M, 2 objects
+Dataset sat-v28a9/vm@s2 [ZPL], ID 87, cr_txg 174, 70.6K, 6 objects
+Dataset sat-v28a9/vm@s1 [ZPL], ID 414, cr_txg 123, 70.6K, 6 objects
+Dataset sat-v28a9/vm@s0 [ZPL], ID 392, cr_txg 72, 70.6K, 6 objects
+Dataset sat-v28a9/vm [ZPL], ID 263, cr_txg 7, 70.6K, 6 objects
+Dataset sat-v28a9@s0 [ZPL], ID 384, cr_txg 72, 77.3K, 8 objects
+Dataset sat-v28a9@s1 [ZPL], ID 404, cr_txg 123, 77.3K, 8 objects
+Dataset sat-v28a9@s2 [ZPL], ID 75, cr_txg 174, 77.3K, 8 objects
+Dataset sat-v28a9 [ZPL], ID 51, cr_txg 1, 77.3K, 8 objects
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

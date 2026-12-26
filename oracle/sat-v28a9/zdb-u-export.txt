@@ -1,0 +1,14 @@
+
+Uberblock:
+	magic = 0000000000bab10c
+	version = 28
+	txg = 244
+	guid_sum = 18018037992623189860
+	timestamp = 1798266588 UTC = Sat Dec 26 06:29:48 2026
+	bp = DVA[0]=<0:3e88800:400> DVA[1]=<0:47c3800:400> DVA[2]=<0:82ca000:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique triple size=1000L/200P birth=244L/244P fill=177 cksum=0000001b60b314b1:000009f2c2fe6654:0001dd3c755cb036:003d676b01b707d4
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+	raidz_reflow state=0 off=0
+

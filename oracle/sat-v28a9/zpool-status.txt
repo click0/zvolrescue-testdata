@@ -1,0 +1,17 @@
+  pool: sat-v28a9
+ state: ONLINE
+status: The pool is formatted using a legacy on-disk format.  The pool can
+	still be used, but some features are unavailable.
+action: Upgrade the pool using 'zpool upgrade'.  Once this is done, the
+	pool will no longer be accessible on software that does not support
+	feature flags.
+config:
+
+	NAME                                   STATE     READ WRITE CKSUM
+	sat-v28a9                              ONLINE       0     0     0
+	  raidz1-0                             ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-0.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-1.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-2.img  ONLINE       0     0     0
+
+errors: No known data errors

@@ -1,0 +1,3856 @@
+Dataset mos [META], ID 0, cr_txg 4, 512K, 177 objects, rootbp DVA[0]=<0:3e88800:400> DVA[1]=<0:47c3800:400> DVA[2]=<0:82ca000:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique triple size=1000L/200P birth=244L/244P fill=177 cksum=0000001b60b314b1:000009f2c2fe6654:0001dd3c755cb036:003d676b01b707d4
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         0    2   128K    16K    82K     512   224K   39.51  DMU dnode (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 13
+Indirect blocks:
+               0 L1  0:3e86800:2000 0:40e9c00:2000 0:80c2800:2000 20000L/1400P F=177 B=244/244 cksum=000002cd3f247a26:00071260e2959e38:0b3205d0f8cdd69c:4a85e00e68d4f3a9
+               0  L0 0:3e86000:800 0:47c3000:800 0:82c9800:800 4000L/400P F=1 B=244/244 cksum=0000005b898b54fd:0000380f4c11b865:001292159598b7e5:0461e973a7254d1f
+            4000  L0 0:3e84c00:1400 0:47c1c00:1400 0:82c8400:1400 4000L/c00P F=32 B=244/244 cksum=000000b7cb4c6a7e:000131346c518194:0130ecc53ab67aae:e333b30b08b6b615
+            8000  L0 0:3e54400:1400 0:479b400:1400 0:82a1c00:1400 4000L/c00P F=32 B=225/225 cksum=000000bde03cbd06:0001384a98b4ab4b:013338aa69c06d5f:e122cc73a3fa8590
+            c000  L0 0:3e5a400:c00 0:47a1400:c00 0:82a7c00:c00 4000L/600P F=9 B=225/225 cksum=000000803057bbfd:00006343d17415a1:002dd6498dba5658:1009d819899559ca
+           10000  L0 0:2757400:1000 0:4139400:1000 0:8052800:1000 4000L/a00P F=32 B=225/225 cksum=0000009d3241c524:0000e0579b4a6bef:00bb2c748fee4a21:73c69c163f95ab22
+           14000  L0 0:3e59800:c00 0:47a0800:c00 0:82a7000:c00 4000L/600P F=15 B=225/225 cksum=0000007319268ee9:0000676a69356697:003345fcad34c69d:126d04d65bf69e7f
+           20000  L0 0:3e8f400:c00 0:47c8400:c00 0:82cec00:c00 4000L/600P F=11 B=244/244 cksum=000000832db2d3eb:00005efaf8bce133:002d5209de5b37ab:10c4aa8ffb83acb4
+           30000  L0 0:381e000:1400 0:4604800:1400 0:820ac00:1400 4000L/c00P F=32 B=174/174 cksum=000000d65346191a:00014d9ae5852b00:014b06009b8603b9:f62ae16c2502ff40
+           34000  L0 0:3820c00:c00 0:4607400:c00 0:820d800:c00 4000L/600P F=13 B=174/174 cksum=000000885531539d:00005e20477d5c1d:002d927214effed8:113b9a5b096b949f
+
+		segment [0000000000000200, 0000000000000400) size   512
+		segment [0000000000004000, 000000000000d200) size 36.5K
+		segment [0000000000010000, 0000000000015e00) size 23.5K
+		segment [0000000000020000, 0000000000021600) size 5.50K
+		segment [0000000000030000, 0000000000035a00) size 22.5K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         1    1   128K    16K    14K     512    32K  100.00  object directory (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 1
+	Fat ZAP stats:
+		Pointer table:
+			1024 elements
+			zt_blk: 0
+			zt_numblks: 0
+			zt_shift: 10
+			zt_blks_copied: 0
+			zt_nextblk: 0
+		ZAP entries: 13
+		Leaf blocks: 1
+		Total blocks: 2
+		zap_block_type: 0x8000000000000001
+		zap_magic: 0x2f52ab2ab
+		zap_salt: 0x5ea46e63
+		Leafs with 2^n pointers:
+			  9:      1 *
+		Blocks with n*5 entries:
+			  2:      1 *
+		Blocks n/10 full:
+			  9:      1 *
+		Entries with n chunks:
+			  3:      8 ********
+			  4:      1 *
+			  5:      1 *
+			  6:      0 
+			  7:      0 
+			  8:      0 
+			  9:      3 ***
+		Buckets with n entries:
+			  0:    499 ****************************************
+			  1:     13 **
+
+		creation_version = 28 
+		pool_props = 60 
+		org.illumos:checksum_salt = 865d95055f703dcf5044f431050eacac27cf68824f9aef483262d1060b908007
+		root_dataset = 32 
+		deflate = 1 
+		com.delphix:vdev_zap_map = 128 
+		config = 58 
+		com.klarasystems:txg_log_time:days = 0 1 1 1798266588 244 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+		com.klarasystems:txg_log_time:months = 0 1 1 1798266578 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+		com.klarasystems:txg_log_time:minutes = 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+		history = 57 
+		sync_bplist = 59 
+		free_bpobj = 41 
+Indirect blocks:
+               0 L0 0:15400:800 0:4015400:800 0:8007c00:800 4000L/400P F=1 B=4/4 cksum=0000005e2f752c55:00003f58091845bd:0017167a880605a8:05f942e6655fe840
+            4000 L0 0:3e83800:1400 0:47c0800:1400 0:82c7000:1400 4000L/c00P F=1 B=244/244 cksum=000000dc0b80b2aa:00016566587de217:01630e1815a56c2d:0718febc724bb342
+
+		segment [0000000000000000, 0000000000008000) size   32K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        32    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		head_dataset_obj = 51
+		parent_dir_obj = 0
+		origin_obj = 48
+		child_dir_zapobj = 34
+		used_bytes = 31.8M
+		compressed_bytes = 30.4M
+		uncompressed_bytes = 40.6M
+		quota = 0
+		reserved = 0
+		props_zapobj = 33
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 77.3K
+		used_breakdown[SNAP] = 0
+		used_breakdown[CHILD] = 31.7M
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        33    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		compression = 3 
+		snapdev = 1 
+Indirect blocks:
+               0 L0 0:25000:400 0:4025000:400 0:8017800:400 200L/200P F=1 B=6/6 cksum=00000002f6bab7cf:0000013c68d2c141:000043ce8a271973:0009f2b24374c196
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        34    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		$MOS = 35 
+		$ORIGIN = 42 
+		fs = 133 
+		$FREE = 38 
+		vm = 260 
+Indirect blocks:
+               0 L0 0:99400:400 0:4099400:400 0:8052400:400 200L/200P F=1 B=12/12 cksum=00000002eb794bb5:000001046e655bb4:0000330f943be20b:000744d7b584a088
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        35    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		head_dataset_obj = 0
+		parent_dir_obj = 32
+		origin_obj = 0
+		child_dir_zapobj = 37
+		used_bytes = 512K
+		compressed_bytes = 151K
+		uncompressed_bytes = 151K
+		quota = 0
+		reserved = 0
+		props_zapobj = 36
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 512K
+		used_breakdown[SNAP] = 0
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        36    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:10800:400 0:4010800:400 0:8003000:400 200L/200P F=1 B=4/4 cksum=00000000dea45c8c:0000006e14e58cee:00001b6deef07689:0004979d28140200
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        37    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:ec00:400 0:400ec00:400 0:8001400:400 200L/200P F=1 B=4/4 cksum=00000000dea452fe:0000006e14e0d90a:00001b6dedc5d77b:0004979cf64ed500
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        38    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		head_dataset_obj = 0
+		parent_dir_obj = 32
+		origin_obj = 0
+		child_dir_zapobj = 40
+		used_bytes = 0
+		compressed_bytes = 0
+		uncompressed_bytes = 0
+		quota = 0
+		reserved = 0
+		props_zapobj = 39
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 0
+		used_breakdown[SNAP] = 0
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        39    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:10400:400 0:4010400:400 0:8002c00:400 200L/200P F=1 B=4/4 cksum=00000000dea44592:0000006e14da3de2:00001b6dec225b0f:0004979cb064c300
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        40    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:15000:400 0:4015000:400 0:8007800:400 200L/200P F=1 B=4/4 cksum=00000000dea45824:0000006e14e361be:00001b6dee66c021:0004979d11204600
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        41    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        42    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		head_dataset_obj = 45
+		parent_dir_obj = 32
+		origin_obj = 0
+		child_dir_zapobj = 44
+		used_bytes = 0
+		compressed_bytes = 0
+		uncompressed_bytes = 0
+		quota = 0
+		reserved = 0
+		props_zapobj = 43
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 0
+		used_breakdown[SNAP] = 0
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 56
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        43    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:14c00:400 0:4014c00:400 0:8007400:400 200L/200P F=1 B=4/4 cksum=00000000dea4511a:0000006e14dfead2:00001b6ded8ac097:0004979cec75af00
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        44    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:14000:400 0:4014000:400 0:8006800:400 200L/200P F=1 B=4/4 cksum=00000000dea442bc:0000006e14d8d88e:00001b6debc9b8b9:0004979ca19f0a00
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        45    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 42
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 0
+		snapnames_zapobj = 46
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		creation_txg = 1
+		deadlist_obj = 49
+		used_bytes = 0
+		compressed_bytes = 0
+		uncompressed_bytes = 0
+		unique = 0
+		fsid_guid = 19864575080027396
+		guid = 2964996268639507264
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = HOLE [L0 unallocated] size=200L birth=0L
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        46    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		$ORIGIN = 48 
+Indirect blocks:
+               0 L0 0:14800:400 0:4014800:400 0:8007000:400 200L/200P F=1 B=4/4 cksum=00000001770f8b02:000000aeb13f3ad0:0000294010b8eb11:000694ca5ac8a814
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        47    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:13c00:400 0:4013c00:400 0:8006400:400 200L/200P F=1 B=4/4 cksum=00000000dea45762:0000006e14e30242:00001b6dee4f10df:0004979d0d2dbb00
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        48    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 42
+		prev_snap_obj = 0
+		prev_snap_txg = 0
+		next_snap_obj = 45
+		snapnames_zapobj = 0
+		num_children = 6
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		creation_txg = 1
+		deadlist_obj = 47
+		used_bytes = 0
+		compressed_bytes = 0
+		uncompressed_bytes = 0
+		unique = 0
+		fsid_guid = 39946892762977444
+		guid = 6172736384052166998
+		flags = 4
+		next_clones_obj = 55
+		props_obj = 0
+		bp = HOLE [L0 unallocated] size=200L birth=0L
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        49    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 50 
+Indirect blocks:
+               0 L0 0:10000:400 0:4010000:400 0:8002800:400 200L/200P F=1 B=4/4 cksum=00000000ded44cc8:0000006e294dc7ba:00001b7251127303:0004983f4bf78ea0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        50    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        51    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 32
+		prev_snap_obj = 140
+		prev_snap_txg = 225
+		next_snap_obj = 0
+		snapnames_zapobj = 52
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:38 2026
+		creation_txg = 1
+		deadlist_obj = 141
+		used_bytes = 77.3K
+		compressed_bytes = 34.5K
+		uncompressed_bytes = 34.5K
+		unique = 0
+		fsid_guid = 1477138979774987
+		guid = 16508605434338338585
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:a9d800:400> DVA[1]=<0:40d3800:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=13L/13P fill=8 cksum=000000215228f7e7:000009f3d482bec3:00019fa25c56bda1:0030c82dfca61d8e
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        52    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		s0 = 384 
+		s3 = 140 
+		s1 = 404 
+		s2 = 75 
+Indirect blocks:
+               0 L0 0:3e52400:400 0:4799400:400 0:829fc00:400 200L/200P F=1 B=225/225 cksum=00000001a6704e69:000000b01b9a23f6:000026f4a61a1b7d:000600157ebd45c8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        53    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 54 
+Indirect blocks:
+               0 L0 0:13800:400 0:4013800:400 0:8006000:400 200L/200P F=1 B=4/4 cksum=00000000ded44474:0000006e2949ae2a:00001b72500e0f8b:0004983f208fd7e0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        54    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        55    1   128K    512     2K     512    512  100.00  DSL dataset next clones (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		184 = 388 
+		190 = 400 
+		18c = 396 
+		180 = 384 
+		188 = 392 
+Indirect blocks:
+               0 L0 0:2bee800:400 0:42f8000:400 0:80ff400:400 200L/200P F=1 B=72/72 cksum=00000001f8994949:000000b4d74b0e86:000027639280d519:000615bb5bdd3e24
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        56    1   128K    512     2K     512    512  100.00  DSL dir clones (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		107 = 263 
+		33 = 51 
+		40 = 64 
+		47 = 71 
+		88 = 136 
+Indirect blocks:
+               0 L0 0:97c00:400 0:4097c00:400 0:8050c00:400 200L/200P F=1 B=12/12 cksum=00000001e145dda4:000000babbcea7b2:000027f839d911d3:00061234ccb38014
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        57    1   128K   128K    28K     512   128K  100.00  SPA history (K=inherit) (Z=inherit=on)
+                                                40   bonus  SPA history offsets
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		pool_create_len = 2000
+		phys_max_off = 491651
+		bof = 2000
+		eof = 18184
+		records_lost = 0
+Indirect blocks:
+               0 L0 0:3e74000:3800 0:47b5000:3800 0:82bb800:3800 20000L/2400P F=1 B=235/235 cksum=000003b7e3074ad1:000dc30744eb64aa:2491ec535c4fb5d3:6da0ad5ab123012e
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        58    1   128K    16K     6K     512    16K  100.00  packed nvlist (K=inherit) (Z=inherit=on)
+                                                 8   bonus  packed nvlist size
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+        version: 28
+        name: 'sat-v28a9'
+        state: 1
+        txg: 244
+        pool_guid: 2139211005354753066
+        errata: 0
+        min_alloc: 512
+        max_alloc: 512
+        hostid: 1983554390
+        hostname: 'runnervmee2he'
+        com.delphix:has_per_vdev_zaps
+        vdev_children: 1
+        vdev_tree:
+            type: 'root'
+            id: 0
+            guid: 2139211005354753066
+            create_txg: 4
+            children[0]:
+                type: 'raidz'
+                id: 0
+                guid: 5731064030931905869
+                nparity: 1
+                metaslab_array: 256
+                metaslab_shift: 26
+                ashift: 9
+                asize: 791150592
+                min_alloc: 512
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_top: 129
+                children[0]:
+                    type: 'file'
+                    id: 0
+                    guid: 9494785098134553616
+                    path: '/var/tmp/sat/members/raidz1-0.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 130
+                children[1]:
+                    type: 'file'
+                    id: 1
+                    guid: 7722888357739267402
+                    path: '/var/tmp/sat/members/raidz1-1.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 131
+                children[2]:
+                    type: 'file'
+                    id: 2
+                    guid: 11376833574172261523
+                    path: '/var/tmp/sat/members/raidz1-2.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 132
+        features_for_read:
+Indirect blocks:
+               0 L0 0:3e82c00:c00 0:47bfc00:c00 0:82c6400:c00 4000L/600P F=1 B=244/244 cksum=000000847c558872:00005f78b0d70b36:002ae0162715b850:0eeb410173703735
+
+		segment [0000000000000000, 0000000000004000) size   16K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        59    1   128K    16K     4K     512    16K  100.00  bpobj (K=inherit) (Z=uncompressed)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 5
+		bytes = 61.9K
+		comp = 19K
+		uncomp = 19K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:3e81800:800 0:47be800:800 0:82c5000:800 4000L/400P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7f400:2400 0:47bc400:2400 0:82c2c00:2400 4000L/1800P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7d000:2400 0:47ba000:2400 0:82c0800:2400 4000L/1600P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7b000:2000 0:40e7c00:2000 0:80c0800:2000 4000L/1400P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e82000:c00 0:47bf000:c00 0:82c5800:c00 4000L/600P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3e90000:800 0:47c9000:800 0:82cf800:800 4000L/400P F=1 B=244/244 cksum=00000059436a6cd1:00003939a7d62194:00139be65d31b784:04be2c484109e989
+
+		segment [0000000000000000, 0000000000004000) size   16K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        60    1   128K    512     2K     512    512  100.00  Pool properties (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		ashift = 9 
+		autotrim = 0 
+Indirect blocks:
+               0 L0 0:fc00:400 0:400fc00:400 0:8002400:400 200L/200P F=1 B=4/4 cksum=00000002ae41b0ba:0000012416a9cf01:00003fbcffc80373:00097f7737117db6
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        61    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		head_dataset_obj = 64
+		parent_dir_obj = 260
+		origin_obj = 48
+		child_dir_zapobj = 63
+		used_bytes = 10.4M
+		compressed_bytes = 9.94M
+		uncompressed_bytes = 19.4M
+		quota = 0
+		reserved = 0
+		props_zapobj = 62
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 8.22M
+		used_breakdown[SNAP] = 2.17M
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        62    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		compression = 3 
+		checksum = 7 
+Indirect blocks:
+               0 L0 0:64400:400 0:4064400:400 0:8034400:400 200L/200P F=1 B=9/9 cksum=00000002a483bc62:000001135c4dd412:000039809c02b433:0008369fc067ee98
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        63    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:5d000:400 0:405d000:400 0:802d000:400 200L/200P F=1 B=8/8 cksum=0000000084760382:00000041b215ba02:0000106b6c63a4ff:0002c1dcbb466b00
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        64    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 61
+		prev_snap_obj = 161
+		prev_snap_txg = 225
+		next_snap_obj = 0
+		snapnames_zapobj = 65
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		creation_txg = 8
+		deadlist_obj = 162
+		used_bytes = 8.22M
+		compressed_bytes = 8.11M
+		uncompressed_bytes = 16.1M
+		unique = 0
+		fsid_guid = 40049236125540102
+		guid = 7361232408079782145
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3d58c00:400> DVA[1]=<0:4750400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=214L/214P fill=2 cksum=0000001c060fe3ff:0000095d95ca87ca:0001a4b4adb0f9e0:00338d934e05e616
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        65    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		s3 = 161 
+		s0 = 396 
+		s2 = 93 
+		s1 = 419 
+Indirect blocks:
+               0 L0 0:3e53800:400 0:479a800:400 0:82a1000:400 200L/200P F=1 B=225/225 cksum=000000015044cc35:00000085b23003a2:00001c6f80457967:00043f39db217108
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        66    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 67 
+Indirect blocks:
+               0 L0 0:61000:400 0:4061000:400 0:8031000:400 200L/200P F=1 B=8/8 cksum=0000000088a8df8b:00000043bfee02c6:000010ed2dd0e46d:0002d764165821f0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        67    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        68    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		head_dataset_obj = 71
+		parent_dir_obj = 260
+		origin_obj = 48
+		child_dir_zapobj = 70
+		used_bytes = 19.5M
+		compressed_bytes = 19.3M
+		uncompressed_bytes = 19.3M
+		quota = 0
+		reserved = 0
+		props_zapobj = 69
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 16.1M
+		used_breakdown[SNAP] = 3.41M
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        69    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		checksum = 8 
+		compression = 2 
+Indirect blocks:
+               0 L0 0:81400:400 0:4081400:400 0:8047800:400 200L/200P F=1 B=11/11 cksum=000000034ab811b0:000001652a0fd086:00004dcb25a0d589:000b98615ac314c8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        70    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:78000:400 0:4078000:400 0:803e400:400 200L/200P F=1 B=10/10 cksum=000000012aaa4a10:000000937fd073e6:000024b5f434c10d:0006239e08cb1800
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        71    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 68
+		prev_snap_obj = 168
+		prev_snap_txg = 225
+		next_snap_obj = 0
+		snapnames_zapobj = 72
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		creation_txg = 10
+		deadlist_obj = 169
+		used_bytes = 16.1M
+		compressed_bytes = 16.1M
+		uncompressed_bytes = 16.1M
+		unique = 0
+		fsid_guid = 46638050254145347
+		guid = 522774467631083182
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3e27800:400> DVA[1]=<0:4776000:400> [L0 DMU objset] sha256 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=218L/218P fill=2 cksum=6bd08177df1564e8:595939cf857b1360:8fa2c231ec12467e:7328e5ce6a36d678
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        72    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		s2 = 99 
+		s1 = 424 
+		s3 = 168 
+		s0 = 400 
+Indirect blocks:
+               0 L0 0:3e52c00:400 0:4799c00:400 0:82a0400:400 200L/200P F=1 B=225/225 cksum=00000001eaa1ea89:000000d1ac04ed66:00002f47f894ebc5:0007634de850acc8
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        73    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 74 
+Indirect blocks:
+               0 L0 0:76c00:400 0:4076c00:400 0:803d000:400 200L/200P F=1 B=10/10 cksum=000000012305f920:0000008fb9c099ba:000023c5a58d4083:0005fb780b0efe20
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        74    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        75    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 32
+		prev_snap_obj = 404
+		prev_snap_txg = 123
+		next_snap_obj = 140
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 174
+		deadlist_obj = 405
+		used_bytes = 77.3K
+		compressed_bytes = 34.5K
+		uncompressed_bytes = 34.5K
+		unique = 0
+		fsid_guid = 2097778408439532
+		guid = 6476680744668525894
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:a9d800:400> DVA[1]=<0:40d3800:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=13L/13P fill=8 cksum=000000215228f7e7:000009f3d482bec3:00019fa25c56bda1:0030c82dfca61d8e
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        76    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		7b = 80 
+		0 = 77 
+		1 = 78 
+		48 = 79 
+Indirect blocks:
+               0 L0 0:381c400:400 0:4602c00:400 0:8209000:400 200L/200P F=1 B=174/174 cksum=000000020da574a6:000000df7c033ace:000032f66d37d139:00081bfe2191fbe0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        77    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        78    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        79    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        80    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        81    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 133
+		prev_snap_obj = 409
+		prev_snap_txg = 123
+		next_snap_obj = 147
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 174
+		deadlist_obj = 410
+		used_bytes = 992K
+		compressed_bytes = 925K
+		uncompressed_bytes = 1.55M
+		unique = 65.3K
+		fsid_guid = 67671672044218058
+		guid = 2932765912827583760
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:380d800:400> DVA[1]=<0:45f8000:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=171L/171P fill=61 cksum=00000020bb307e33:000009d3fe88efe0:00019e0d6374421d:003136c2e17810bb
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        82    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		7b = 86 
+		1 = 84 
+		0 = 83 
+		48 = 85 
+Indirect blocks:
+               0 L0 0:381d400:400 0:4603c00:400 0:820a000:400 200L/200P F=1 B=174/174 cksum=0000000206d3ccda:000000dc20d2a0d6:000032214ea91275:0007f87909b812a0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        83    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        84    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 1
+		bytes = 5.33K
+		comp = 2.50K
+		uncomp = 2.50K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:26f4c00:1000 0:410c400:1000 4000L/a00P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3e43c00:1c00 0:478cc00:1c00 0:8293400:1c00 20000L/1200P F=1 B=222/222 cksum=000002a912bd8bb3:0006680b8ab77e5d:099ba4044430ac0b:c2cc0d64162f0a39
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        85    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        86    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 12
+		bytes = 65.3K
+		comp = 30K
+		uncomp = 30K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:3801800:400 0:45ed800:400 a00L/200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3803400:c00 0:45edc00:c00 4000L/600P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:274a400:1000 0:412f400:1000 4000L/a00P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3804000:1c00 0:45ee800:1c00 20000L/1200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3805c00:1c00 0:45f0400:1c00 20000L/1200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3807800:1c00 0:45f2000:1c00 20000L/1200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3809400:1c00 0:45f3c00:1c00 20000L/1200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:380b000:1c00 0:45f5800:1c00 20000L/1200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:380d800:400 0:45f8000:400 1000L/200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:380d000:400 0:45f7800:400 200L/200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:380d400:400 0:45f7c00:400 200L/200P F=0 B=171/171 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3379400:c00 0:44d2800:c00 4000L/600P F=0 B=138/138 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3b36c00:1c00 0:46cc800:1c00 0:8252800:1c00 20000L/1200P F=1 B=200/200 cksum=000002b1739a8a66:00061ac46d142e41:08e43f1085d31339:b6a452e2c2ff5566
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        87    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 260
+		prev_snap_obj = 414
+		prev_snap_txg = 123
+		next_snap_obj = 154
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 174
+		deadlist_obj = 415
+		used_bytes = 70.6K
+		compressed_bytes = 32K
+		uncompressed_bytes = 32K
+		unique = 0
+		fsid_guid = 56237953223597171
+		guid = 13898639927298279586
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:39400:400> DVA[1]=<0:4039400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=7L/7P fill=6 cksum=0000001faa72074a:000009244880d6db:00017516f63c7be5:002b2e3fedb41ca2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        88    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		0 = 89 
+		48 = 91 
+		1 = 90 
+		7b = 92 
+Indirect blocks:
+               0 L0 0:381dc00:400 0:4604400:400 0:820a800:400 200L/200P F=1 B=174/174 cksum=00000001ed04febe:000000cf6d092b7e:00002efab62fe961:0007720a4acc7160
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        89    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        90    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        91    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        92    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        93    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 61
+		prev_snap_obj = 419
+		prev_snap_txg = 123
+		next_snap_obj = 161
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 174
+		deadlist_obj = 420
+		used_bytes = 8.22M
+		compressed_bytes = 8.11M
+		uncompressed_bytes = 16.1M
+		unique = 229K
+		fsid_guid = 35464468181238478
+		guid = 9619201836669234439
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3724c00:400> DVA[1]=<0:45c1c00:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=163L/163P fill=2 cksum=0000001c74e19648:000009934187557d:0001b1a2ee63889c:0035a0139baf7050
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        94    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		0 = 95 
+		7b = 98 
+		48 = 97 
+		1 = 96 
+Indirect blocks:
+               0 L0 0:381b800:400 0:4602000:400 0:8208400:400 200L/200P F=1 B=174/174 cksum=000000013ff5b362:0000007a3f8210a6:000019d9eb2c330d:0003ec931f73f020
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        95    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        96    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 128
+		bytes = 512K
+		comp = 512K
+		uncomp = 1M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:3ad400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3a2c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3abc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3a8c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3aec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b6400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3a7400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3aa400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3a4400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3a1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3d1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3cb400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3ce400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3cfc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3ccc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c9c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c8400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c6c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c5400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c3c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c2400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3c0c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3bdc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3bf400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3bc400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3bac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b9400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b7c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3b3400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5d9c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5ebc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5e1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5dfc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5db400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f9400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:603c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:60b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5ff400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:602400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5ea400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5eec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5ed400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5fc400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f7c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5fac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:600c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:617400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:61a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:61bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5e7400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f3400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5fdc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:60fc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:605400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5f6400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:611400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:612c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:5d8400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:82ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:840c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:822c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:83ac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:83f400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:825c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:82d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:81cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:831c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:82a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:827400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:833400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:842400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:83dc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:84cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:828c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:848400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:839400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:84e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:830400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:846c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:854400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:855c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:834c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:836400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:83c400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:85bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:82bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:85ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:837c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:860400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:84b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a4a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a51c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a5b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a4ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a53400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a54c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:aad400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ce1400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a57400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a50400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:aaec00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd6c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd8400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ccf400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a4bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd2400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ce2c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd3c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd0c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cd9c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:aaa400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:cdcc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab1c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab4c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab3400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab6400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:a4d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:abdc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:abc400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:abac00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab9400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ab7c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3d5b800:2000 0:40d5c00:2000 0:80ae800:2000 20000L/1400P F=1 B=214/214 cksum=000002c79d7f587c:00077074a0ef89f6:0c364cc42efeac24:fc668152271c628f
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        97    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        98    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 9
+		bytes = 229K
+		comp = 113K
+		uncomp = 113K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:370ac00:10c00 0:45a7c00:10c00 20000L/b200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:371b800:800 0:45b8800:800 4000L/400P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:371c000:1c00 0:45b9000:1c00 20000L/1200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:371dc00:1c00 0:45bac00:1c00 20000L/1200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:371f800:1c00 0:45bc800:1c00 20000L/1200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3721400:1c00 0:45be400:1c00 20000L/1200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3723000:1c00 0:45c0000:1c00 20000L/1200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3724c00:400 0:45c1c00:400 1000L/200P F=0 B=163/163 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3587c00:10c00 0:454a000:10c00 20000L/b200P F=0 B=152/152 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3bd2800:1c00 0:46ef400:1c00 0:825b000:1c00 20000L/1200P F=1 B=203/203 cksum=000002b015116a02:00063000ead507c6:0914925806b5f80e:fc1fb52fcb736674
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        99    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 68
+		prev_snap_obj = 424
+		prev_snap_txg = 123
+		next_snap_obj = 168
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 174
+		deadlist_obj = 425
+		used_bytes = 16.1M
+		compressed_bytes = 16.1M
+		uncompressed_bytes = 16.1M
+		unique = 143K
+		fsid_guid = 24211529749802867
+		guid = 13065187156310518327
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:37f3c00:400> DVA[1]=<0:45e5c00:400> [L0 DMU objset] sha256 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=167L/167P fill=2 cksum=eedb2b9922b7af59:e582f1f943cb48e2:da9dee3cc37bc358:27ab1ce8f4efbfa2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       100    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		0 = 101 
+		7b = 104 
+		48 = 103 
+		1 = 102 
+Indirect blocks:
+               0 L0 0:381cc00:400 0:4603400:400 0:8209800:400 200L/200P F=1 B=174/174 cksum=00000001fa1ce166:000000d5decab30e:00003093edafee19:0007b63e3558fee0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       101    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       102    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 64
+		bytes = 1023K
+		comp = 1M
+		uncomp = 1M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:1296c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1290c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:131ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:130ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1326c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1458c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1314c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1302c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12f6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12f0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12dec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12d8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1320c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12e4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:12a2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:129cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:173ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:178ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:179ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17a6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1788c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17a0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1776c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17c4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:177cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1764c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:175ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1740c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17acc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1770c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1782c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1752c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bd2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c2cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c4ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c08c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bfcc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c26c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bf0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c0ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bf6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c1ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c14c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1be4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bb4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bc6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1c02c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1bd8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:204cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2040c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2088c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:20b8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2070c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:207cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2082c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2064c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2094c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2058c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2076c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:203ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:208ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:20cac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:209ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:20b2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3e29000:2000 0:40d9c00:2000 0:80b2800:2000 20000L/1400P F=1 B=218/218 cksum=000002bf04f61054:000761d4cf751882:0c0e79b00102b9e9:ab6cceac08cdae87
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       103    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       104    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 8
+		bytes = 143K
+		comp = 70K
+		uncomp = 70K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:37d9400:11400 0:45cb400:11400 20000L/b800P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37ea800:800 0:45dc800:800 4000L/400P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37eb000:1c00 0:45dd000:1c00 20000L/1200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37ecc00:1c00 0:45dec00:1c00 20000L/1200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37ee800:1c00 0:45e0800:1c00 20000L/1200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37f0400:1c00 0:45e2400:1c00 20000L/1200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37f2000:1c00 0:45e4000:1c00 20000L/1200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:37f3c00:400 0:45e5c00:400 1000L/200P F=0 B=167/167 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3997800:1c00 0:4658000:1c00 0:8229400:1c00 20000L/1200P F=1 B=185/185 cksum=000002b198d12cb1:000641c4fa6e0adc:093c70595facf6eb:3603c55ecee0512b
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       128    1   128K    512     2K     512    512  100.00  zap (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		84 = 132 
+		83 = 131 
+		82 = 130 
+		81 = 129 
+Indirect blocks:
+               0 L0 0:11400:400 0:4011400:400 0:8003c00:400 200L/200P F=1 B=4/4 cksum=000000024aac36e1:0000010072e2b4f5:00003acf457fd0aa:00094d2ad0f2891d
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       129    1   128K    512     2K     512    512  100.00  zap (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:f800:400 0:400f800:400 0:8002000:400 200L/200P F=1 B=4/4 cksum=000000017fcc3089:000000bd667fe371:00002f1aacb8eb4c:0007df121ed203bd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       130    1   128K    512     2K     512    512  100.00  zap (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:11000:400 0:4011000:400 0:8003800:400 200L/200P F=1 B=4/4 cksum=000000017fcc3b0b:000000bd66850f6d:00002f1aae01544e:0007df12558e2ebd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       131    1   128K    512     2K     512    512  100.00  zap (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:10c00:400 0:4010c00:400 0:8003400:400 200L/200P F=1 B=4/4 cksum=000000017fcc2c4d:000000bd667dcde9:00002f1aac349410:0007df1208c379bd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       132    1   128K    512     2K     512    512  100.00  zap (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:f400:400 0:400f400:400 0:8001c00:400 200L/200P F=1 B=4/4 cksum=000000017fcc223f:000000bd6678db05:00002f1aaafa5482:0007df11d4638cbd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       133    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		head_dataset_obj = 136
+		parent_dir_obj = 32
+		origin_obj = 48
+		child_dir_zapobj = 135
+		used_bytes = 1.18M
+		compressed_bytes = 1.01M
+		uncompressed_bytes = 1.66M
+		quota = 0
+		reserved = 0
+		props_zapobj = 134
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 1004K
+		used_breakdown[SNAP] = 206K
+		used_breakdown[CHILD] = 0
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       134    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:98c00:400 0:4098c00:400 0:8051c00:400 200L/200P F=1 B=12/12 cksum=000000017ea0aa83:000000bcd313ec7d:00002ef61b7129c6:0007d8f9e831c2bd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       135    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:98800:400 0:4098800:400 0:8051800:400 200L/200P F=1 B=12/12 cksum=000000017ea0a515:000000bcd3114059:00002ef61ac776d8:0007d8f9cbe945bd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       136    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 133
+		prev_snap_obj = 147
+		prev_snap_txg = 225
+		next_snap_obj = 0
+		snapnames_zapobj = 137
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		creation_txg = 12
+		deadlist_obj = 148
+		used_bytes = 1004K
+		compressed_bytes = 936K
+		uncompressed_bytes = 1.57M
+		unique = 0
+		fsid_guid = 55113948543847509
+		guid = 12841036974206825909
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3e42c00:400> DVA[1]=<0:478bc00:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=222L/222P fill=65 cksum=000000217297ffda:00000a21f6df568a:0001aef5a57626de:0033a34037f51a99
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       137    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		s2 = 81 
+		s1 = 409 
+		s3 = 147 
+		s0 = 388 
+Indirect blocks:
+               0 L0 0:3e52000:400 0:4799000:400 0:829f800:400 200L/200P F=1 B=225/225 cksum=0000000246110ffc:000000feacb966b9:00003a71a55aa060:00093f955ec4ce45
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       138    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 139 
+Indirect blocks:
+               0 L0 0:98400:400 0:4098400:400 0:8051400:400 200L/200P F=1 B=12/12 cksum=000000017e751f76:000000bcba75747d:00002eef5268bc16:0007d7bf84db832d
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       139    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       140    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 32
+		prev_snap_obj = 75
+		prev_snap_txg = 174
+		next_snap_obj = 51
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:43 2026
+		creation_txg = 225
+		deadlist_obj = 76
+		used_bytes = 77.3K
+		compressed_bytes = 34.5K
+		uncompressed_bytes = 34.5K
+		unique = 0
+		fsid_guid = 50675537500774564
+		guid = 10787756679490351143
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:a9d800:400> DVA[1]=<0:40d3800:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=13L/13P fill=8 cksum=000000215228f7e7:000009f3d482bec3:00019fa25c56bda1:0030c82dfca61d8e
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       141    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		48 = 144 
+		ae = 146 
+		1 = 143 
+		7b = 145 
+		0 = 142 
+Indirect blocks:
+               0 L0 0:3e52800:400 0:4799800:400 0:82a0000:400 200L/200P F=1 B=225/225 cksum=000000026c37d5ae:000000edf45da9aa:000033bb8c8da58b:0008119e256b8b20
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       142    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       143    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       144    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       145    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       146    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       147    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 133
+		prev_snap_obj = 81
+		prev_snap_txg = 174
+		next_snap_obj = 136
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:43 2026
+		creation_txg = 225
+		deadlist_obj = 82
+		used_bytes = 1004K
+		compressed_bytes = 936K
+		uncompressed_bytes = 1.57M
+		unique = 0
+		fsid_guid = 17003122186177676
+		guid = 14668807189924967738
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3e42c00:400> DVA[1]=<0:478bc00:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=222L/222P fill=65 cksum=000000217297ffda:00000a21f6df568a:0001aef5a57626de:0033a34037f51a99
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       148    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		0 = 149 
+		ae = 153 
+		48 = 151 
+		7b = 152 
+		1 = 150 
+Indirect blocks:
+               0 L0 0:3e54000:400 0:479b000:400 0:82a1800:400 200L/200P F=1 B=225/225 cksum=000000025265f15f:000000e13f0f447e:00003094939ab491:00078b1f522e16f0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       149    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       150    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       151    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       152    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       153    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       154    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 260
+		prev_snap_obj = 87
+		prev_snap_txg = 174
+		next_snap_obj = 263
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:43 2026
+		creation_txg = 225
+		deadlist_obj = 88
+		used_bytes = 70.6K
+		compressed_bytes = 32K
+		uncompressed_bytes = 32K
+		unique = 0
+		fsid_guid = 47786190009367500
+		guid = 1304859235642370415
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:39400:400> DVA[1]=<0:4039400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=7L/7P fill=6 cksum=0000001faa72074a:000009244880d6db:00017516f63c7be5:002b2e3fedb41ca2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       155    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		0 = 156 
+		ae = 160 
+		48 = 158 
+		7b = 159 
+		1 = 157 
+Indirect blocks:
+               0 L0 0:3e51c00:400 0:4798c00:400 0:829f400:400 200L/200P F=1 B=225/225 cksum=000000018116aee0:0000007a3a0c83b2:00001706d56b0967:000348d4f4d19ac0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       156    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       157    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       158    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       159    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       160    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       161    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 61
+		prev_snap_obj = 93
+		prev_snap_txg = 174
+		next_snap_obj = 64
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:43 2026
+		creation_txg = 225
+		deadlist_obj = 94
+		used_bytes = 8.22M
+		compressed_bytes = 8.11M
+		uncompressed_bytes = 16.1M
+		unique = 0
+		fsid_guid = 57340360352914047
+		guid = 6348156667860963219
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3d58c00:400> DVA[1]=<0:4750400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=214L/214P fill=2 cksum=0000001c060fe3ff:0000095d95ca87ca:0001a4b4adb0f9e0:00338d934e05e616
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       162    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		7b = 166 
+		1 = 164 
+		48 = 165 
+		ae = 167 
+		0 = 163 
+Indirect blocks:
+               0 L0 0:3e53c00:400 0:479ac00:400 0:82a1400:400 200L/200P F=1 B=225/225 cksum=0000000276a3a901:000000f3156f99a6:00003501407e22dd:000847e6cd408e90
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       163    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       164    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       165    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       166    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       167    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       168    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 68
+		prev_snap_obj = 99
+		prev_snap_txg = 174
+		next_snap_obj = 71
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:43 2026
+		creation_txg = 225
+		deadlist_obj = 100
+		used_bytes = 16.1M
+		compressed_bytes = 16.1M
+		uncompressed_bytes = 16.1M
+		unique = 0
+		fsid_guid = 42366850465173465
+		guid = 16498734707412906472
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:3e27800:400> DVA[1]=<0:4776000:400> [L0 DMU objset] sha256 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=218L/218P fill=2 cksum=6bd08177df1564e8:595939cf857b1360:8fa2c231ec12467e:7328e5ce6a36d678
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       169    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 5 entries
+
+		7b = 173 
+		1 = 171 
+		48 = 172 
+		ae = 174 
+		0 = 170 
+Indirect blocks:
+               0 L0 0:3e53000:400 0:479a000:400 0:82a0800:400 200L/200P F=1 B=225/225 cksum=00000001810e2452:0000007a35d8453a:00001705ca73d983:000348a8761f0a60
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       170    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       171    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       172    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       173    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       174    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       256    1   128K    512     2K     512    512  100.00  object array (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		[103, 102, 101, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0,
+		0, 0, 0, 0]
+Indirect blocks:
+               0 L0 0:1b000:400 0:401b000:400 0:800d800:400 200L/200P F=1 B=4/4 cksum=0000000000000306:0000000000017cf8:00000000005e8488:000000000fc23efc
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       257    1    16K    16K    16K     512    16K  100.00  SPA space map (K=inherit) (Z=inherit=on)
+                                                24   bonus  SPA space map header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+Indirect blocks:
+               0 L0 0:3e8d400:2000 0:40ebc00:2000 0:80c4800:2000 4000L/1400P F=1 B=244/244 cksum=0000013695fb5a97:0002f2b3b6c1909b:04c8085c567b7e56:e5e3b7439f45896f
+
+		segment [0000000000000000, 0000000000004000) size   16K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       258    1    16K    16K    18K     512    16K  100.00  SPA space map (K=inherit) (Z=inherit=on)
+                                                24   bonus  SPA space map header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+Indirect blocks:
+               0 L0 0:3e88c00:2400 0:47c3c00:2400 0:82ca400:2400 4000L/1600P F=1 B=244/244 cksum=000001818eed59d9:0004045a05f2dff5:075f62521bac999c:256c71c85a4d214b
+
+		segment [0000000000000000, 0000000000004000) size   16K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       259    1    16K    16K    18K     512    16K  100.00  SPA space map (K=inherit) (Z=inherit=on)
+                                                24   bonus  SPA space map header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+Indirect blocks:
+               0 L0 0:3e8b000:2400 0:47c6000:2400 0:82cc800:2400 4000L/1800P F=1 B=244/244 cksum=000001a225ad7578:0004b99674feb1a1:09571f3fa50bb399:f21e2b90ca3c5d8d
+
+		segment [0000000000000000, 0000000000004000) size   16K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       260    1   128K    512      0     512    512    0.00  DSL directory (K=inherit) (Z=inherit=on)
+                                               256   bonus  DSL directory
+	dnode flags: 
+	dnode maxblkid: 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		head_dataset_obj = 263
+		parent_dir_obj = 32
+		origin_obj = 48
+		child_dir_zapobj = 262
+		used_bytes = 30.0M
+		compressed_bytes = 29.2M
+		uncompressed_bytes = 38.7M
+		quota = 0
+		reserved = 0
+		props_zapobj = 261
+		deleg_zapobj = 0
+		flags = 1
+		used_breakdown[HEAD] = 70.6K
+		used_breakdown[SNAP] = 0
+		used_breakdown[CHILD] = 29.9M
+		used_breakdown[CHILD_RSRV] = 0
+		used_breakdown[REFRSRV] = 0
+		clones = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       261    1   128K    512     2K     512    512  100.00  DSL props (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 0 entries
+
+Indirect blocks:
+               0 L0 0:3b400:400 0:403b400:400 0:8020800:400 200L/200P F=1 B=7/7 cksum=00000000a19c773e:000000500b02b08a:000013fa7b2acbbb:000359b487223500
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       262    1   128K    512     2K     512    512  100.00  DSL directory child map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		disk-8k = 61 
+		disk-16k = 68 
+Indirect blocks:
+               0 L0 0:77800:400 0:4077800:400 0:803dc00:400 200L/200P F=1 B=10/10 cksum=00000001ddbfa908:000000cc9384a2f9:00002ce770833373:0006ba973a6d5866
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       263    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 260
+		prev_snap_obj = 154
+		prev_snap_txg = 225
+		next_snap_obj = 0
+		snapnames_zapobj = 264
+		num_children = 0
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:39 2026
+		creation_txg = 7
+		deadlist_obj = 155
+		used_bytes = 70.6K
+		compressed_bytes = 32K
+		uncompressed_bytes = 32K
+		unique = 0
+		fsid_guid = 22305709882168007
+		guid = 15647655831159725092
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:39400:400> DVA[1]=<0:4039400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=7L/7P fill=6 cksum=0000001faa72074a:000009244880d6db:00017516f63c7be5:002b2e3fedb41ca2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       264    1   128K    512     2K     512    512  100.00  DSL dataset snap map (K=inherit) (Z=inherit=on)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 4 entries
+
+		s2 = 87 
+		s1 = 414 
+		s3 = 154 
+		s0 = 392 
+Indirect blocks:
+               0 L0 0:3e53400:400 0:479a400:400 0:82a0c00:400 200L/200P F=1 B=225/225 cksum=0000000223a7340d:000000edbc9f2386:0000363e16d66c35:00088c52f3586748
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       265    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 1 entries
+
+		0 = 266 
+Indirect blocks:
+               0 L0 0:3b000:400 0:403b000:400 0:8020400:400 200L/200P F=1 B=7/7 cksum=000000015c0b3830:000000abca55991a:00002abbc2804cd3:0007247cdde53220
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       266    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       384    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 32
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 404
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:41 2026
+		creation_txg = 72
+		deadlist_obj = 53
+		used_bytes = 77.3K
+		compressed_bytes = 34.5K
+		uncompressed_bytes = 34.5K
+		unique = 0
+		fsid_guid = 31432408934082203
+		guid = 12375548816700814516
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:a9d800:400> DVA[1]=<0:40d3800:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=13L/13P fill=8 cksum=000000215228f7e7:000009f3d482bec3:00019fa25c56bda1:0030c82dfca61d8e
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       385    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 386 
+		1 = 387 
+Indirect blocks:
+               0 L0 0:2bee400:400 0:42f7c00:400 0:80ff000:400 200L/200P F=1 B=72/72 cksum=000000008088723b:0000003fb9a6f69a:00000fec796e8db3:0002ac7766a5fe00
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       386    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       387    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       388    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 133
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 409
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:41 2026
+		creation_txg = 72
+		deadlist_obj = 138
+		used_bytes = 964K
+		compressed_bytes = 902K
+		uncompressed_bytes = 1.51M
+		unique = 66.6K
+		fsid_guid = 15791327662506271
+		guid = 14820324209474246369
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:2be4800:400> DVA[1]=<0:42ee000:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=69L/69P fill=53 cksum=0000001d7718f93a:000008d4382de696:0001748f0a29e40b:002c6c3e79ca74a1
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       389    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		0 = 390 
+		1 = 391 
+Indirect blocks:
+               0 L0 0:2bed400:400 0:42f6c00:400 0:80fe000:400 200L/200P F=1 B=72/72 cksum=0000000080887ecb:0000003fb9ad24ca:00000fec7af6dfdb:0002ac77a8045fc0
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       390    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       391    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 13
+		bytes = 66.6K
+		comp = 31K
+		uncomp = 31K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:2bd8800:400 0:42e3800:400 800L/200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:267bc00:c00 0:4187c00:c00 4000L/800P F=0 B=25/25 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bda400:c00 0:42e3c00:c00 4000L/600P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bdb000:1c00 0:42e4800:1c00 20000L/1200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bdcc00:1c00 0:42e6400:1c00 20000L/1200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bde800:1c00 0:42e8000:1c00 20000L/1200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2be0400:1c00 0:42e9c00:1c00 20000L/1200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2be2000:1c00 0:42eb800:1c00 20000L/1200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2be4800:400 0:42ee000:400 1000L/200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2be4000:400 0:42ed800:400 200L/200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2be4400:400 0:42edc00:400 200L/200P F=0 B=69/69 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:267c800:800 0:4188800:800 4000L/400P F=0 B=25/25 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2a8c800:c00 0:428d800:c00 4000L/800P F=0 B=58/58 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:31e6000:1c00 0:4464000:1c00 0:816a000:1c00 20000L/1200P F=1 B=120/120 cksum=000002b12d246d4f:000608e287b222d7:08bc593fe30fac67:7d37e712aaae999d
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       392    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 260
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 414
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:41 2026
+		creation_txg = 72
+		deadlist_obj = 265
+		used_bytes = 70.6K
+		compressed_bytes = 32K
+		uncompressed_bytes = 32K
+		unique = 0
+		fsid_guid = 32265083397473176
+		guid = 5516820095666165704
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:39400:400> DVA[1]=<0:4039400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=7L/7P fill=6 cksum=0000001faa72074a:000009244880d6db:00017516f63c7be5:002b2e3fedb41ca2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       393    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		1 = 395 
+		0 = 394 
+Indirect blocks:
+               0 L0 0:2bee000:400 0:42f7800:400 0:80fec00:400 200L/200P F=1 B=72/72 cksum=00000000aa2a022b:00000054372bcd5a:000015019be18cd3:0003855279c73980
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       394    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       395    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       396    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 61
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 419
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:41 2026
+		creation_txg = 72
+		deadlist_obj = 66
+		used_bytes = 8.22M
+		compressed_bytes = 8.11M
+		uncompressed_bytes = 16.1M
+		unique = 741K
+		fsid_guid = 26969364369867443
+		guid = 6281035850224481734
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:2b2cc00:400> DVA[1]=<0:42b8c00:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=61L/61P fill=2 cksum=0000001c58a9f2dd:000009bd0d3c244b:0001c09ede3df051:003838d7e3e0547d
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       397    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		1 = 399 
+		0 = 398 
+Indirect blocks:
+               0 L0 0:2bedc00:400 0:42f7400:400 0:80fe800:400 200L/200P F=1 B=72/72 cksum=00000000aa29f48b:00000054372517ea:000015019a3768cb:0003855232bc9340
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       398    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       399    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 137
+		bytes = 741K
+		comp = 625K
+		uncomp = 1.11M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:99b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b9400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9aec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9a2c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9bdc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9bac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b3400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9a1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:99e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9c5400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9e4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9c9c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9c2400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9e0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9e1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9d5c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9d2c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9ce400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9d1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b7c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9bf400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9c8400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9ad400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9c3c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9bc400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9b6400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9a7400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9a5c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:9a4400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b12c00:10c00 0:429ec00:10c00 20000L/b200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b23800:800 0:42af800:800 4000L/400P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b24000:1c00 0:42b0000:1c00 20000L/1200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b25c00:1c00 0:42b1c00:1c00 20000L/1200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b27800:1c00 0:42b3800:1c00 20000L/1200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b29400:1c00 0:42b5400:1c00 20000L/1200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b2b000:1c00 0:42b7000:1c00 20000L/1200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2b2cc00:400 0:42b8c00:400 1000L/200P F=0 B=61/61 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c1fc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c18400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c25c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c24400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c19c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c22c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c10c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c21400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c1cc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c27400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c2a400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c28c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c30400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c31c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c12400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c2ec00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c2d400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c2bc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c3ac00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c3c400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c33400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c13c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c39400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c37c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c36400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c34c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c15400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c16c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c3f400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c1b400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c3dc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:c1e400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:224400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:22ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:22d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:230400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:22bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:22a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:228c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:24e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:24fc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:225c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:24cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:249c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:24b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:248400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:246c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:245400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:243c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:242400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:240c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23f400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:25d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23dc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:227400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23ac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:239400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23c400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:237c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:236400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:234c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:231c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:222c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:233400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:29c6c00:10c00 0:424a000:10c00 20000L/b200P F=0 B=50/50 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:465c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:46bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:462c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:46d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:46ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:468c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:479400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:471c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:467400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:477c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:476400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:491400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:474c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:473400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:47ac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:464400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:47c400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:489c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:488400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:486c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:482400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:485400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:483c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:480c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:47f400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:47dc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:470400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:46a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:48cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:48b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:48e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:48fc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3101c00:2000 0:4058400:2000 0:8042800:2000 20000L/1400P F=1 B=112/112 cksum=000002cf3cd6795e:00073d8e61377773:0ba7bdc4e4fcb3d2:13d6a4aedbeaf65e
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       400    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 68
+		prev_snap_obj = 48
+		prev_snap_txg = 1
+		next_snap_obj = 424
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:41 2026
+		creation_txg = 72
+		deadlist_obj = 73
+		used_bytes = 16.1M
+		compressed_bytes = 16.1M
+		uncompressed_bytes = 16.1M
+		unique = 1.14M
+		fsid_guid = 31652857969662687
+		guid = 17959898214459063411
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:2bd1000:400> DVA[1]=<0:42dc000:400> [L0 DMU objset] sha256 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=65L/65P fill=2 cksum=2d23d4f2d8f74cb9:78aaf2418f8a3515:fa14354162da2a65:123a5277d694daf1
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       401    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 2 entries
+
+		1 = 403 
+		0 = 402 
+Indirect blocks:
+               0 L0 0:2bec000:400 0:42f5800:400 0:80fcc00:400 200L/200P F=1 B=72/72 cksum=0000000176d9aadb:000000b8f5a0d29a:00002dfed9e814b3:0007af877ad49500
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       402    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       403    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 72
+		bytes = 1.14M
+		comp = 1.07M
+		uncomp = 1.07M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:1f92c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1eccc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1ef0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1ef6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1eeac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1ee4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1ed2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1edec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1ed8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1fa4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1fcec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1f6ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1f7ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1f80c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1f86c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1f9ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bb6800:11400 0:42c1800:11400 20000L/b800P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bc7c00:800 0:42d2c00:800 4000L/400P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bc8400:1c00 0:42d3400:1c00 20000L/1200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bca000:1c00 0:42d5000:1c00 20000L/1200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bcbc00:1c00 0:42d6c00:1c00 20000L/1200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bcd800:1c00 0:42d8800:1c00 20000L/1200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bcf400:1c00 0:42da400:1c00 20000L/1200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2bd1000:400 0:42dc000:400 1000L/200P F=0 B=65/65 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2362400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:238c400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2380400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23ce400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2392400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23a4400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23b6400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23e6400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23aa400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:239e400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2386400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23c8400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23c2400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23fe400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:240a400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:23bc400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:102cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1014c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fb4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1044c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ff0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fbac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:feac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fe4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fdec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fd8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fccc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fd2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fc6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fc0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:fa8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:faec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1422c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1428c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1434c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1446c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:151ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1548c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:146ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:153cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:145ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1470c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1452c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:142ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1500c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:150cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1464c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1512c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:31ccc00:2000 0:405d400:2000 0:804ac00:2000 20000L/1400P F=1 B=116/116 cksum=000002c90e8ef297:00072a7703fc3eb3:0b76bc05f061104f:bdb8deeb2a5c2837
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       404    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 32
+		prev_snap_obj = 384
+		prev_snap_txg = 72
+		next_snap_obj = 75
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 123
+		deadlist_obj = 385
+		used_bytes = 77.3K
+		compressed_bytes = 34.5K
+		uncompressed_bytes = 34.5K
+		unique = 0
+		fsid_guid = 25244008842698570
+		guid = 6968984952709822473
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:a9d800:400> DVA[1]=<0:40d3800:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=13L/13P fill=8 cksum=000000215228f7e7:000009f3d482bec3:00019fa25c56bda1:0030c82dfca61d8e
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       405    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 3 entries
+
+		1 = 407 
+		48 = 408 
+		0 = 406 
+Indirect blocks:
+               0 L0 0:31f0800:400 0:446c800:400 0:8172800:400 200L/200P F=1 B=123/123 cksum=00000000c5256656:00000056bcf2cf21:000014039f80a034:000330ed5a9dc7fd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       406    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       407    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       408    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       409    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 133
+		prev_snap_obj = 388
+		prev_snap_txg = 72
+		next_snap_obj = 81
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 123
+		deadlist_obj = 389
+		used_bytes = 979K
+		compressed_bytes = 914K
+		uncompressed_bytes = 1.53M
+		unique = 69.3K
+		fsid_guid = 12684023308513689
+		guid = 10973638691544484756
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:31e3c00:400> DVA[1]=<0:4461c00:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=120L/120P fill=57 cksum=000000206cce5600:0000096c36bdbab3:0001851df89a56cb:002dc9d5e53a9225
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       410    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 3 entries
+
+		1 = 412 
+		48 = 413 
+		0 = 411 
+Indirect blocks:
+               0 L0 0:31f1c00:400 0:446dc00:400 0:8173c00:400 200L/200P F=1 B=123/123 cksum=00000001b73d6f9f:000000cde4c75f4d:0000319200ba13be:00081dfd8ed21bdd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       411    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       412    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       413    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 13
+		bytes = 69.3K
+		comp = 32K
+		uncomp = 32K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:31d7000:400 0:4456800:400 800L/200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3054400:c00 0:43f7c00:c00 4000L/600P F=0 B=109/109 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31d8c00:c00 0:4456c00:c00 4000L/600P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31da400:1c00 0:4458400:1c00 20000L/1200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31dc000:1c00 0:445a000:1c00 20000L/1200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31ddc00:1c00 0:445bc00:1c00 20000L/1200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31df800:1c00 0:445d800:1c00 20000L/1200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31e1400:1c00 0:445f400:1c00 20000L/1200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31e3c00:400 0:4461c00:400 1000L/200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31e3400:400 0:4461400:400 200L/200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31e3800:400 0:4461800:400 200L/200P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31d9800:c00 0:4457800:c00 4000L/800P F=0 B=120/120 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2706c00:1000 0:411d400:1000 4000L/a00P F=0 B=98/98 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:380e800:1c00 0:45f9000:1c00 0:81ff400:1c00 20000L/1200P F=1 B=171/171 cksum=000002b0fc5c0180:0006101a9989c822:08cc9f572d830ed0:94c798b95cacf446
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       414    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 260
+		prev_snap_obj = 392
+		prev_snap_txg = 72
+		next_snap_obj = 87
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 123
+		deadlist_obj = 393
+		used_bytes = 70.6K
+		compressed_bytes = 32K
+		uncompressed_bytes = 32K
+		unique = 0
+		fsid_guid = 6393453846345484
+		guid = 31462010556541261
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:39400:400> DVA[1]=<0:4039400:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=7L/7P fill=6 cksum=0000001faa72074a:000009244880d6db:00017516f63c7be5:002b2e3fedb41ca2
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       415    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 3 entries
+
+		1 = 417 
+		0 = 416 
+		48 = 418 
+Indirect blocks:
+               0 L0 0:31f1800:400 0:446d800:400 0:8173800:400 200L/200P F=1 B=123/123 cksum=00000001b73d0818:000000cde4946919:00003191f415b278:00081dfb7362f7bd
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       416    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       417    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       418    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       419    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 61
+		prev_snap_obj = 396
+		prev_snap_txg = 72
+		next_snap_obj = 93
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 123
+		deadlist_obj = 397
+		used_bytes = 8.22M
+		compressed_bytes = 8.11M
+		uncompressed_bytes = 16.1M
+		unique = 229K
+		fsid_guid = 30817297065046943
+		guid = 3370386210272251118
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:30ff800:400> DVA[1]=<0:442c000:400> [L0 DMU objset] fletcher4 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=112L/112P fill=2 cksum=0000001d07181af1:000009d047ecdb03:0001be7ffa4b1569:0037737c833bea94
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       420    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 3 entries
+
+		1 = 422 
+		0 = 421 
+		48 = 423 
+Indirect blocks:
+               0 L0 0:31f1400:400 0:446d400:400 0:8173400:400 200L/200P F=1 B=123/123 cksum=0000000166e43d01:000000a658e07205:000027c2ccf199a2:00067b74ed553b9d
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       421    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       422    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 128
+		bytes = 512K
+		comp = 512K
+		uncomp = 1M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:6aa400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c6c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b9400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c2400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6d2c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6aec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c0c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c3c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6bc400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b6400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6bac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6ad400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6ce400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6bf400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a7400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b3400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6cfc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6ccc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6b7c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a8c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6bdc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c5400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6da400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6d8c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a4400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a5c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6c8400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:6a2c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8fc400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8ed400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f3400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8cac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8fdc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:90e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:908400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:909c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:90cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f4c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8ea400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f9400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8ebc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8d9c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8ff400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8fac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8eec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:917400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:915c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8e1400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:905400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:90b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:906c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:920400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8d3c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8dcc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8e7400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f1c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f7c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:8f0400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:912c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:91ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b52400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b5e400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b5cc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b50c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b5fc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b61400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b62c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b68c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b67400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b65c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b64400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b6d400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b6a400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b77c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b6bc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b76400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b5b400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b74c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b73400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b71c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b70400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b6ec00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b58400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b79400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b56c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b59c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b7f400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b53c00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b7dc00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b7c400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b55400:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:b7ac00:1800 2000L/1000P F=0 B=14/14 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:170400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:164400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:191400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:168c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18fc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:16d400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:162c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:167400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18e400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18cc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18b400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:189c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:188400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:185400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:186c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:183c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:182400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:180c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17f400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:16bc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17dc00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17c400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:177c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:179400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:17ac00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:176400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:165c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:174c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:173400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:171c00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:16ec00:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:16a400:1800 2000L/1000P F=0 B=13/13 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3727800:2000 0:4085800:2000 0:8074800:2000 20000L/1400P F=1 B=163/163 cksum=000002cecbb072ce:000769f6a94bfc6a:0c1a99ab46223e5d:caa1f54883c17ef3
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       423    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 9
+		bytes = 229K
+		comp = 113K
+		uncomp = 113K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:2dee400:10c00 0:4360000:10c00 20000L/b200P F=0 B=90/90 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30f6400:800 0:4422c00:800 4000L/400P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30f6c00:1c00 0:4423400:1c00 20000L/1200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30f8800:1c00 0:4425000:1c00 20000L/1200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30fa400:1c00 0:4426c00:1c00 20000L/1200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30fc000:1c00 0:4428800:1c00 20000L/1200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30fdc00:1c00 0:442a400:1c00 20000L/1200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30ff800:400 0:442c000:400 1000L/200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:30e5800:10c00 0:4412000:10c00 20000L/b200P F=0 B=112/112 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3725c00:1c00 0:45c2c00:1c00 0:81ee800:1c00 20000L/1200P F=1 B=163/163 cksum=000002aea67e9a13:00062bc9e2134f91:090b4f58c9fd114b:ee35efde0b4ef742
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       424    1   128K    512      0     512    512    0.00  DSL dataset (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL dataset
+	dnode flags: 
+	dnode maxblkid: 0
+		dir_obj = 68
+		prev_snap_obj = 400
+		prev_snap_txg = 72
+		next_snap_obj = 99
+		snapnames_zapobj = 0
+		num_children = 1
+		userrefs_obj = 0
+		creation_time = Sat Dec 26 06:29:42 2026
+		creation_txg = 123
+		deadlist_obj = 401
+		used_bytes = 16.1M
+		compressed_bytes = 16.1M
+		uncompressed_bytes = 16.1M
+		unique = 143K
+		fsid_guid = 37823811887945705
+		guid = 15097074716477104468
+		flags = 4
+		next_clones_obj = 0
+		props_obj = 0
+		bp = DVA[0]=<0:31cb000:400> DVA[1]=<0:444e800:400> [L0 DMU objset] sha256 lzjb unencrypted LE contiguous unique double size=1000L/200P birth=116L/116P fill=2 cksum=da319458f2ad5489:1129405ebf86703d:a453716a21246efb:9089d7085bed993d
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       425    1   128K    512     2K     512    512  100.00  DSL deadlist map (K=inherit) (Z=inherit=on)
+                                               320   bonus  DSL deadlist map hdr
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 3 entries
+
+		0 = 426 
+		48 = 428 
+		1 = 427 
+Indirect blocks:
+               0 L0 0:31f0c00:400 0:446cc00:400 0:8172c00:400 200L/200P F=1 B=123/123 cksum=00000000e3e0928a:00000065dd1289b1:000017c4175e296c:0003d10154b8ef7d
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       426    1   128K   128K      0     512   128K    0.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: 
+	dnode maxblkid: 0
+		num_blkptrs = 0
+		bytes = 0
+		comp = 0
+		uncomp = 0
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+Indirect blocks:
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       427    1   128K   128K    16K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 64
+		bytes = 1023K
+		comp = 1M
+		uncomp = 1M
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:18ccc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18a8c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1950c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18b4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1908c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1902c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1938c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1920c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1914c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18eac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18f6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:192cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:190ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18e4c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18c0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:18aec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d64c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d46c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1da6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d94c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d52c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d88c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1dbec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d8ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d76c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d7cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1db2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d82c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d6ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d9ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d5ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:1d2ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2218400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:21e8400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:21f4400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2242400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:224e400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:222a400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2236400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:226c400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:220c400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2230400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:221e400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2212400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2260400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:228a400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:2254400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:223c400:6000 4000L/4000P F=0 B=20/20 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ea0c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e52c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e88c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:ea6c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e94c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e8ec00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e70c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:eb2c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e9ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e76c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e7cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e82c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e6ac00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e58c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e4cc00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:e40c00:6000 4000L/4000P F=0 B=19/19 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:37f4c00:2000 0:408d800:2000 0:807a800:2000 20000L/1400P F=1 B=167/167 cksum=000002bcb87b08e9:000756f86f418a78:0bf22d1e9dde837b:7a38b5884069918b
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+       428    1   128K   128K    14K     512   128K  100.00  bpobj (K=inherit) (Z=inherit=on)
+                                                48   bonus  bpobj header
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		num_blkptrs = 8
+		bytes = 143K
+		comp = 70K
+		uncomp = 70K
+		subobjs = 0
+		num_subobjs = 0
+		num_freed = 0
+	0:31b0800:11400 0:4434000:11400 20000L/b800P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c1c00:800 0:4445400:800 4000L/400P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c2400:1c00 0:4445c00:1c00 20000L/1200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c4000:1c00 0:4447800:1c00 20000L/1200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c5c00:1c00 0:4449400:1c00 20000L/1200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c7800:1c00 0:444b000:1c00 20000L/1200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31c9400:1c00 0:444cc00:1c00 20000L/1200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:31cb000:400 0:444e800:400 1000L/200P F=0 B=116/116 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+Indirect blocks:
+               0 L0 0:3365400:1c00 0:44c1400:1c00 0:8192400:1c00 20000L/1200P F=1 B=134/134 cksum=000002ad3cc98e27:000638ec61773cf6:092a45cafacf52fb:1b7d7c4b2cbef4c4
+
+		segment [0000000000000000, 0000000000020000) size  128K
+
+    Dnode slots:
+	Total used:           177
+	Max used:             428
+	Percent empty:  58.644860
+
+    Deferred frees: object 59, 5 blkptrs, 61.9K
+	0:3e82000:c00 0:47bf000:c00 0:82c5800:c00 4000L/600P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7b000:2000 0:40e7c00:2000 0:80c0800:2000 4000L/1400P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7d000:2400 0:47ba000:2400 0:82c0800:2400 4000L/1600P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e7f400:2400 0:47bc400:2400 0:82c2c00:2400 4000L/1800P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+	0:3e81800:800 0:47be800:800 0:82c5000:800 4000L/400P F=0 B=235/235 cksum=0000000000000000:0000000000000000:0000000000000000:0000000000000000
+
+    Pool snapshot frees: object 41, 0 blkptrs, 0
+
+
+Dirty time logs:
+
+	sat-v28a9 [DTL-required]
+	    raidz [DTL-required]
+	        /var/tmp/sat/members/raidz1-0.img [DTL-expendable]
+	        /var/tmp/sat/members/raidz1-1.img [DTL-expendable]
+	        /var/tmp/sat/members/raidz1-2.img [DTL-expendable]

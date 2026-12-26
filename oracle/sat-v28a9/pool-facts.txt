@@ -1,0 +1,4 @@
+        version: 28
+        txg: 4
+        pool_guid: 2139211005354753066
+                ashift: 9

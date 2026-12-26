@@ -1,0 +1,113 @@
+History for 'sat-v28a9':
+2026-12-26.06:29:38 [txg:4] create pool version 28; software version 1c702dd-dist; uts runnervmee2he 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 [on runnervmee2he]
+2026-12-26.06:29:38 [txg:4] set ashift=9 [on runnervmee2he]
+2026-12-26.06:29:38 [txg:4] set autotrim=0 [on runnervmee2he]
+2026-12-26.06:29:38 [txg:5] set sat-v28a9 (51) snapdev=1 [on runnervmee2he]
+2026-12-26.06:29:38 [txg:6] set sat-v28a9 (51) compression=3 [on runnervmee2he]
+2026-12-26.06:29:38 zpool create -f -o ashift=9 -o autotrim=off -o version=28 -O compression=lzjb -O snapdev=visible sat-v28a9 raidz1 /var/tmp/sat/members/raidz1-0.img /var/tmp/sat/members/raidz1-1.img /var/tmp/sat/members/raidz1-2.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 [txg:7] create sat-v28a9/vm (263)   [on runnervmee2he]
+2026-12-26.06:29:39 (5ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 zfs create sat-v28a9/vm [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 [txg:8] create sat-v28a9/vm/disk-8k (64)   [on runnervmee2he]
+2026-12-26.06:29:39 [txg:9] set sat-v28a9/vm/disk-8k (64) checksum=7 [on runnervmee2he]
+2026-12-26.06:29:39 [txg:9] set sat-v28a9/vm/disk-8k (64) compression=3 [on runnervmee2he]
+2026-12-26.06:29:39 (12ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 3
+            volblocksize: 8192
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lzjb sat-v28a9/vm/disk-8k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 [txg:10] create sat-v28a9/vm/disk-16k (71)   [on runnervmee2he]
+2026-12-26.06:29:39 [txg:11] set sat-v28a9/vm/disk-16k (71) checksum=8 [on runnervmee2he]
+2026-12-26.06:29:39 [txg:11] set sat-v28a9/vm/disk-16k (71) compression=2 [on runnervmee2he]
+2026-12-26.06:29:39 (14ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-v28a9/vm/disk-16k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 [txg:12] create sat-v28a9/fs (136)   [on runnervmee2he]
+2026-12-26.06:29:39 (7ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:39 zfs create sat-v28a9/fs [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:41 [txg:72] snapshot sat-v28a9@s0 (384)   [on runnervmee2he]
+2026-12-26.06:29:41 [txg:72] snapshot sat-v28a9/fs@s0 (388)   [on runnervmee2he]
+2026-12-26.06:29:41 [txg:72] snapshot sat-v28a9/vm@s0 (392)   [on runnervmee2he]
+2026-12-26.06:29:41 [txg:72] snapshot sat-v28a9/vm/disk-8k@s0 (396)   [on runnervmee2he]
+2026-12-26.06:29:41 [txg:72] snapshot sat-v28a9/vm/disk-16k@s0 (400)   [on runnervmee2he]
+2026-12-26.06:29:41 (10ms) ioctl snapshot
+    input:
+        snaps:
+            sat-v28a9@s0
+            sat-v28a9/fs@s0
+            sat-v28a9/vm@s0
+            sat-v28a9/vm/disk-8k@s0
+            sat-v28a9/vm/disk-16k@s0
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:41 zfs snapshot -r sat-v28a9@s0 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:42 [txg:123] snapshot sat-v28a9@s1 (404)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:123] snapshot sat-v28a9/fs@s1 (409)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:123] snapshot sat-v28a9/vm@s1 (414)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:123] snapshot sat-v28a9/vm/disk-8k@s1 (419)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:123] snapshot sat-v28a9/vm/disk-16k@s1 (424)   [on runnervmee2he]
+2026-12-26.06:29:42 (10ms) ioctl snapshot
+    input:
+        snaps:
+            sat-v28a9@s1
+            sat-v28a9/fs@s1
+            sat-v28a9/vm@s1
+            sat-v28a9/vm/disk-8k@s1
+            sat-v28a9/vm/disk-16k@s1
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:42 zfs snapshot -r sat-v28a9@s1 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:42 [txg:174] snapshot sat-v28a9@s2 (75)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:174] snapshot sat-v28a9/fs@s2 (81)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:174] snapshot sat-v28a9/vm@s2 (87)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:174] snapshot sat-v28a9/vm/disk-8k@s2 (93)   [on runnervmee2he]
+2026-12-26.06:29:42 [txg:174] snapshot sat-v28a9/vm/disk-16k@s2 (99)   [on runnervmee2he]
+2026-12-26.06:29:42 (10ms) ioctl snapshot
+    input:
+        snaps:
+            sat-v28a9@s2
+            sat-v28a9/fs@s2
+            sat-v28a9/vm@s2
+            sat-v28a9/vm/disk-8k@s2
+            sat-v28a9/vm/disk-16k@s2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:42 zfs snapshot -r sat-v28a9@s2 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:43 [txg:225] snapshot sat-v28a9@s3 (140)   [on runnervmee2he]
+2026-12-26.06:29:43 [txg:225] snapshot sat-v28a9/fs@s3 (147)   [on runnervmee2he]
+2026-12-26.06:29:43 [txg:225] snapshot sat-v28a9/vm@s3 (154)   [on runnervmee2he]
+2026-12-26.06:29:43 [txg:225] snapshot sat-v28a9/vm/disk-8k@s3 (161)   [on runnervmee2he]
+2026-12-26.06:29:43 [txg:225] snapshot sat-v28a9/vm/disk-16k@s3 (168)   [on runnervmee2he]
+2026-12-26.06:29:43 (10ms) ioctl snapshot
+    input:
+        snaps:
+            sat-v28a9@s3
+            sat-v28a9/fs@s3
+            sat-v28a9/vm@s3
+            sat-v28a9/vm/disk-8k@s3
+            sat-v28a9/vm/disk-16k@s3
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:43 zfs snapshot -r sat-v28a9@s3 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:29:48 zpool export sat-v28a9 [user 0 (root) on runnervmee2he:linux]
+

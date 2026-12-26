@@ -1,0 +1,54 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1024-azure x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-v28a9
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-v28a9
+ state: ONLINE
+status: The pool is formatted using a legacy on-disk format.  The pool can
+	still be used, but some features are unavailable.
+action: Upgrade the pool using 'zpool upgrade'.  Once this is done, the
+	pool will no longer be accessible on software that does not support
+	feature flags.
+config:
+
+	NAME                                   STATE     READ WRITE CKSUM
+	sat-v28a9                              ONLINE       0     0     0
+	  raidz1-0                             ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-0.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-1.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/raidz1-2.img  ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                      MOUNTED  MOUNTPOINT                          USED  REFER
+sat-v28a9                 no       /var/tmp/sat/altroot/sat-v28a9     31.8M  77.3K
+sat-v28a9@s0              -        -                                     0B  77.3K
+sat-v28a9@s1              -        -                                     0B  77.3K
+sat-v28a9@s2              -        -                                     0B  77.3K
+sat-v28a9@s3              -        -                                     0B  77.3K
+sat-v28a9/fs              no       /var/tmp/sat/altroot/sat-v28a9/fs  1.18M  1004K
+sat-v28a9/fs@s0           -        -                                  66.6K   964K
+sat-v28a9/fs@s1           -        -                                  69.3K   979K
+sat-v28a9/fs@s2           -        -                                  65.3K   992K
+sat-v28a9/fs@s3           -        -                                     0B  1004K
+sat-v28a9/vm              no       /var/tmp/sat/altroot/sat-v28a9/vm  30.0M  70.6K
+sat-v28a9/vm@s0           -        -                                     0B  70.6K
+sat-v28a9/vm@s1           -        -                                     0B  70.6K
+sat-v28a9/vm@s2           -        -                                     0B  70.6K
+sat-v28a9/vm@s3           -        -                                     0B  70.6K
+sat-v28a9/vm/disk-16k     -        -                                  19.5M  16.1M
+sat-v28a9/vm/disk-16k@s0  -        -                                  1.14M  16.1M
+sat-v28a9/vm/disk-16k@s1  -        -                                   143K  16.1M
+sat-v28a9/vm/disk-16k@s2  -        -                                   143K  16.1M
+sat-v28a9/vm/disk-16k@s3  -        -                                     0B  16.1M
+sat-v28a9/vm/disk-8k      -        -                                  10.4M  8.22M
+sat-v28a9/vm/disk-8k@s0   -        -                                   741K  8.22M
+sat-v28a9/vm/disk-8k@s1   -        -                                   229K  8.22M
+sat-v28a9/vm/disk-8k@s2   -        -                                   229K  8.22M
+sat-v28a9/vm/disk-8k@s3   -        -                                     0B  8.22M
+members: unchanged after the export (their sums against members.sha256)

@@ -1,0 +1,48 @@
+------------------------------------
+LABEL 0 
+------------------------------------
+    version: 28
+    name: 'sat-v28a9'
+    state: 1
+    txg: 244
+    pool_guid: 2139211005354753066
+    errata: 0
+    min_alloc: 512
+    max_alloc: 512
+    hostid: 1983554390
+    hostname: 'runnervmee2he'
+    top_guid: 5731064030931905869
+    guid: 7722888357739267402
+    vdev_children: 1
+    vdev_tree:
+        type: 'raidz'
+        id: 0
+        guid: 5731064030931905869
+        nparity: 1
+        metaslab_array: 256
+        metaslab_shift: 26
+        ashift: 9
+        asize: 791150592
+        min_alloc: 512
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 9494785098134553616
+            path: '/var/tmp/sat/members/raidz1-0.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 7722888357739267402
+            path: '/var/tmp/sat/members/raidz1-1.img'
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 11376833574172261523
+            path: '/var/tmp/sat/members/raidz1-2.img'
+            create_txg: 4
+    features_for_read:
+    labels = 0 1 2 3 

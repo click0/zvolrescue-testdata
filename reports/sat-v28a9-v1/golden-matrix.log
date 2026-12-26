@@ -1,0 +1,9 @@
+sat-v28a9-v1 pass       control-sat-v28a9                expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-v28a9-v1 pass       data-sat-v28a9-one-member        expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-v28a9-v1 pass       data-sat-v28a9-two-members       expected refused | partial actual refused  files refused  timeline refused  datasets refused  scan bit-exact  report bit-exact  carve refused
+sat-v28a9-v1 pass       labels-sat-v28a9-all-hints-roots expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-v28a9-v1 pass       labels-sat-v28a9-rings-roots     expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-v28a9-v1 pass       labels-sat-v28a9-vdev-phys-hints expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-v28a9-v1 pass       member-sat-v28a9-missing-one     expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-v28a9-v1: 242 manifest(s) written for another pool, not run here
+sat-v28a9-v1: 7 pass

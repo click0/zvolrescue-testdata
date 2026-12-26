@@ -1,0 +1,584 @@
+[
+ {
+  "id": "control-sat-v28a9",
+  "description": "Nothing damaged and nothing told, on the satellite of a raidz1 of pool version 28 on disks of 512-byte sectors: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/fs@s0": "ok",
+    "sat-v28a9/fs@s1": "ok",
+    "sat-v28a9/fs@s2": "ok",
+    "sat-v28a9/fs@s3": "ok",
+    "sat-v28a9/vm": "ok",
+    "sat-v28a9/vm@s0": "ok",
+    "sat-v28a9/vm@s1": "ok",
+    "sat-v28a9/vm@s2": "ok",
+    "sat-v28a9/vm@s3": "ok",
+    "sat-v28a9@s0": "ok",
+    "sat-v28a9@s1": "ok",
+    "sat-v28a9@s2": "ok",
+    "sat-v28a9@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "txg 235": "ok",
+    "txg 226": "ok",
+    "txg 225": "ok",
+    "txg 222": "ok",
+    "txg 218": "ok",
+    "txg 214": "ok",
+    "txg 211": "ok",
+    "txg 207": "ok",
+    "txg 203": "ok",
+    "txg 200": "ok",
+    "txg 196": "ok",
+    "txg 192": "ok",
+    "txg 189": "ok",
+    "txg 185": "ok",
+    "txg 181": "ok",
+    "txg 175": "ok",
+    "txg 174": "ok",
+    "txg 171": "ok",
+    "txg 167": "ok",
+    "txg 163": "ok",
+    "txg 160": "ok",
+    "txg 156": "ok",
+    "txg 152": "ok",
+    "txg 149": "ok",
+    "txg 145": "ok",
+    "txg 141": "ok",
+    "txg 138": "ok",
+    "txg 134": "ok",
+    "txg 130": "ok",
+    "txg 124": "ok",
+    "txg 123": "ok",
+    "txg 120": "ok"
+   },
+   "txgs": [
+    120,
+    123,
+    124,
+    130,
+    134,
+    138,
+    141,
+    145,
+    149,
+    152,
+    156,
+    160,
+    163,
+    167,
+    171,
+    174,
+    175,
+    181,
+    185,
+    189,
+    192,
+    196,
+    200,
+    203,
+    207,
+    211,
+    214,
+    218,
+    222,
+    225,
+    226,
+    235,
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9/vm/disk-16k": "ok",
+    "sat-v28a9/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-v28a9/vm/disk-16k": [
+     "c0028, born at txg 218"
+    ],
+    "sat-v28a9/vm/disk-8k": [
+     "c0032, born at txg 214"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 244": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "data-sat-v28a9-one-member",
+  "description": "The written space of one member of the raidz1 overwritten with garbage",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok"
+   },
+   "txgs": [
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 244": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "data-sat-v28a9-two-members",
+  "description": "The written space of two members of the raidz1 overwritten with garbage",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "refused",
+   "refused_detail": {
+    "sat-v28a9/vm/disk-8k": "exit 3: zvolrescue: cannot read the pool at any of 59 verified TXG(s) (newest: txg 244: every copy failed its checksum)",
+    "sat-v28a9/vm/disk-16k": "exit 3: zvolrescue: cannot read the pool at any of 59 verified TXG(s) (newest: txg 244: every copy failed its checksum)"
+   },
+   "sat-v28a9/vm/disk-16k": "refused"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "refused",
+    "sat-v28a9/fs": "refused",
+    "sat-v28a9/vm": "refused"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "refused"
+   },
+   "txgs": []
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "carve": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9/vm/disk-16k": "refused",
+    "sat-v28a9/vm/disk-8k": "refused"
+   },
+   "detail": {
+    "sat-v28a9/vm/disk-16k": [
+     "3 candidate(s) of 16384 bytes carved at the newest births, none the volume as the oracle has it at the export",
+     "3 blocks zeroed: every copy failed its checksum"
+    ],
+    "sat-v28a9/vm/disk-8k": [
+     "3 candidate(s) of 8192 bytes carved at the newest births, none the volume as the oracle has it at the export",
+     "3 blocks zeroed: every copy failed its checksum"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 244": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcome": "refused"
+  },
+  "inputs_unchanged": true,
+  "actual": "refused",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "labels-sat-v28a9-all-hints-roots",
+  "description": "Every label of every member zeroed whole on the raidz1 of pool version 28 on 512-byte sectors \u2014 configuration and rings \u2014 the layout given by hand and the pool read at the object-set headers zvolcarve roots finds",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout",
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok"
+   },
+   "txgs": [
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "refused",
+    "label t0-raidz1-1": "refused",
+    "label t0-raidz1-2": "refused",
+    "uberblock txg 226": "refused",
+    "uberblock txg 244": "refused",
+    "rings t0-raidz1-0": "refused",
+    "rings t0-raidz1-1": "refused",
+    "rings t0-raidz1-2": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "labels-sat-v28a9-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the raidz1 of pool version 28 on 512-byte sectors, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok"
+   },
+   "txgs": [
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-1": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "refused",
+    "uberblock txg 244": "refused",
+    "rings t0-raidz1-0": "refused",
+    "rings t0-raidz1-1": "refused",
+    "rings t0-raidz1-2": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "labels-sat-v28a9-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the raidz1 of pool version 28 on 512-byte sectors, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok"
+   },
+   "txgs": [
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "refused",
+    "label t0-raidz1-1": "refused",
+    "label t0-raidz1-2": "refused",
+    "uberblock txg 226": "ok",
+    "uberblock txg 244": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-1": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ },
+ {
+  "id": "member-sat-v28a9-missing-one",
+  "description": "One member of the raidz1 absent",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-v28a9/vm/disk-8k": "ok",
+   "sat-v28a9/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-v28a9": "ok",
+    "sat-v28a9/fs": "ok",
+    "sat-v28a9/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok"
+   },
+   "txgs": [
+    244
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-raidz1-0": "ok",
+    "label t0-raidz1-2": "ok",
+    "uberblock txg 226": "ok",
+    "uberblock txg 244": "ok",
+    "rings t0-raidz1-0": "ok",
+    "rings t0-raidz1-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-v28a9-v1"
+ }
+]
