@@ -1,0 +1,24 @@
+id = "labels-sat-spare-vdev-phys-hints"
+image = "sat-spare"
+description = "The configuration of every label of every member zeroed on the raidz2 with a hot spare at work and a replacing that did not finish, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# The layout says each slot as the vdev it is — a `spare` over the
+# stale disk and the hot spare, a `replacing` over the old disk and
+# the new — and each block is read from the side that verifies.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

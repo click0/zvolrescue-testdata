@@ -188,6 +188,30 @@ def biases(status_text):
     return out
 
 
+def every_member(manifest, roles):
+    """A manifest with each damage that names `member = "every"` written
+    out, one for each member of the pool in its layout's order — the
+    harness reads it so (run-matrix.py), and the arithmetic counts what
+    it makes of it.
+
+    >>> m = {"damage": [{"member": "every", "range": "label:all/rings", "pattern": "zeros"},
+    ...                 {"member": "b", "pattern": "missing"}]}
+    >>> [(d["member"], d["pattern"]) for d in every_member(m, ["a", "b"])["damage"]]
+    [('a', 'zeros'), ('b', 'zeros'), ('b', 'missing')]
+    >>> every_member({"id": "x"}, ["a"])
+    {'id': 'x'}
+    """
+    if not any(isinstance(d, dict) and d.get("member") == "every" for d in manifest.get("damage", [])):
+        return manifest
+    damage = []
+    for d in manifest["damage"]:
+        if d.get("member") == "every":
+            damage += [dict(d, member=role) for role in roles]
+        else:
+            damage.append(d)
+    return dict(manifest, damage=damage)
+
+
 def assess(manifest, layout, resolve):
     """Every top-level vdev the manifest's damage reaches, by index, with
     its kind, the members lost at its worst place, its parity and its

@@ -1,0 +1,25 @@
+id = "labels-sat-ashift-all-hints-roots"
+image = "sat-ashift"
+description = "Every label of every member zeroed whole on the pool of a raidz1 at ashift 9 beside one at ashift 13 — configuration and rings — the layout given by hand and the pool read at the object-set headers zvolcarve roots finds"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all"
+pattern = "zeros"
+
+[recovery]
+# Nothing of a label is left: the layout is said by hand (SPEC F-65)
+# and the MOS found by its header in raw space (F-64).
+hints = "layout"
+roots = true
+
+[expect]
+# No label holds a block of the pool: all of it is where it was, each
+# block verified by its pointer, and what the labels said is said again.
+# The header is the compressed one of a pool with 512-byte sectors, and
+# the layout gives each vdev its own ashift.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

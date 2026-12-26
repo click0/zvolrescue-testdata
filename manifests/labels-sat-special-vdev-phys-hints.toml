@@ -1,0 +1,23 @@
+id = "labels-sat-special-vdev-phys-hints"
+image = "sat-special"
+description = "The configuration of every label of every member zeroed on the pool with special and dedup vdevs, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# A vdev's class is no part of where its blocks are: the layout gives
+# the three vdevs in their order, and that is all a reader needs.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

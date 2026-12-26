@@ -1,0 +1,24 @@
+id = "labels-sat-removal-vdev-phys-hints"
+image = "sat-removal"
+description = "The configuration of every label of every member zeroed on the pool a mirror was removed from, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# The layout keeps the place of the removed vdev (`indirect`, with no
+# member), so that the mirror after it is vdev 2, as every block pointer
+# names it; where the removed vdev's blocks went, the MOS says.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

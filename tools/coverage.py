@@ -83,6 +83,7 @@ def table(root):
             continue
         image = newest(images[pool])
         total += 1
+        m = redundancy.every_member(m, list(image.layout["members"]))
         tops, case = redundancy.assess(m, image.layout, image.member)
         cases[(cls, case)] += 1
         if redundancy.implied(case, m) is not None:

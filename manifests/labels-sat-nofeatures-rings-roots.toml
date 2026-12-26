@@ -1,0 +1,25 @@
+id = "labels-sat-nofeatures-rings-roots"
+image = "sat-nofeatures"
+description = "The uberblock rings of every member zeroed on the mirror with every feature disabled, and the pool read at the object-set headers zvolcarve roots finds in raw space"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/rings"
+pattern = "zeros"
+
+[recovery]
+# What an operator does once the rings are gone (SPEC F-64): find the
+# MOS's own header with `zvolcarve roots`, and read at it.
+roots = true
+
+[expect]
+# Nothing but the rings was touched: the MOS of the last transaction
+# group is still on the disks, and every block under it is verified by
+# its pointer. Read at its header the pool is what it was at export.
+# Under the header the pool's metadata is lzjb's: lz4 is a feature,
+# and this pool has none.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

@@ -1,0 +1,24 @@
+id = "labels-sat-ashift-vdev-phys-hints"
+image = "sat-ashift"
+description = "The configuration of every label of every member zeroed on the pool of a raidz1 at ashift 9 beside one at ashift 13, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# The layout gives each vdev its own ashift: under one for the pool,
+# the columns of the other raidz1 are laid out wrong, and its blocks
+# fail their checksums.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

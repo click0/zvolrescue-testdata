@@ -388,8 +388,15 @@ def lint_against(m, stem, image):
                 # written into is a member's.
                 out.append(f"{at}: a target is overwritten (zeros, random, flip-bits), not {pattern!r}")
         else:
-            found, role = check_member_spec(d["member"], image)
-            out += [f"{at}: {e}" for e in found]
+            if d["member"] == "every":
+                # The same place on every member of the pool: a range,
+                # which a member absent or moved does not have.
+                if "range" not in d or not pattern.startswith(("zeros", "random", "flip-bits:", "unreadable")):
+                    out.append(f"{at}: `every` member is overwritten over a range (zeros, random, flip-bits, "
+                               f"unreadable), the same on each")
+            else:
+                found, role = check_member_spec(d["member"], image)
+                out += [f"{at}: {e}" for e in found]
             if "range" in d:
                 problem = check_range(d["range"])
                 if problem:
@@ -430,7 +437,9 @@ def lint_against(m, stem, image):
         if not isinstance(evidence, list) or not all(isinstance(e, str) for e in evidence):
             out.append("expect.evidence is a list of strings")
 
-    out += check_redundancy(m, image)
+    if not isinstance(m.get("damage", []), list):
+        return out
+    out += check_redundancy(redundancy.every_member(m, list(image.members)), image)
 
     recovery = m.get("recovery", {})
     out += [f"recovery: key {k!r} is not in the format" for k in recovery if k not in RECOVERY_KEYS]

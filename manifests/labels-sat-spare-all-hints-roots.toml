@@ -1,0 +1,24 @@
+id = "labels-sat-spare-all-hints-roots"
+image = "sat-spare"
+description = "Every label of every member zeroed whole on the raidz2 with a hot spare at work and a replacing that did not finish — configuration and rings — the layout given by hand and the pool read at the object-set headers zvolcarve roots finds"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all"
+pattern = "zeros"
+
+[recovery]
+# Nothing of a label is left: the layout is said by hand (SPEC F-65)
+# and the MOS found by its header in raw space (F-64).
+hints = "layout"
+roots = true
+
+[expect]
+# No label holds a block of the pool: all of it is where it was, each
+# block verified by its pointer, and what the labels said is said again.
+# The layout says the spare and the replacing as the vdevs they are.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

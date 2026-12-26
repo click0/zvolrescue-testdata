@@ -1,0 +1,23 @@
+id = "labels-sat-freebsd14-vdev-phys-hints"
+image = "sat-freebsd14"
+description = "The configuration of every label of every member zeroed on the raidz1 FreeBSD 14 made on GPT partitions with OpenZFS 2.2, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# The members are whole disks, and their partition tables still say
+# where each vdev begins.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

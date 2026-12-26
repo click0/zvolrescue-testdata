@@ -1,0 +1,25 @@
+id = "labels-sat-parity-vdev-phys-hints"
+image = "sat-parity"
+description = "The configuration of every label of every member zeroed on the raidz3 beside a dRAID of double parity (either build), and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+# The dRAID's slot under replacement is in the layout as the `replacing`
+# it is. A child rebuilt onto the distributed spare is there as its
+# own disk: the spare's slices are the dRAID's, no device's, and what
+# that disk no longer holds is one column of two the parity spares.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

@@ -1,0 +1,25 @@
+id = "labels-sat-removal-all-hints-roots"
+image = "sat-removal"
+description = "Every label of every member zeroed whole on the pool a mirror was removed from — configuration and rings — the layout given by hand and the pool read at the object-set headers zvolcarve roots finds"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all"
+pattern = "zeros"
+
+[recovery]
+# Nothing of a label is left: the layout is said by hand (SPEC F-65)
+# and the MOS found by its header in raw space (F-64).
+hints = "layout"
+roots = true
+
+[expect]
+# No label holds a block of the pool: all of it is where it was, each
+# block verified by its pointer, and what the labels said is said again.
+# The layout keeps the removed vdev's place, and the MOS the header
+# leads to says where its blocks went.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"
