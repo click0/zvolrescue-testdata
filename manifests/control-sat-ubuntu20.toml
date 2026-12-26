@@ -1,0 +1,13 @@
+id = "control-sat-ubuntu20"
+image = "sat-ubuntu20"
+description = "Nothing damaged and nothing told, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+# The pool as ZFS on Linux 0.8 itself wrote it — the first release
+# with encryption, and the last before OpenZFS 2.0 — its features,
+# its labels, its volumes of aes-256-ccm under a passphrase.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

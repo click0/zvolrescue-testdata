@@ -1,0 +1,13 @@
+id = "control-sat-ubuntu18"
+image = "sat-ubuntu18"
+description = "Nothing damaged and nothing told, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+# The pool as ZFS on Linux 0.7 itself wrote it, before encryption,
+# device removal and project quotas: its labels, its features, and
+# every dataset's header of 2 KiB where a later release writes 4.
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

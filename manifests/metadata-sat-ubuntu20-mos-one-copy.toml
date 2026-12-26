@@ -1,0 +1,15 @@
+id = "metadata-sat-ubuntu20-mos-one-copy"
+image = "sat-ubuntu20"
+description = "One copy of the MOS's header overwritten with garbage, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8"
+classes = ["metadata"]
+
+[[damage]]
+target = { object = "mos:objset", copy = 0 }
+pattern = "random"
+
+[expect]
+# The header is kept three times, and two are left.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

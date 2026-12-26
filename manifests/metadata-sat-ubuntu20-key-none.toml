@@ -1,0 +1,15 @@
+id = "metadata-sat-ubuntu20-key-none"
+image = "sat-ubuntu20"
+description = "Nothing damaged, and the volumes ZFS on Linux 0.8 encrypted asked for with no key at all"
+classes = ["metadata"]
+
+[recovery]
+key = "none"
+
+[expect]
+# Without the passphrase the data stays ciphertext: refused, not
+# written out.
+outcome = "refused"
+files = "refused"
+timeline = "recovered"
+volumes = ["enc/disk", "enc/disk-lz4"]

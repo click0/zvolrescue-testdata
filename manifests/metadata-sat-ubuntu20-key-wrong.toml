@@ -1,0 +1,14 @@
+id = "metadata-sat-ubuntu20-key-wrong"
+image = "sat-ubuntu20"
+description = "Nothing damaged, and the volumes ZFS on Linux 0.8 encrypted asked for with a passphrase that is not theirs"
+classes = ["metadata"]
+
+[recovery]
+key = "wrong"
+
+[expect]
+# A wrong passphrase unwraps nothing: there is no plaintext to give.
+outcome = "refused"
+files = "refused"
+timeline = "recovered"
+volumes = ["enc/disk", "enc/disk-lz4"]

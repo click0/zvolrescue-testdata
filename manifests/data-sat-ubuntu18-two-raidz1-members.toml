@@ -1,0 +1,20 @@
+id = "data-sat-ubuntu18-two-raidz1-members"
+image = "sat-ubuntu18"
+description = "The written space of two raidz1 members overwritten with garbage at once, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: two columns of every block there, with parity for one"
+classes = ["data"]
+
+[[damage]]
+member = "t1-raidz1-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-raidz1-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two members of a raidz1: past its parity. What the pool keeps there
+# in one copy is lost, and no volume comes back whole and said to be.
+outcome = "refused"
+volumes = "all"

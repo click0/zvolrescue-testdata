@@ -379,7 +379,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 249 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 269 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -457,7 +457,14 @@ three, and two sides over one half of the written space with the third
 over the other; on the pool with a hole where its log device was
 (`sat-hole`), one half of each mirror absent and the whole second mirror;
 on the raidz1 of pool version 28 at 512-byte sectors (`sat-v28a9`), one
-member absent, one overwritten and two — and the ways in on each.
+member absent, one overwritten and two — and the ways in on each; and 20
+the two pools ZFS on Linux made before it was OpenZFS 2.0, a control
+each, a mirror's side overwritten, a loss in each vdev, one copy of the
+MOS's header and the three ways in — and beside them, on the pool of 0.8
+(`sat-ubuntu20`), two members of its raidz2 overwritten and its
+encrypted volumes asked for with no passphrase and with a wrong one, and
+on the pool of 0.7 (`sat-ubuntu18`), one member of its raidz1
+overwritten, two, and two absent.
 
 ### A frozen pool has no last state without its rings
 

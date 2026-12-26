@@ -1,0 +1,17 @@
+id = "member-sat-ubuntu18-two-raidz1-gone"
+image = "sat-ubuntu18"
+description = "Two of the three raidz1 members absent, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7"
+classes = ["member"]
+
+[[damage]]
+member = "t1-raidz1-0"
+pattern = "missing"
+
+[[damage]]
+member = "t1-raidz1-1"
+pattern = "missing"
+
+[expect]
+# Past the raidz1's parity: nothing kept there can be read.
+outcome = "refused"
+volumes = "all"

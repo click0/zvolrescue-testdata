@@ -1,0 +1,21 @@
+id = "data-sat-ubuntu20-two-raidz2-members"
+image = "sat-ubuntu20"
+description = "The written space of two raidz2 members overwritten with garbage at once, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8: two columns of every block there, those of its encrypted volumes among them"
+classes = ["data"]
+
+[[damage]]
+member = "t1-raidz2-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-raidz2-3"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two members of a raidz2: at its parity, for every block there.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

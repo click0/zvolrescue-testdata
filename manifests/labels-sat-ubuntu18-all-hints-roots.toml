@@ -1,0 +1,23 @@
+id = "labels-sat-ubuntu18-all-hints-roots"
+image = "sat-ubuntu18"
+description = "Every label of every member zeroed whole on the mirror beside a raidz1 that Ubuntu 18.04 made with ZFS on Linux 0.7 — configuration and rings — the layout given by hand and the pool read at the object-set headers zvolcarve roots finds"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all"
+pattern = "zeros"
+
+[recovery]
+# Nothing of a label is left: the layout is said by hand (SPEC F-65)
+# and the MOS found by its header in raw space (F-64).
+hints = "layout"
+roots = true
+
+[expect]
+# No label holds a block of the pool: all of it is where it was, each
+# block verified by its pointer, and what the labels said is said again.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

@@ -1,0 +1,16 @@
+id = "data-sat-ubuntu20-first-mirror-side"
+image = "sat-ubuntu20"
+description = "The written space of the mirror's first member overwritten with garbage, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One side of a two-way mirror: the other is whole.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

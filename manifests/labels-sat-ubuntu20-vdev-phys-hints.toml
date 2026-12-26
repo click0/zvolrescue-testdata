@@ -1,0 +1,21 @@
+id = "labels-sat-ubuntu20-vdev-phys-hints"
+image = "sat-ubuntu20"
+description = "The configuration of every label of every member zeroed on the mirror beside a raidz2 that Ubuntu 20.04 made with ZFS on Linux 0.8, and the layout given by hand as an operator who knew the pool would give it"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/vdev_phys"
+pattern = "zeros"
+
+[recovery]
+# The layout as the oracle records it (SPEC F-65).
+hints = "layout"
+
+[expect]
+# The uberblocks are all there, and so is every block: what was lost is
+# what the labels said of the layout, and the hints say it again.
+outcome = "recovered"
+files = "recovered"
+timeline = "recovered"
+volumes = "all"

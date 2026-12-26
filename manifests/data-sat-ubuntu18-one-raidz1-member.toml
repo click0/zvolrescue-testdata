@@ -1,0 +1,16 @@
+id = "data-sat-ubuntu18-one-raidz1-member"
+image = "sat-ubuntu18"
+description = "The written space of one raidz1 member overwritten with garbage, on a pool made on Ubuntu 18.04 by ZFS on Linux 0.7: one column of every block there"
+classes = ["data"]
+
+[[damage]]
+member = "t1-raidz1-1"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One member of a raidz1: at its parity, for every block there.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
