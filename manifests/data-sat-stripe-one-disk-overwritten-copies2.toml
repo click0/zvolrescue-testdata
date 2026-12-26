@@ -1,0 +1,16 @@
+id = "data-sat-stripe-one-disk-overwritten-copies2"
+image = "sat-stripe"
+description = "The written space of one disk overwritten with garbage, and the volume of two copies read: the copy on the other disk is the block's"
+classes = ["data"]
+
+[[damage]]
+member = "t0-file-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Each block of the volume has a copy on either disk, and each of the
+# pool's metadata has: the one that reads and is not the block's fails
+# its checksum, and the other is taken.
+outcome = "recovered"
+volumes = ["vm/disk-copies2"]

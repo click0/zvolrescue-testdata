@@ -124,6 +124,14 @@ its root pointer and the pointer's checksum words inverted, sealed for
 its place. Every word of it verifies and no block is behind it: what a
 sync leaves when its uberblocks reached the disks and its MOS did not.
 
+A damage may name every member of the pool at once, `member = "every"`,
+where the same place on each of them is overwritten — every member's rings,
+every member's configuration: a range, and `zeros`, `random`,
+`flip-bits:<n>` or `unreadable`. The harness writes it out, one damage a
+member in the layout's order, the devices of a slot under replacement among
+them, so that a case says once what a pool of thirteen members would say
+thirteen times, and says it of any pool.
+
 A damage may also name a structure instead of a range:
 
 ```toml
@@ -276,6 +284,17 @@ roots = true            # zvolcarve roots on the damaged members, its headers in
 key = "wrong"           # the encrypted volumes asked for with a key not theirs; "none": with none
 ```
 
+The layout is what an operator who knew the pool would have to write, from
+the oracle's `layout.json` and `pool-facts.txt`: each top-level vdev in its
+order with its members in theirs; its own `ashift` where the pool has vdevs
+of several; a slot of several devices as the vdev it is (`spare`,
+`replacing`), its devices in the slot's order; a top-level vdev of one
+device by the kind the pool gives it; and the place of a vdev that was taken
+out of the pool (`hole`, `indirect`) as that place, with no member, so that
+the vdevs after it keep the ids a block pointer names them by. A dRAID's
+distributed spare is no device and has no word in a layout: a child rebuilt
+onto it is written as its own disk.
+
 `order` and `search_order` need `hints`. With `roots` the harness runs
 `zvolcarve roots` over the members of the case first — with the hints
 and maps, where the case has them — and passes its workspace on; a run
@@ -289,8 +308,8 @@ there such a case is `n/a`.
 
 | Class | Variants |
 |---|---|
-| `labels` | one, front pair, rear pair, all four, `vdev_phys` only, rings only, partial rings with a forged txg (`labels-forged-txg`: every ring three TXGs ahead of the pool, one member's rear rings gone) |
-| `partition` | GPT rewritten, start shifted, tail truncated, re-created with another size (`partition-grown`) |
+| `labels` | one, front pair, rear pair, all four, `vdev_phys` only, rings only, partial rings with a forged txg (`labels-forged-txg`: every ring three TXGs ahead of the pool, one member's rear rings gone); and on the satellites the two ways into a pool whose labels no longer describe it — the rings of every member zeroed and the pool read at the headers `zvolcarve roots` finds (`labels-sat-<name>-rings-roots`), the configuration of every label zeroed and the layout given by hand (`labels-sat-<name>-vdev-phys-hints`), and on some both at once, every label zeroed whole (`labels-sat-<name>-all-hints-roots`) |
+| `partition` | GPT rewritten, start shifted, tail truncated, re-created with another size (`partition-grown`); on the pools made on GPT partitions, the primary table of one disk zeroed, both its tables, and both tables of every disk |
 | `metadata` | MOS objset, a dataset's own objset, a dnode block of a volume's dataset, an indirect block of a volume's data object, the crypto key object of an encrypted volume — one copy and every copy (a volume's property ZAP on `image-v1` is embedded in its dnode's block pointer, so the dnode-block cases are its — see above); on `golden-v2`, two of the three copies of an indirect block of the `copies=2` volume |
 | `data` | one RAIDZ column, both mirror halves in different places, a gang header; one data block of a named volume — one piece, every piece — and every piece of an encrypted volume's block; on `golden-v2` (`image = "golden-v2"`), one piece of a 128K block, one and both copies of a block of the `copies=2` volume, and a block of the `checksum=off` volume |
 | `member` | whole member missing |
@@ -360,7 +379,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 169 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 249 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -411,7 +430,53 @@ makes on GPT partitions with the 2.2 of its base, as the pool made on
 FreeBSD 15 has them, and 4 on the mirror beside a raidz2 that Debian
 12 makes with its 2.1: a control, a member of each top-level vdev
 absent, two members of the raidz2 and the mirror's first side
-overwritten with garbage. Expected
+overwritten with garbage.
+
+And of stage 5 of the [roadmap](../ROADMAP.md), 80: 35 the two ways into
+a pool whose labels no longer describe it, on every satellite that reads
+— 15 with the uberblock rings of every member zeroed and the pool read at
+the headers `zvolcarve roots` finds (every one but `sat-slog`, below), 16
+with the configuration of every label zeroed and the layout given by
+hand, and 4 with every label zeroed whole and both (the pools of two
+sector sizes, of a spare and an unfinished replacing, of a removed vdev,
+and of special and dedup vdevs); 14 the cells
+[`COVERAGE.md`](../COVERAGE.md) showed empty — one and two members of the
+raidz3 overwritten and absent, which is within its parity, and four
+absent, which is past it; two of a raidz1 absent; one child of the golden
+pool's dRAID absent and two; five children of the draid2 overwritten; one
+half of the special mirror overwritten, both, and both of the dedup
+mirror, which a reader does not need; and on the pool FreeBSD made, both
+partition tables of one disk zeroed, and of every disk; and 31 the four
+pools made for this stage, a control each and beside it — on the two
+disks with no redundancy (`sat-stripe`), one disk absent and one
+overwritten, each read twice, for the volume of two copies that comes
+back whole and for those of one that do not, one copy of the MOS's
+header, and the only copy of a data block; on the mirror of three
+(`sat-mirror3`), one side absent and two, one overwritten, two and all
+three, and two sides over one half of the written space with the third
+over the other; on the pool with a hole where its log device was
+(`sat-hole`), one half of each mirror absent and the whole second mirror;
+on the raidz1 of pool version 28 at 512-byte sectors (`sat-v28a9`), one
+member absent, one overwritten and two — and the ways in on each.
+
+### A frozen pool has no last state without its rings
+
+`sat-slog` has no case with its rings zeroed, and not for want of trying.
+Its pool was frozen (`zpool freeze`) and written to: a frozen pool goes on
+syncing transaction groups to its disks and writes no uberblock for them,
+so that the newest MOS on its members is not the one its rings lead to.
+With the rings gone, the newest header `zvolcarve roots` finds is of TXG
+347, where the pool was exported at 241 — and what `zvolrescue` reads
+there is not wrong: `vm/disk-sync` comes out with the SHA-256 the oracle
+has as `vm/disk-sync@replayed`, the volume as the kernel has it after
+replaying the intent log. But nothing on the members says which state was
+the last the pool committed, the oracle's readings are of the pool at the
+freeze, and the harness would hold a right answer to the wrong one. A
+pool that was never frozen has the same question in small — a sync that
+wrote its MOS and no uberblock — and `roots` answers it the same way: the
+newest header that walks is the state the pool was last in.
+
+Expected
 outcomes are stated from ZFS redundancy, and against the published
 image every one applies and every one lands in its category: the
 reports of the runs are in [`reports/`](../reports/), and the Results

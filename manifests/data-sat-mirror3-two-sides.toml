@@ -1,0 +1,22 @@
+id = "data-sat-mirror3-two-sides"
+image = "sat-mirror3"
+description = "The written space of two sides of the three-way mirror overwritten with garbage at once: two copies of every block that read and are not the block's"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-mirror-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two of three sides at the same place: at the mirror's redundancy. The
+# checksum says which of the three is the block.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

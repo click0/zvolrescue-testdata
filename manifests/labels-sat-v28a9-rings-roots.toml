@@ -1,0 +1,26 @@
+id = "labels-sat-v28a9-rings-roots"
+image = "sat-v28a9"
+description = "The uberblock rings of every member zeroed on the raidz1 of pool version 28 on 512-byte sectors, and the pool read at the object-set headers zvolcarve roots finds in raw space"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all/rings"
+pattern = "zeros"
+
+[recovery]
+# What an operator does once the rings are gone (SPEC F-64): find the
+# MOS's own header with `zvolcarve roots`, and read at it.
+roots = true
+
+[expect]
+# Nothing but the rings was touched: the MOS of the last transaction
+# group is still on the disks, and every block under it is verified by
+# its pointer. Read at its header the pool is what it was at export.
+# On sectors of 512 bytes the MOS's header is stored compressed into
+# one of them, and on a pool from before feature flags by lzjb, which
+# has no header of its own to find it by.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

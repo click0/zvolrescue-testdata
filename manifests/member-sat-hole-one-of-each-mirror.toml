@@ -1,0 +1,20 @@
+id = "member-sat-hole-one-of-each-mirror"
+image = "sat-hole"
+description = "One half of each mirror absent, on the pool with a hole between them"
+classes = ["member"]
+
+[[damage]]
+member = "t0-mirror-1"
+pattern = "missing"
+
+[[damage]]
+member = "t2-mirror-0"
+pattern = "missing"
+
+[expect]
+# One of each mirror: at the redundancy of both. The hole between them
+# is no vdev to miss.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

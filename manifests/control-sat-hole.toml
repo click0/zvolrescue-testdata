@@ -1,0 +1,10 @@
+id = "control-sat-hole"
+image = "sat-hole"
+description = "Nothing damaged and nothing told, on the satellite of two mirrors with a hole between them, where a log device was removed: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

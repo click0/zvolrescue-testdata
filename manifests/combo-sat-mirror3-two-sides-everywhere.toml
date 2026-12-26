@@ -1,0 +1,28 @@
+id = "combo-sat-mirror3-two-sides-everywhere"
+image = "sat-mirror3"
+description = "The first half of the written space of two sides overwritten with garbage, and the second half of the third: at every place two sides or one are not the block's, and never all three"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%..50%"
+pattern = "random"
+
+[[damage]]
+member = "t0-mirror-1"
+range = "data:0%..50%"
+pattern = "random"
+
+[[damage]]
+member = "t0-mirror-2"
+range = "data:50%..100%"
+pattern = "random"
+
+[expect]
+# At most two of the three sides are lost at any one place: at the
+# mirror's redundancy over the first half, within it over the second.
+# Which side is the block's changes halfway through.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

@@ -1,0 +1,14 @@
+id = "data-sat-stripe-block-of-one-copy"
+image = "sat-stripe"
+description = "One data block of a volume of one copy overwritten with garbage on a pool with no redundancy: the block is nowhere else"
+classes = ["data"]
+
+[[damage]]
+target = { object = "vm/disk-16k:data", block = 0, copy = "all" }
+pattern = "random"
+
+[expect]
+# One copy, on one disk, and it is not the block's any more: the volume
+# comes back with that block lost and said to be.
+outcome = "refused"
+volumes = ["vm/disk-16k"]

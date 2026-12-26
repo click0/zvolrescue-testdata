@@ -1,0 +1,20 @@
+id = "member-sat-mirror3-two-gone"
+image = "sat-mirror3"
+description = "Two sides of the three-way mirror absent, the two it was made of: the side attached later is what is left"
+classes = ["member"]
+
+[[damage]]
+member = "t0-mirror-0"
+pattern = "missing"
+
+[[damage]]
+member = "t0-mirror-1"
+pattern = "missing"
+
+[expect]
+# Two of a mirror's three sides: all it has to spare. The side that is
+# left was resilvered onto, and holds every block the others held.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

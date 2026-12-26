@@ -1,0 +1,16 @@
+id = "member-sat-stripe-one-gone-copies2"
+image = "sat-stripe"
+description = "One of the two disks absent, and the volume of two copies read: each block of it has a copy on the disk that is left"
+classes = ["member"]
+
+[[damage]]
+member = "t1-file-0"
+pattern = "missing"
+
+[expect]
+# A top-level vdev gone whole, which OpenZFS imports only when told how
+# many it may miss (`zfs_max_missing_tvds`) and then reads what has a
+# copy elsewhere: the pool's own metadata, kept two and three times and
+# on both disks, and every block of a dataset of `copies=2`.
+outcome = "recovered"
+volumes = ["vm/disk-copies2"]

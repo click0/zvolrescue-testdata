@@ -1,0 +1,16 @@
+id = "data-sat-mirror3-one-side"
+image = "sat-mirror3"
+description = "The written space of one side of the three-way mirror overwritten with garbage"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One of three sides: within the mirror's redundancy.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

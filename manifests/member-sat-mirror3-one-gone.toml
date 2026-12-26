@@ -1,0 +1,15 @@
+id = "member-sat-mirror3-one-gone"
+image = "sat-mirror3"
+description = "One side of the three-way mirror absent"
+classes = ["member"]
+
+[[damage]]
+member = "t0-mirror-1"
+pattern = "missing"
+
+[expect]
+# One of a mirror's three sides: within what it has to spare, which is two.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

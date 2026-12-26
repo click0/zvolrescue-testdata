@@ -1,0 +1,19 @@
+id = "data-sat-v28a9-two-members"
+image = "sat-v28a9"
+description = "The written space of two members of the raidz1 overwritten with garbage"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz1-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz1-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two of a raidz1's three columns: past its parity.
+outcome = "refused"
+volumes = "all"

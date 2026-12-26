@@ -1,0 +1,15 @@
+id = "data-sat-stripe-one-disk-overwritten"
+image = "sat-stripe"
+description = "The written space of one disk overwritten with garbage, and the volumes of one copy read"
+classes = ["data"]
+
+[[damage]]
+member = "t0-file-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# No redundancy: every block of data on that disk is lost, and each is
+# found to be by its checksum.
+outcome = "refused"
+volumes = ["vm/disk-8k", "vm/disk-16k"]

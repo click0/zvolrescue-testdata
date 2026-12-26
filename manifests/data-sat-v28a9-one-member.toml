@@ -1,0 +1,16 @@
+id = "data-sat-v28a9-one-member"
+image = "sat-v28a9"
+description = "The written space of one member of the raidz1 overwritten with garbage"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz1-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One column of every row at 512-byte sectors: at the raidz1's parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

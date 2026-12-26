@@ -1,0 +1,15 @@
+id = "metadata-sat-stripe-mos-one-copy"
+image = "sat-stripe"
+description = "One copy of the MOS's header overwritten with garbage on a pool with no redundancy but its copies"
+classes = ["metadata"]
+
+[[damage]]
+target = { object = "mos:objset", copy = 0 }
+pattern = "random"
+
+[expect]
+# The header is kept three times, and two are left.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

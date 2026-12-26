@@ -1,0 +1,24 @@
+id = "data-sat-mirror3-all-three-sides"
+image = "sat-mirror3"
+description = "The written space of all three sides of the mirror overwritten with garbage"
+classes = ["data"]
+
+[[damage]]
+member = "t0-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-mirror-1"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-mirror-2"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Every side of the mirror: past its redundancy.
+outcome = "refused"
+volumes = "all"

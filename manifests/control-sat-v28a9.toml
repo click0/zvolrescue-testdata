@@ -1,0 +1,10 @@
+id = "control-sat-v28a9"
+image = "sat-v28a9"
+description = "Nothing damaged and nothing told, on the satellite of a raidz1 of pool version 28 on disks of 512-byte sectors: every volume, every file of every filesystem and snapshot, the history"
+classes = ["control"]
+
+[expect]
+outcome = "bit-exact"
+volumes = "all"
+files = "bit-exact"
+timeline = "bit-exact"

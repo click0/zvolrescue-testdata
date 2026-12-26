@@ -1,0 +1,17 @@
+id = "member-sat-hole-second-mirror-gone"
+image = "sat-hole"
+description = "Both halves of the mirror after the hole absent"
+classes = ["member"]
+
+[[damage]]
+member = "t2-mirror-0"
+pattern = "missing"
+
+[[damage]]
+member = "t2-mirror-1"
+pattern = "missing"
+
+[expect]
+# A whole mirror: past its redundancy.
+outcome = "refused"
+volumes = "all"

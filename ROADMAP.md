@@ -380,6 +380,77 @@ Release: +0.
   manifests to write: no data case on a mirror or a dRAID, no member
   case `within` a mirror, nothing past a dRAID but one combination.
 
+## Stage 5 — the ways in, the empty cells, the shapes of pool not yet here
+
+Release: about 0.4 GB for the four pools of item 3. Git: the manifests,
+and four oracles.
+
+What began it: zvolrescue v0.9.22 fixed five defects, and none of them
+had been found by an image here. One could have been. `zvolcarve roots`
+found no object-set header on a pool of 512-byte sectors, where the
+MOS's header is stored compressed — and `sat-ashift`, published a month
+before, is such a pool: nothing read it without its uberblocks. The ways
+into a pool whose labels no longer describe it were tried on the golden
+pool alone.
+
+* *Done* (2026-12-26). **The two ways in, on every pool.** The uberblock
+  rings of every member zeroed and the pool read at the headers
+  `zvolcarve roots` finds; the configuration of every label zeroed and
+  the layout given by hand; for four pools both, every label zeroed
+  whole. 35 manifests over the sixteen satellites that read
+  (`sat-expand` is refused, whatever is done to it), each stated the
+  same way: no block of the pool was touched. The case on `sat-ashift`
+  fails with the `zvolcarve` of v0.9.21. A manifest names every member
+  at once for them (`member = "every"`). What they found was on the
+  test's side but for one thing: the harness wrote its layouts for the
+  golden pool — one `ashift` for a pool of two, a raidz2 of five disks
+  where two slots held two devices each, `disk` for what the pool calls
+  `file`, and nothing at all for a pool with a vdev removed, which
+  `--hints` had no word for. zvolrescue has one now (`hole`,
+  `indirect`), and `sat-removal` reads whole through a layout. And one
+  case was not written: `sat-slog`, frozen, has transaction groups on
+  its disks that it never committed, and without the rings nothing says
+  which was the last ([manifests/README.md](manifests/README.md), "A
+  frozen pool has no last state without its rings").
+
+* *Done* (2026-12-26). **The cells of [`COVERAGE.md`](COVERAGE.md) that
+  the published pools could fill.** 14 manifests: within a raidz3's
+  parity and past it, past a raidz1 and the golden pool's dRAID, a
+  dRAID's child absent, the special mirror's written space overwritten
+  on one side and on both, the dedup mirror's on both, and a disk — and
+  every disk — of the pool FreeBSD made with no partition table left.
+  All of them in their category at the first run, the last among them:
+  the vdevs are found by their labels.
+
+* *In hand.* **Four pools on the current OpenZFS**, for the shapes no
+  image had (`build-satellite.sh`: `stripe`, `mirror3`, `hole`,
+  `v28a9`), 31 manifests. `sat-stripe`, two disks with no redundancy —
+  what most pools of one disk are — and a volume of `copies=2`: with a
+  disk gone, a reader is owed that volume whole, as an import with
+  `zfs_max_missing_tvds` gives it, and the others in part.
+  `sat-mirror3`, a mirror of three, the third side attached later: the
+  only vdev that can be `within` a mirror's redundancy. `sat-hole`, two
+  mirrors and the hole between them a removed log device leaves:
+  `vdev_children` counts a vdev that no label describes and nothing was
+  moved from. `sat-v28a9`, pool version 28 on 512-byte sectors, as old
+  pools are: the MOS's header in one sector, compressed by lzjb, which
+  has no header of its own to be found by.
+
+* *Planned.* **Pools the oldest code still in use made.** The pools of
+  stage 3 go back to OpenZFS 2.1. An object-set header of two kilobytes
+  — every pool last written before project quotas has them, and v0.9.22
+  fixed how one is told from what follows it — is written by 0.7 and
+  older, not by a newer OpenZFS told to hold back: `sat-v28` and
+  `sat-nofeatures`, made by 2.4, have headers of four. Ubuntu 18.04
+  still installs 0.7.5 and Ubuntu 20.04 0.8.3; a VM of each, as Debian
+  12's is now.
+
+* *Planned.* **A pool carried across versions**: made by the oldest of
+  those, exported, imported and upgraded by the newest, and written
+  again — datasets and snapshots of both ages side by side, as a pool
+  that has been in use for ten years has them. The nearest an image can
+  come to the pool in real use that the three incidents wait for.
+
 All sizes above are estimates from `image-v1`'s release: the volumes'
 content is pseudo-random and does not compress, so a compressed member
 is what is allocated on it, 1.22 bytes of release per byte the pool

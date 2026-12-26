@@ -1,0 +1,24 @@
+id = "labels-sat-v28a9-all-hints-roots"
+image = "sat-v28a9"
+description = "Every label of every member zeroed whole on the raidz1 of pool version 28 on 512-byte sectors — configuration and rings — the layout given by hand and the pool read at the object-set headers zvolcarve roots finds"
+classes = ["labels"]
+
+[[damage]]
+member = "every"
+range = "label:all"
+pattern = "zeros"
+
+[recovery]
+# Nothing of a label is left: the layout is said by hand (SPEC F-65)
+# and the MOS found by its header in raw space (F-64).
+hints = "layout"
+roots = true
+
+[expect]
+# No label holds a block of the pool: all of it is where it was, each
+# block verified by its pointer, and what the labels said is said again.
+# The header is lzjb's, in one sector of 512 bytes.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
