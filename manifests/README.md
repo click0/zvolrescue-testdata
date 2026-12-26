@@ -379,7 +379,7 @@ expectations do not yet carry the redundancy arithmetic that would let
 them be judged against any shape — so these are rules for writing
 manifests, and the only place they are written down is here.
 
-The 269 manifests: 82 cover every class of SPEC §9.1's catalogue at least
+The 271 manifests: 82 cover every class of SPEC §9.1's catalogue at least
 once against the layout `image-v1` and `golden-v2` share: members
 `mirror-0a/0b`, `raidz2-0..3`, `draid1-0..3` (`oracle/golden/layout.json`,
 `oracle/golden-v2/layout.json`); five of them name `golden-v2`, for what only it
@@ -464,7 +464,11 @@ MOS's header and the three ways in — and beside them, on the pool of 0.8
 (`sat-ubuntu20`), two members of its raidz2 overwritten and its
 encrypted volumes asked for with no passphrase and with a wrong one, and
 on the pool of 0.7 (`sat-ubuntu18`), one member of its raidz1
-overwritten, two, and two absent.
+overwritten, two, and two absent; and 2 for a pool a vdev was taken out
+of (`sat-hole`, `sat-removal`) with every copy of its newest MOS header
+overwritten: the pool is read at the transaction group before, and what
+was taken out of it is still no vdev missing — which `scan` said it was
+until it asked the group it then reads at.
 
 ### A frozen pool has no last state without its rings
 

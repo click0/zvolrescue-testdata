@@ -15,7 +15,7 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-269 manifests.
+271 manifests.
 
 ## Top-level vdevs, by class and position
 
@@ -67,7 +67,7 @@ the pool at all).
 |---|---|---|---|---|---|---|
 | labels | 63 | — | — | — | 5 | 2 |
 | partition | 5 | — | — | — | 3 | 5 |
-| metadata | 4 | — | — | — | 13 | 0 |
+| metadata | 4 | — | — | — | 15 | 0 |
 | data | 1 | 13 | 23 | 11 | 13 | 48 |
 | member | 3 | 6 | 25 | 11 | 12 | 45 |
 | older-self | — | — | — | — | 4 | 0 |

@@ -1,0 +1,18 @@
+id = "metadata-sat-hole-mos-every-copy"
+image = "sat-hole"
+description = "Every copy of the MOS's header at the newest transaction group overwritten, on the pool with a hole where its log device was"
+classes = ["metadata"]
+
+[[damage]]
+target = { object = "mos:objset", copy = "all" }
+pattern = "random"
+
+[expect]
+# With no copy of the MOS left at the newest TXG the pool is read at an
+# older uberblock whose MOS is whole, or refused. And every member is
+# given, its labels as they were: what says the place between the two
+# mirrors is a hole is the configuration in the MOS, and the newest one
+# is gone — the one before it says the same, and the hole is no vdev
+# missing whichever group the pool is read at.
+outcome = ["recovered", "refused"]
+volumes = "all"
