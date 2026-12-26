@@ -22,6 +22,15 @@ lost), `within` (fewer lost than its parity), `at` (as many) or `past`
 is. A log device and a dedup vdev hold nothing a reader needs: past
 them is still not past the pool's redundancy.
 
+A block is kept in more places than one vdev where the pool keeps
+copies of it (`copies=2`, and its own metadata always): a volume every
+block of which has a copy on a vdev the damage is not past — and the
+pool's own metadata with it — is read whole though a vdev is gone, as
+an import that is let miss a vdev reads it. Which vdevs each block is
+on is the oracle's to say (`zdb -dddddd`), not this arithmetic's to
+suppose: OpenZFS spreads copies over vdevs where it can, and promises
+nothing (`block_tops`, `kept_elsewhere`).
+
 Where the arithmetic does not decide — a member moved within its device
 or grown (where it is is the tool's to find), an older copy of a member
 (stale for some blocks and right for others), flipped bits scattered
@@ -310,6 +319,46 @@ def contradiction(implied_outcome, accepted):
         return (f"the damage is past the redundancy, and it expects {accepted_text(accepted)} - "
                 "a refusal, or a partial image, is what it leaves")
     return None
+
+
+BLOCK = re.compile(r"^\s*[0-9a-f]+\s+L\d+\s+((?:\d+:[0-9a-f]+:[0-9a-f]+\s+)+)[0-9a-f]+L/[0-9a-f]+P\b")
+ROOT = re.compile(r"\brootbp ((?:DVA\[\d\]=<\d+:[0-9a-f]+:[0-9a-f]+>\s*)+)")
+
+
+def block_tops(text):
+    """The top-level vdevs every block of a `zdb -dddddd` capture of one
+    dataset has a copy on, a set a block: its header's (`rootbp`) and
+    every pointer zdb printed under its objects. A block kept in its
+    pointer (EMBEDDED) is on no vdev and is not listed.
+
+    >>> t = '''Dataset p/v [ZVOL], ID 9, cr_txg 5, 1M, 2 objects, rootbp DVA[0]=<1:5210000:1000> DVA[1]=<0:5234000:1000> [L0 DMU objset] fletcher4
+    ...                0 L1  1:51a8000:1000 0:5125000:1000 20000L/1000P F=2 B=290/290 cksum=64
+    ...                0  L0 1:20666000:3000 2000L/1000P F=1 B=59/59 cksum=d0
+    ...             2000  L0 EMBEDDED et=0 200L/2dP B=16
+    ... '''
+    >>> [sorted(b) for b in block_tops(t)]
+    [[0, 1], [0, 1], [1]]
+    """
+    out = []
+    for line in text.splitlines():
+        m = BLOCK.match(line)
+        if m:
+            out.append(frozenset(int(d.split(":")[0]) for d in m.group(1).split()))
+            continue
+        m = ROOT.search(line)
+        if m:
+            out.append(frozenset(int(v) for v in re.findall(r"<(\d+):", m.group(1))))
+    return out
+
+
+def kept_elsewhere(blocks, lost):
+    """Whether every block has a copy on a top-level vdev that is not
+    among `lost`; of no blocks at all, nothing is known.
+
+    >>> kept_elsewhere([{0, 1}, {1, 2}], {1}), kept_elsewhere([{0, 1}, {1}], {1}), kept_elsewhere([], {1})
+    (True, False, False)
+    """
+    return bool(blocks) and all(set(b) - set(lost) for b in blocks)
 
 
 def accepted_text(accepted):

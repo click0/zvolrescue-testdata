@@ -110,6 +110,29 @@ class Image:
                 if f.startswith("round6-"):
                     self.older.add(f[len("round6-"):-len(".zst")])
 
+    def blocks_of(self, dataset):
+        """The top-level vdevs each block of a dataset has a copy on
+        (redundancy.block_tops), from the oracle's `zdb -dddddd` of it;
+        `mos` is the pool's own metadata. Empty where the oracle has no
+        such capture."""
+        if not hasattr(self, "_blocks"):
+            self._blocks, self._captures = {}, None
+        if dataset in self._blocks:
+            return self._blocks[dataset]
+        if self._captures is None:
+            self._captures = {}
+            d = os.path.join(self.dir, "zdb-dddddd")
+            for name in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+                path = os.path.join(d, name)
+                with open(path, errors="replace") as f:
+                    m = re.match(r"Dataset (\S+) \[", f.readline())
+                if m:
+                    self._captures[m.group(1)] = path
+        path = self._captures.get(dataset if dataset == "mos" else f"{self.pool}/{dataset}")
+        blocks = redundancy.block_tops(open(path, errors="replace").read()) if path else []
+        self._blocks[dataset] = blocks
+        return blocks
+
     def member(self, spec):
         """The member a reference names, as the harness resolves it, or
         None. A string is a member's role or `<kind>-<i>[a-d]`; a table
@@ -302,6 +325,15 @@ def check_redundancy(m, image):
     want = redundancy.implied(case, m)
     if want is None:
         return []
+    # Past a vdev's redundancy, and the volumes the case names are kept
+    # elsewhere too, block by block, with the pool's own metadata: they
+    # come back whole (redundancy.py, "A block is kept in more places").
+    named = expect.get("volumes")
+    if want == "refused" and isinstance(named, list) and named and hasattr(image, "blocks_of"):
+        past = {t for t, v in tops.items() if v["position"] == "past" and v["holds_data"]}
+        short = lambda v: v[len(image.pool) + 1:] if v.startswith(image.pool + "/") else v
+        if all(redundancy.kept_elsewhere(image.blocks_of(d), past) for d in ["mos"] + [short(v) for v in named]):
+            want = "recovered"
     kinds = {image.members[r]["group_kind"] for d in m.get("damage", []) if "member" in d
              for r in [image.member(d["member"])] if r}
     outcome = expect["outcome"]
