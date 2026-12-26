@@ -1,0 +1,21 @@
+id = "data-sat-special-both-special-halves"
+image = "sat-special"
+description = "The written space of both halves of the special mirror overwritten with garbage: the pool's metadata gone, its data whole on the raidz1"
+classes = ["data"]
+
+[[damage]]
+member = "t1-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t1-mirror-1"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Both halves of the mirror that holds the pool's metadata: past its
+# redundancy. The data blocks on the raidz1 are all there, and nothing
+# leads to them.
+outcome = "refused"
+volumes = "all"

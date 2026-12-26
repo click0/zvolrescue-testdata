@@ -1,0 +1,16 @@
+id = "member-draid1-one-gone"
+image = "golden"
+description = "One child of the dRAID absent"
+classes = ["member"]
+
+[[damage]]
+member = { top = 2, leaf = 1 }
+pattern = "missing"
+
+[expect]
+# One child of a draid1: at its parity. Its distributed spare was never
+# rebuilt onto: the column is put back from parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

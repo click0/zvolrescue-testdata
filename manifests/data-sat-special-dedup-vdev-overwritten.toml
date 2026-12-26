@@ -1,0 +1,24 @@
+id = "data-sat-special-dedup-vdev-overwritten"
+image = "sat-special"
+description = "The written space of both halves of the dedup mirror overwritten with garbage: the dedup table is not the pool's, and nothing a reader needs is in it"
+classes = ["data"]
+
+[[damage]]
+member = "t2-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t2-mirror-1"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# A deduplicated block's pointer names its copies like any other's; the
+# table is what a write consults, and a read never does — whether the
+# vdev that holds it is absent (`member-sat-special-dedup-vdev-gone`)
+# or reads as something else.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

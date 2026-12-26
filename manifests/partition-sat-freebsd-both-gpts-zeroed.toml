@@ -1,0 +1,23 @@
+id = "partition-sat-freebsd-both-gpts-zeroed"
+image = "sat-freebsd"
+description = "The protective MBR, the primary GPT and the backup GPT of one disk zeroed: nothing on it says where its partitions are"
+classes = ["partition"]
+
+[[damage]]
+member = "t0-raidz1-0"
+range = "0..20KiB"
+pattern = "zeros"
+
+[[damage]]
+member = "t0-raidz1-0"
+range = "-20KiB.."
+pattern = "zeros"
+
+[expect]
+# No data is in either table, and the vdev's labels are where they were:
+# the tool finds them without a table. And were that disk not found at
+# all, it is one member of a raidz1.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

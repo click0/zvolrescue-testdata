@@ -1,0 +1,26 @@
+id = "member-sat-parity-raidz3-four-gone"
+image = "sat-parity"
+description = "Four of the raidz3's five members absent: one column left of every block there"
+classes = ["member"]
+
+[[damage]]
+member = "t0-raidz3-0"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-1"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-2"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz3-4"
+pattern = "missing"
+
+[expect]
+# Four of a raidz3's members: one past its parity. Every volume has
+# blocks on the raidz3, and none of them reads.
+outcome = "refused"
+volumes = "all"

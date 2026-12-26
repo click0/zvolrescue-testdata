@@ -1,0 +1,20 @@
+id = "member-draid1-two-gone"
+image = "golden"
+description = "Two children of the dRAID absent"
+classes = ["member"]
+
+[[damage]]
+member = { top = 2, leaf = 0 }
+pattern = "missing"
+
+[[damage]]
+member = { top = 2, leaf = 3 }
+pattern = "missing"
+
+[expect]
+# Two children of a draid1:2d:4c:1s: every row of it is laid over all
+# four children, the spare's slice among them, so every block there
+# has lost two of its three columns or one beside the spare's — past
+# its parity of one wherever two columns are gone.
+outcome = "refused"
+volumes = "all"

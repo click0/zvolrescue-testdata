@@ -1,0 +1,21 @@
+id = "data-sat-parity-raidz3-two-members"
+image = "sat-parity"
+description = "The written space of two raidz3 members overwritten with garbage at once"
+classes = ["data"]
+
+[[damage]]
+member = "t0-raidz3-0"
+range = "data:0%.."
+pattern = "random"
+
+[[damage]]
+member = "t0-raidz3-4"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# Two members of a raidz3: within its parity of three.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

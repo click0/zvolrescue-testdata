@@ -1,0 +1,23 @@
+id = "partition-sat-freebsd-no-gpt-on-any-disk"
+image = "sat-freebsd"
+description = "The protective MBR, the primary GPT and the backup GPT of every disk zeroed: no disk of the pool says where its partitions are"
+classes = ["partition"]
+
+[[damage]]
+member = "every"
+range = "0..20KiB"
+pattern = "zeros"
+
+[[damage]]
+member = "every"
+range = "-20KiB.."
+pattern = "zeros"
+
+[expect]
+# What was lost is the tables. Every vdev is where its partition was,
+# its four labels in it: where a vdev begins on a disk is the tool's to
+# find, by the labels themselves.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

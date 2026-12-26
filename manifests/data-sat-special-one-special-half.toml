@@ -1,0 +1,17 @@
+id = "data-sat-special-one-special-half"
+image = "sat-special"
+description = "The written space of one half of the special mirror overwritten with garbage: every block of metadata read from it is not the block's"
+classes = ["data"]
+
+[[damage]]
+member = "t1-mirror-0"
+range = "data:0%.."
+pattern = "random"
+
+[expect]
+# One half of a mirror: at its redundancy. The MOS and every other
+# block of metadata have their other half.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"

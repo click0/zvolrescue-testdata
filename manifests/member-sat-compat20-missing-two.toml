@@ -1,0 +1,18 @@
+id = "member-sat-compat20-missing-two"
+image = "sat-compat20"
+description = "Two of the raidz1's three members absent"
+classes = ["member"]
+
+[[damage]]
+member = "t0-raidz1-0"
+pattern = "missing"
+
+[[damage]]
+member = "t0-raidz1-2"
+pattern = "missing"
+
+[expect]
+# Two of a raidz1's members: one past its parity, and the pool has no
+# other vdev.
+outcome = "refused"
+volumes = "all"

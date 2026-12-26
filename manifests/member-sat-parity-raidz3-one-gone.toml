@@ -1,0 +1,15 @@
+id = "member-sat-parity-raidz3-one-gone"
+image = "sat-parity"
+description = "One member of the raidz3 absent"
+classes = ["member"]
+
+[[damage]]
+member = "t0-raidz3-2"
+pattern = "missing"
+
+[expect]
+# One of a raidz3's members: within its parity.
+outcome = "recovered"
+volumes = "all"
+files = "recovered"
+timeline = "recovered"
