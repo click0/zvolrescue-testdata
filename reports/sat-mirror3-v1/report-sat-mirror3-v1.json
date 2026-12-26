@@ -1,0 +1,712 @@
+[
+ {
+  "id": "combo-sat-mirror3-two-sides-everywhere",
+  "description": "The first half of the written space of two sides overwritten with garbage, and the second half of the third: at every place two sides or one are not the block's, and never all three",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "control-sat-mirror3",
+  "description": "Nothing damaged and nothing told, on the satellite of a mirror of three disks, the third attached to it later: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/fs@s0": "ok",
+    "sat-mirror3/fs@s1": "ok",
+    "sat-mirror3/fs@s2": "ok",
+    "sat-mirror3/fs@s3": "ok",
+    "sat-mirror3/vm": "ok",
+    "sat-mirror3/vm@s0": "ok",
+    "sat-mirror3/vm@s1": "ok",
+    "sat-mirror3/vm@s2": "ok",
+    "sat-mirror3/vm@s3": "ok",
+    "sat-mirror3@s0": "ok",
+    "sat-mirror3@s1": "ok",
+    "sat-mirror3@s2": "ok",
+    "sat-mirror3@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 249": "ok",
+    "txg 249 features": "ok",
+    "txg 240": "ok",
+    "txg 240 features": "ok",
+    "txg 239": "ok",
+    "txg 239 features": "ok",
+    "txg 236": "ok",
+    "txg 236 features": "ok",
+    "txg 232": "ok",
+    "txg 232 features": "ok",
+    "txg 228": "ok",
+    "txg 228 features": "ok",
+    "txg 225": "ok",
+    "txg 225 features": "ok",
+    "txg 221": "ok",
+    "txg 221 features": "ok",
+    "txg 214": "ok",
+    "txg 214 features": "ok",
+    "txg 210": "ok",
+    "txg 210 features": "ok",
+    "txg 206": "ok",
+    "txg 206 features": "ok",
+    "txg 203": "ok",
+    "txg 203 features": "ok",
+    "txg 199": "ok",
+    "txg 199 features": "ok",
+    "txg 195": "ok",
+    "txg 195 features": "ok",
+    "txg 188": "ok",
+    "txg 188 features": "ok",
+    "txg 181": "ok",
+    "txg 181 features": "ok",
+    "txg 177": "ok",
+    "txg 177 features": "ok",
+    "txg 170": "ok",
+    "txg 170 features": "ok",
+    "txg 166": "ok",
+    "txg 166 features": "ok",
+    "txg 159": "ok",
+    "txg 159 features": "ok",
+    "txg 155": "ok",
+    "txg 155 features": "ok",
+    "txg 152": "ok",
+    "txg 152 features": "ok",
+    "txg 148": "ok",
+    "txg 148 features": "ok"
+   },
+   "txgs": [
+    148,
+    152,
+    155,
+    159,
+    166,
+    170,
+    177,
+    181,
+    188,
+    195,
+    199,
+    203,
+    206,
+    210,
+    214,
+    221,
+    225,
+    228,
+    232,
+    236,
+    239,
+    240,
+    249,
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3/vm/disk-16k": "ok",
+    "sat-mirror3/vm/disk-8k": "ok"
+   },
+   "detail": {
+    "sat-mirror3/vm/disk-16k": [
+     "c0040, born at txg 232"
+    ],
+    "sat-mirror3/vm/disk-8k": [
+     "c0039, born at txg 228"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "data-sat-mirror3-all-three-sides",
+  "description": "The written space of all three sides of the mirror overwritten with garbage",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "refused",
+   "refused_detail": {
+    "sat-mirror3/vm/disk-8k": "exit 3: zvolrescue: cannot read the pool at any of 32 verified TXG(s) (newest: txg 258: every copy failed its checksum)",
+    "sat-mirror3/vm/disk-16k": "exit 3: zvolrescue: cannot read the pool at any of 32 verified TXG(s) (newest: txg 258: every copy failed its checksum)"
+   },
+   "sat-mirror3/vm/disk-16k": "refused"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "refused",
+    "sat-mirror3/fs": "refused",
+    "sat-mirror3/vm": "refused"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "refused"
+   },
+   "txgs": []
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "carve": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3/vm/disk-8k": "refused",
+    "sat-mirror3/vm/disk-16k": "refused"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcome": "refused"
+  },
+  "inputs_unchanged": true,
+  "actual": "refused",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "data-sat-mirror3-one-side",
+  "description": "The written space of one side of the three-way mirror overwritten with garbage",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "data-sat-mirror3-two-sides",
+  "description": "The written space of two sides of the three-way mirror overwritten with garbage at once: two copies of every block that read and are not the block's",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "labels-sat-mirror3-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the mirror of three disks, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "refused",
+    "uberblock txg 258": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t0-mirror-2": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "labels-sat-mirror3-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the mirror of three disks, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t0-mirror-2": "refused",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "member-sat-mirror3-one-gone",
+  "description": "One side of the three-way mirror absent",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ },
+ {
+  "id": "member-sat-mirror3-two-gone",
+  "description": "Two sides of the three-way mirror absent, the two it was made of: the side attached later is what is left",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-mirror3/vm/disk-8k": "ok",
+   "sat-mirror3/vm/disk-16k": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-mirror3": "ok",
+    "sat-mirror3/fs": "ok",
+    "sat-mirror3/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    258
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-2": "ok",
+    "uberblock txg 240": "ok",
+    "uberblock txg 258": "ok",
+    "rings t0-mirror-2": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-mirror3-v1"
+ }
+]

@@ -1,0 +1,11 @@
+sat-mirror3-v1 pass       combo-sat-mirror3-two-sides-everywhere expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-mirror3-v1 pass       control-sat-mirror3              expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-mirror3-v1 pass       data-sat-mirror3-all-three-sides expected refused | partial actual refused  files refused  timeline refused  datasets refused  scan bit-exact  report bit-exact  carve refused
+sat-mirror3-v1 pass       data-sat-mirror3-one-side        expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-mirror3-v1 pass       data-sat-mirror3-two-sides       expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-mirror3-v1 pass       labels-sat-mirror3-rings-roots   expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-mirror3-v1 pass       labels-sat-mirror3-vdev-phys-hints expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-mirror3-v1 pass       member-sat-mirror3-one-gone      expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-mirror3-v1 pass       member-sat-mirror3-two-gone      expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-mirror3-v1: 240 manifest(s) written for another pool, not run here
+sat-mirror3-v1: 9 pass

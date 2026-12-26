@@ -1,0 +1,53 @@
+------------------------------------
+LABEL 0 
+------------------------------------
+    version: 5000
+    name: 'sat-mirror3'
+    state: 1
+    txg: 258
+    pool_guid: 12731895502881373394
+    errata: 0
+    min_alloc: 512
+    max_alloc: 4096
+    hostid: 2125155472
+    hostname: 'runnervmee2he'
+    top_guid: 9309640255877777542
+    guid: 9074920642834412430
+    vdev_children: 1
+    vdev_tree:
+        type: 'mirror'
+        id: 0
+        guid: 9309640255877777542
+        metaslab_array: 256
+        metaslab_shift: 24
+        ashift: 12
+        asize: 263716864
+        min_alloc: 4096
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 9074920642834412430
+            path: '/var/tmp/sat/members/mirror-0a.img'
+            DTL: 170
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 15437640036156069822
+            path: '/var/tmp/sat/members/mirror-0b.img'
+            DTL: 169
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 9091614386084863294
+            path: '/var/tmp/sat/members/mirror-0c.img'
+            DTL: 165
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+        com.klarasystems:vdev_zaps_v2
+    labels = 0 1 2 3 

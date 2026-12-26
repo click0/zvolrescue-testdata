@@ -1,0 +1,164 @@
+History for 'sat-mirror3':
+2026-12-26.06:54:32 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervmee2he 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set ashift=12 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set autotrim=0 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@async_destroy=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@empty_bpobj=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@lz4_compress=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@spacemap_histogram=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@enabled_txg=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@hole_birth=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@extensible_dataset=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@embedded_data=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@bookmarks=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@filesystem_limits=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@large_blocks=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@large_dnode=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@sha512=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@skein=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@edonr=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@userobj_accounting=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@encryption=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@project_quota=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@device_removal=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@obsolete_counts=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@zpool_checkpoint=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@spacemap_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@allocation_classes=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@resilver_defer=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@bookmark_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@redaction_bookmarks=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@redacted_datasets=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@bookmark_written=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@log_spacemap=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@livelist=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@device_rebuild=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@zstd_compress=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@draid=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@zilsaxattr=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@head_errlog=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@blake3=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@block_cloning=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@redaction_list_spill=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@raidz_expansion=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@fast_dedup=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@longname=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@large_microzap=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@dynamic_gang_header=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@block_cloning_endian=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:4] set feature@physical_rewrite=enabled [on runnervmee2he]
+2026-12-26.06:54:32 [txg:5] set sat-mirror3 (54) snapdev=1 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:6] set sat-mirror3 (54) compression=15 [on runnervmee2he]
+2026-12-26.06:54:32 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-mirror3 mirror /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0b.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 [txg:9] create sat-mirror3/vm (137)   [on runnervmee2he]
+2026-12-26.06:54:32 (7ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 zfs create sat-mirror3/vm [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 [txg:10] create sat-mirror3/vm/disk-8k (68)   [on runnervmee2he]
+2026-12-26.06:54:32 [txg:11] set sat-mirror3/vm/disk-8k (68) checksum=7 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:11] set sat-mirror3/vm/disk-8k (68) compression=15 [on runnervmee2he]
+2026-12-26.06:54:32 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-mirror3/vm/disk-8k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 [txg:12] create sat-mirror3/vm/disk-16k (76)   [on runnervmee2he]
+2026-12-26.06:54:32 [txg:13] set sat-mirror3/vm/disk-16k (76) checksum=8 [on runnervmee2he]
+2026-12-26.06:54:32 [txg:13] set sat-mirror3/vm/disk-16k (76) compression=2 [on runnervmee2he]
+2026-12-26.06:54:32 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-mirror3/vm/disk-16k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 [txg:14] create sat-mirror3/fs (145)   [on runnervmee2he]
+2026-12-26.06:54:32 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:32 zfs create sat-mirror3/fs [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:34 [txg:80] snapshot sat-mirror3@s0 (397)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:80] snapshot sat-mirror3/fs@s0 (399)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:80] snapshot sat-mirror3/vm@s0 (401)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:80] snapshot sat-mirror3/vm/disk-16k@s0 (403)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:80] snapshot sat-mirror3/vm/disk-8k@s0 (405)   [on runnervmee2he]
+2026-12-26.06:54:34 (8ms) ioctl snapshot
+    input:
+        snaps:
+            sat-mirror3@s0
+            sat-mirror3/fs@s0
+            sat-mirror3/vm@s0
+            sat-mirror3/vm/disk-16k@s0
+            sat-mirror3/vm/disk-8k@s0
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:34 zfs snapshot -r sat-mirror3@s0 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:34 [txg:131] snapshot sat-mirror3@s1 (92)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:131] snapshot sat-mirror3/fs@s1 (94)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:131] snapshot sat-mirror3/vm@s1 (96)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:131] snapshot sat-mirror3/vm/disk-16k@s1 (98)   [on runnervmee2he]
+2026-12-26.06:54:34 [txg:131] snapshot sat-mirror3/vm/disk-8k@s1 (100)   [on runnervmee2he]
+2026-12-26.06:54:34 (9ms) ioctl snapshot
+    input:
+        snaps:
+            sat-mirror3@s1
+            sat-mirror3/fs@s1
+            sat-mirror3/vm@s1
+            sat-mirror3/vm/disk-16k@s1
+            sat-mirror3/vm/disk-8k@s1
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:34 zfs snapshot -r sat-mirror3@s1 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:138] scan setup func=2 mintxg=3 maxtxg=138 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:140] vdev attach attach vdev=/var/tmp/sat/members/mirror-0c.img to vdev=/var/tmp/sat/members/mirror-0a.img [on runnervmee2he]
+2026-12-26.06:54:35 zpool attach sat-mirror3 /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0c.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 [txg:140] scan done errors=0 [on runnervmee2he]
+2026-12-26.06:54:35 [txg:188] snapshot sat-mirror3@s2 (108)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:188] snapshot sat-mirror3/fs@s2 (110)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:188] snapshot sat-mirror3/vm@s2 (112)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:188] snapshot sat-mirror3/vm/disk-16k@s2 (114)   [on runnervmee2he]
+2026-12-26.06:54:35 [txg:188] snapshot sat-mirror3/vm/disk-8k@s2 (116)   [on runnervmee2he]
+2026-12-26.06:54:35 (9ms) ioctl snapshot
+    input:
+        snaps:
+            sat-mirror3@s2
+            sat-mirror3/fs@s2
+            sat-mirror3/vm@s2
+            sat-mirror3/vm/disk-16k@s2
+            sat-mirror3/vm/disk-8k@s2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:35 zfs snapshot -r sat-mirror3@s2 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:36 [txg:239] snapshot sat-mirror3@s3 (286)   [on runnervmee2he]
+2026-12-26.06:54:36 [txg:239] snapshot sat-mirror3/fs@s3 (288)   [on runnervmee2he]
+2026-12-26.06:54:36 [txg:239] snapshot sat-mirror3/vm@s3 (290)   [on runnervmee2he]
+2026-12-26.06:54:36 [txg:239] snapshot sat-mirror3/vm/disk-16k@s3 (292)   [on runnervmee2he]
+2026-12-26.06:54:36 [txg:239] snapshot sat-mirror3/vm/disk-8k@s3 (294)   [on runnervmee2he]
+2026-12-26.06:54:36 (9ms) ioctl snapshot
+    input:
+        snaps:
+            sat-mirror3@s3
+            sat-mirror3/fs@s3
+            sat-mirror3/vm@s3
+            sat-mirror3/vm/disk-16k@s3
+            sat-mirror3/vm/disk-8k@s3
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:36 zfs snapshot -r sat-mirror3@s3 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.06:54:41 zpool export sat-mirror3 [user 0 (root) on runnervmee2he:linux]
+

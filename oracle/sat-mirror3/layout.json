@@ -1,0 +1,52 @@
+{
+ "pool": "sat-mirror3",
+ "image_tag": "sat-mirror3-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "mirror",
+   "members": [
+    "t0-mirror-0",
+    "t0-mirror-1",
+    "t0-mirror-2"
+   ],
+   "groups": [
+    {
+     "kind": "mirror",
+     "count": 3
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-mirror-0": {
+   "file": "mirror-0a.img",
+   "guid": "9074920642834412430",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 0
+  },
+  "t0-mirror-1": {
+   "file": "mirror-0b.img",
+   "guid": "15437640036156069822",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 1
+  },
+  "t0-mirror-2": {
+   "file": "mirror-0c.img",
+   "guid": "9091614386084863294",
+   "top": 0,
+   "group": 0,
+   "group_kind": "mirror",
+   "index": 2
+  }
+ }
+}

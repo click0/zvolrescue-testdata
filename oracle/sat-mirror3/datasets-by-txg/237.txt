@@ -1,0 +1,42 @@
+Dataset mos [META], ID 0, cr_txg 4, 780K, 128 objects
+Dataset sat-mirror3/fs@s0 [ZPL], ID 399, cr_txg 80, 1.03M, 53 objects
+Dataset sat-mirror3/fs@s2 [ZPL], ID 110, cr_txg 188, 1.06M, 61 objects
+Dataset sat-mirror3/fs@s1 [ZPL], ID 94, cr_txg 131, 1.05M, 57 objects
+Dataset sat-mirror3/fs [ZPL], ID 145, cr_txg 14, 1.08M, 65 objects
+Dataset sat-mirror3/vm/disk-16k@s0 [ZVOL], ID 403, cr_txg 80, 16.1M, 2 objects
+Dataset sat-mirror3/vm/disk-16k@s1 [ZVOL], ID 98, cr_txg 131, 16.1M, 2 objects
+Dataset sat-mirror3/vm/disk-16k@s2 [ZVOL], ID 114, cr_txg 188, 16.1M, 2 objects
+Dataset sat-mirror3/vm/disk-16k [ZVOL], ID 76, cr_txg 12, 16.1M, 2 objects
+Dataset sat-mirror3/vm/disk-8k@s1 [ZVOL], ID 100, cr_txg 131, 8.23M, 2 objects
+Dataset sat-mirror3/vm/disk-8k@s2 [ZVOL], ID 116, cr_txg 188, 8.23M, 2 objects
+Dataset sat-mirror3/vm/disk-8k@s0 [ZVOL], ID 405, cr_txg 80, 8.22M, 2 objects
+Dataset sat-mirror3/vm/disk-8k [ZVOL], ID 68, cr_txg 10, 8.23M, 2 objects
+Dataset sat-mirror3/vm@s2 [ZPL], ID 112, cr_txg 188, 96K, 6 objects
+Dataset sat-mirror3/vm@s1 [ZPL], ID 96, cr_txg 131, 96K, 6 objects
+Dataset sat-mirror3/vm@s0 [ZPL], ID 401, cr_txg 80, 96K, 6 objects
+Dataset sat-mirror3/vm [ZPL], ID 137, cr_txg 9, 96K, 6 objects
+Dataset sat-mirror3@s2 [ZPL], ID 108, cr_txg 188, 104K, 8 objects
+Dataset sat-mirror3@s1 [ZPL], ID 92, cr_txg 131, 104K, 8 objects
+Dataset sat-mirror3@s0 [ZPL], ID 397, cr_txg 80, 104K, 8 objects
+Dataset sat-mirror3 [ZPL], ID 54, cr_txg 1, 104K, 8 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 12 is correct
+Verified encryption feature refcount of 0 is correct
+Verified project_quota feature refcount of 12 is correct
+Verified redaction_bookmarks feature refcount of 0 is correct
+Verified redacted_datasets feature refcount of 0 is correct
+Verified bookmark_written feature refcount of 0 is correct
+Verified livelist feature refcount of 0 is correct
+Verified zstd_compress feature refcount of 0 is correct
+Verified zilsaxattr feature refcount of 0 is correct
+Verified blake3 feature refcount of 0 is correct
+Verified redaction_list_spill feature refcount of 0 is correct
+Verified longname feature refcount of 0 is correct
+Verified large_microzap feature refcount of 0 is correct
+Verified physical_rewrite feature refcount of 0 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

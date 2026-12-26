@@ -1,0 +1,50 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1024-azure x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-mirror3
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-mirror3
+ state: ONLINE
+  scan: resilvered 29.8M in 00:00:00 with 0 errors on Sat Dec 26 06:54:35 2026
+config:
+
+	NAME                                    STATE     READ WRITE CKSUM
+	sat-mirror3                             ONLINE       0     0     0
+	  mirror-0                              ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0a.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0b.img  ONLINE       0     0     0
+	    /var/tmp/sat/members/mirror-0c.img  ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                        MOUNTED  MOUNTPOINT                            USED  REFER
+sat-mirror3                 no       /var/tmp/sat/altroot/sat-mirror3     32.3M   104K
+sat-mirror3@s0              -        -                                       0B   104K
+sat-mirror3@s1              -        -                                       0B   104K
+sat-mirror3@s2              -        -                                       0B   104K
+sat-mirror3@s3              -        -                                       0B   104K
+sat-mirror3/fs              no       /var/tmp/sat/altroot/sat-mirror3/fs  1.34M  1.08M
+sat-mirror3/fs@s0           -        -                                      80K  1.03M
+sat-mirror3/fs@s1           -        -                                      80K  1.05M
+sat-mirror3/fs@s2           -        -                                      88K  1.06M
+sat-mirror3/fs@s3           -        -                                       0B  1.08M
+sat-mirror3/vm              no       /var/tmp/sat/altroot/sat-mirror3/vm  30.1M    96K
+sat-mirror3/vm@s0           -        -                                       0B    96K
+sat-mirror3/vm@s1           -        -                                       0B    96K
+sat-mirror3/vm@s2           -        -                                       0B    96K
+sat-mirror3/vm@s3           -        -                                       0B    96K
+sat-mirror3/vm/disk-16k     -        -                                    19.6M  16.1M
+sat-mirror3/vm/disk-16k@s0  -        -                                    1.14M  16.1M
+sat-mirror3/vm/disk-16k@s1  -        -                                     144K  16.1M
+sat-mirror3/vm/disk-16k@s2  -        -                                     144K  16.1M
+sat-mirror3/vm/disk-16k@s3  -        -                                       0B  16.1M
+sat-mirror3/vm/disk-8k      -        -                                    10.4M  8.23M
+sat-mirror3/vm/disk-8k@s0   -        -                                     736K  8.22M
+sat-mirror3/vm/disk-8k@s1   -        -                                     232K  8.23M
+sat-mirror3/vm/disk-8k@s2   -        -                                     232K  8.23M
+sat-mirror3/vm/disk-8k@s3   -        -                                       0B  8.23M
+members: unchanged after the export (their sums against members.sha256)
