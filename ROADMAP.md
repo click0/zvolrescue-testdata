@@ -422,28 +422,52 @@ pool alone.
   All of them in their category at the first run, the last among them:
   the vdevs are found by their labels.
 
-* *In hand.* **Four pools on the current OpenZFS**, for the shapes no
-  image had (`build-satellite.sh`: `stripe`, `mirror3`, `hole`,
-  `v28a9`), 31 manifests. `sat-stripe`, two disks with no redundancy —
-  what most pools of one disk are — and a volume of `copies=2`: with a
-  disk gone, a reader is owed that volume whole, as an import with
-  `zfs_max_missing_tvds` gives it, and the others in part.
+* *Done* (2026-12-26). **Four pools on the current OpenZFS**, for the
+  shapes no image had (`build-satellite.sh`: `stripe`, `mirror3`,
+  `hole`, `v28a9`), published as `sat-<name>-v1`, 31 manifests, all in
+  their category. `sat-stripe`, two disks with no redundancy — what most
+  pools of one disk are — and a volume of `copies=2`: with a disk gone
+  that volume is read whole, as an import with `zfs_max_missing_tvds`
+  gives it, and the others in part. The linter held the two manifests
+  that say so to the vdev's own redundancy, of which a single disk has
+  none; it reads from the oracle now which vdevs every block of a named
+  volume, and of the MOS, has a copy on (`tools/redundancy.py`).
   `sat-mirror3`, a mirror of three, the third side attached later: the
-  only vdev that can be `within` a mirror's redundancy. `sat-hole`, two
-  mirrors and the hole between them a removed log device leaves:
-  `vdev_children` counts a vdev that no label describes and nothing was
-  moved from. `sat-v28a9`, pool version 28 on 512-byte sectors, as old
-  pools are: the MOS's header in one sector, compressed by lzjb, which
-  has no header of its own to be found by.
+  only mirror that can be `within` its redundancy — and the side
+  attached later has, in the first slot of its ring, the template of TXG
+  0 its label was made with, which the matrix took for an uberblock.
+  `sat-hole`, two mirrors and the hole between them a removed log device
+  leaves: `vdev_children` counts a vdev that no label describes and
+  nothing was moved from. zvolrescue called it a missing vdev and the
+  pool unreadable, every block of which read; it asks the pool's own
+  configuration now. `sat-v28a9`, pool version 28 on 512-byte sectors,
+  as old pools are: the MOS's header in one sector, compressed by lzjb,
+  which has no header of its own to be found by — 7 of 7 at its first
+  build.
 
-* *Planned.* **Pools the oldest code still in use made.** The pools of
-  stage 3 go back to OpenZFS 2.1. An object-set header of two kilobytes
-  — every pool last written before project quotas has them, and v0.9.22
-  fixed how one is told from what follows it — is written by 0.7 and
-  older, not by a newer OpenZFS told to hold back: `sat-v28` and
-  `sat-nofeatures`, made by 2.4, have headers of four. Ubuntu 18.04
-  still installs 0.7.5 and Ubuntu 20.04 0.8.3; a VM of each, as Debian
-  12's is now.
+* *Built and judged; not yet published.* **Pools the oldest code still
+  in use made**, 20 manifests. The pools of stage 3 go back to OpenZFS
+  2.1; these are made by ZFS on Linux before it was OpenZFS 2.0, each in
+  a VM of the Ubuntu release whose kernel ships it (the `satellite-vm`
+  job of `realworld.yml`, as Debian 12's). `sat-ubuntu20`, a mirror
+  beside a raidz2 made by 0.8.3, the first release with encryption:
+  volumes of aes-256-ccm under a passphrase — 10 of 10 at its first
+  build, run 51912915775. `sat-ubuntu18`, a mirror beside a raidz1 made
+  by 0.7.5, before encryption, device removal and project quotas: every
+  dataset's header is of 2 KiB, which the build checks (36 of them, none
+  of 4) — a newer OpenZFS told to hold back does not write those,
+  `sat-v28` and `sat-nofeatures`, made by 2.4, having headers of four.
+  Every volume, file and event of it read at the first build that got as
+  far, the pool found at its headers with the rings gone; the ten cases
+  were `defect` all the same, for a size: the zdb of 0.7 rounds what a
+  dataset references another way than zdb has since 0.8, and the matrix
+  renders it now as the zdb that wrote the oracle does. 10 of 10 since,
+  run 51915975705. The builder had two things to learn from 0.7 besides:
+  `zfs version` is not yet a command there, and its zdb does not open a
+  pool that has just been exported, finding its name in the cache file
+  the export left it in. Both pools wait for the token
+  `publish-golden.yml` writes here with: it stopped being accepted on
+  2026-12-26, between two runs. Their runs' artifacts keep 14 days.
 
 * *Planned.* **A pool carried across versions**: made by the oldest of
   those, exported, imported and upgraded by the newest, and written

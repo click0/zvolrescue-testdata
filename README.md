@@ -106,6 +106,33 @@ raidz2 made by the OpenZFS 2.1.11 Debian 12 ships, with an encrypted
 volume, one of zstd, and one written with ganging forced (gang blocks
 as that code lays them out, a header of 512 bytes and up to three
 pieces) — 191 MB, 4 manifests, 4 passed.
+And four of stage 5 (2026-12-26), for the shapes of pool no image had,
+each made by `build-satellite.sh` on the runner's OpenZFS 2.4.1:
+`sat-stripe`, two disks with no redundancy between them — what a pool of
+one disk, or one grown by adding a disk, has to spare — with a volume of
+`copies=2`, every block of which has a copy on each disk: with a disk
+gone or overwritten that volume comes back whole and the volumes of one
+copy in part — 70 MB, 9 manifests, 9 passed; `sat-mirror3`, a mirror of
+three disks, the third attached later, the one mirror that can lose a
+side and still have one to spare — 83 MB, 9 manifests, 9 passed;
+`sat-hole`, two mirrors and between them the hole a removed log device
+leaves, which `vdev_children` counts and no label describes — 58 MB, 6
+manifests, 6 passed, after zvolrescue stopped calling the hole a missing
+vdev; and `sat-v28a9`, a raidz1 of pool version 28 on 512-byte sectors,
+the MOS's header in one sector and compressed by lzjb — 50 MB, 7
+manifests, 7 passed. With them, the pools published before are read at
+the two ways in that their labels do not give — the uberblock rings
+zeroed and the pool read at the headers `zvolcarve roots` finds, the
+configuration of the labels zeroed and the layout said by hand — 35
+manifests, for all of them but the two held out and `sat-expand`, which
+is refused whole; `sat-slog`, frozen, has no last state without its rings
+and is read through a layout alone
+([manifests/README.md](manifests/README.md)). And 14 manifests fill the
+cells [COVERAGE.md](COVERAGE.md) showed empty. Two more pools have their
+manifests here, 20 of them, and no release yet: `sat-ubuntu20` and
+`sat-ubuntu18`, made by the ZFS on Linux 0.8.3 and 0.7.5 in the kernels
+of Ubuntu 20.04 and 18.04, built and judged in zvolrescue's
+`realworld.yml` ([ROADMAP.md](ROADMAP.md), stage 5).
 
 **`image-v1`**, the first kernel-built golden image: one pool, `golden`, with
 mirror-2, raidz2-4 and draid1 top-level vdevs at `ashift` 12, eleven
