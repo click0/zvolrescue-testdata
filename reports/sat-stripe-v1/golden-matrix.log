@@ -1,0 +1,11 @@
+sat-stripe-v1 pass       control-sat-stripe               expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-stripe-v1 pass       data-sat-stripe-block-of-one-copy expected refused | partial actual partial  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1 pass       data-sat-stripe-one-disk-overwritten-copies2 expected bit-exact | reconstructed actual bit-exact  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1 pass       data-sat-stripe-one-disk-overwritten expected refused | partial actual partial  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1 pass       labels-sat-stripe-rings-roots    expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-stripe-v1 pass       labels-sat-stripe-vdev-phys-hints expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-stripe-v1 pass       member-sat-stripe-one-gone-copies2 expected bit-exact | reconstructed actual bit-exact  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1 pass       member-sat-stripe-one-gone       expected refused | partial actual partial  files partial  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1 pass       metadata-sat-stripe-mos-one-copy expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-stripe-v1: 260 manifest(s) written for another pool, not run here
+sat-stripe-v1: 9 pass

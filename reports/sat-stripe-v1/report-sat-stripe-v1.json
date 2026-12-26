@@ -1,0 +1,682 @@
+[
+ {
+  "id": "control-sat-stripe",
+  "description": "Nothing damaged and nothing told, on the satellite of two disks with no redundancy between them, and a volume of two copies: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "ok",
+   "sat-stripe/vm/disk-16k": "ok",
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "ok",
+    "sat-stripe/fs@s0": "ok",
+    "sat-stripe/fs@s1": "ok",
+    "sat-stripe/fs@s2": "ok",
+    "sat-stripe/fs@s3": "ok",
+    "sat-stripe/vm": "ok",
+    "sat-stripe/vm@s0": "ok",
+    "sat-stripe/vm@s1": "ok",
+    "sat-stripe/vm@s2": "ok",
+    "sat-stripe/vm@s3": "ok",
+    "sat-stripe@s0": "ok",
+    "sat-stripe@s1": "ok",
+    "sat-stripe@s2": "ok",
+    "sat-stripe@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 307": "ok",
+    "txg 307 features": "ok",
+    "txg 298": "ok",
+    "txg 298 features": "ok",
+    "txg 297": "ok",
+    "txg 297 features": "ok",
+    "txg 294": "ok",
+    "txg 294 features": "ok",
+    "txg 290": "ok",
+    "txg 290 features": "ok",
+    "txg 286": "ok",
+    "txg 286 features": "ok",
+    "txg 282": "ok",
+    "txg 282 features": "ok",
+    "txg 279": "ok",
+    "txg 279 features": "ok",
+    "txg 278": "ok",
+    "txg 278 features": "ok",
+    "txg 274": "ok",
+    "txg 274 features": "ok",
+    "txg 270": "ok",
+    "txg 270 features": "ok",
+    "txg 267": "ok",
+    "txg 267 features": "ok",
+    "txg 263": "ok",
+    "txg 263 features": "ok",
+    "txg 259": "ok",
+    "txg 259 features": "ok",
+    "txg 255": "ok",
+    "txg 255 features": "ok",
+    "txg 248": "ok",
+    "txg 248 features": "ok",
+    "txg 244": "ok",
+    "txg 244 features": "ok",
+    "txg 240": "ok",
+    "txg 240 features": "ok",
+    "txg 207": "ok",
+    "txg 207 features": "ok",
+    "txg 192": "ok",
+    "txg 192 features": "ok"
+   },
+   "txgs": [
+    192,
+    207,
+    240,
+    244,
+    248,
+    255,
+    259,
+    263,
+    267,
+    270,
+    274,
+    278,
+    279,
+    282,
+    286,
+    290,
+    294,
+    297,
+    298,
+    307,
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe/vm/disk-16k": "ok",
+    "sat-stripe/vm/disk-8k": "ok",
+    "sat-stripe/vm/disk-copies2": "ok"
+   },
+   "detail": {
+    "sat-stripe/vm/disk-16k": [
+     "c0048, born at txg 286"
+    ],
+    "sat-stripe/vm/disk-8k": [
+     "c0046, born at txg 282"
+    ],
+    "sat-stripe/vm/disk-copies2": [
+     "c0047, born at txg 290"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "data-sat-stripe-block-of-one-copy",
+  "description": "One data block of a volume of one copy overwritten with garbage on a pool with no redundancy: the block is nowhere else",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "ok",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "data-sat-stripe-one-disk-overwritten-copies2",
+  "description": "The written space of one disk overwritten with garbage, and the volume of two copies read: the copy on the other disk is the block's",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "incomplete (entries said not whole)",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "data-sat-stripe-one-disk-overwritten",
+  "description": "The written space of one disk overwritten with garbage, and the volumes of one copy read",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-stripe/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "incomplete (entries said not whole)",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "labels-sat-stripe-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the two disks with no redundancy between them, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "ok",
+   "sat-stripe/vm/disk-16k": "ok",
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "ok",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "refused",
+    "uberblock txg 316": "refused",
+    "rings t0-file-0": "refused",
+    "rings t1-file-0": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "labels-sat-stripe-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the two disks with no redundancy between them, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "ok",
+   "sat-stripe/vm/disk-16k": "ok",
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "ok",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "refused",
+    "label t1-file-0": "refused",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "member-sat-stripe-one-gone-copies2",
+  "description": "One of the two disks absent, and the volume of two copies read: each block of it has a copy on the disk that is left",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "incomplete (entries said not whole)",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "member-sat-stripe-one-gone",
+  "description": "One of the two disks absent, and the volumes of one copy read: what was on that disk is nowhere else",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "incomplete (blocks written as zeros)",
+   "sat-stripe/vm/disk-16k": "incomplete (blocks written as zeros)"
+  },
+  "files": {
+   "expected": "not defect",
+   "actual": "partial",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "incomplete (entries said not whole)",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "partial",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ },
+ {
+  "id": "metadata-sat-stripe-mos-one-copy",
+  "description": "One copy of the MOS's header overwritten with garbage on a pool with no redundancy but its copies",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-stripe/vm/disk-8k": "ok",
+   "sat-stripe/vm/disk-16k": "ok",
+   "sat-stripe/vm/disk-copies2": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-stripe": "ok",
+    "sat-stripe/fs": "ok",
+    "sat-stripe/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    316
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-file-0": "ok",
+    "label t1-file-0": "ok",
+    "uberblock txg 298": "ok",
+    "uberblock txg 316": "ok",
+    "rings t0-file-0": "ok",
+    "rings t1-file-0": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-stripe-v1"
+ }
+]

@@ -1,0 +1,10 @@
+  pool: sat-stripe
+ state: ONLINE
+config:
+
+	NAME                               STATE     READ WRITE CKSUM
+	sat-stripe                         ONLINE       0     0     0
+	  /var/tmp/sat/members/disk-0.img  ONLINE       0     0     0
+	  /var/tmp/sat/members/disk-1.img  ONLINE       0     0     0
+
+errors: No known data errors

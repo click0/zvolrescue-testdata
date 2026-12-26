@@ -1,0 +1,52 @@
+
+MOS Configuration:
+        version: 5000
+        name: 'sat-stripe'
+        state: 0
+        txg: 4
+        pool_guid: 12421592353442085359
+        errata: 0
+        min_alloc: 4096
+        max_alloc: 4096
+        hostid: 390875861
+        hostname: 'runnervmee2he'
+        com.delphix:has_per_vdev_zaps
+        vdev_children: 2
+        vdev_tree:
+            type: 'root'
+            id: 0
+            guid: 12421592353442085359
+            create_txg: 4
+            com.klarasystems:vdev_zap_root: 129
+            children[0]:
+                type: 'file'
+                id: 0
+                guid: 12787513658359827760
+                path: '/var/tmp/sat/members/disk-0.img'
+                metaslab_array: 140
+                metaslab_shift: 24
+                ashift: 12
+                asize: 263716864
+                min_alloc: 4096
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_leaf: 130
+                com.delphix:vdev_zap_top: 131
+            children[1]:
+                type: 'file'
+                id: 1
+                guid: 11481953491398664736
+                path: '/var/tmp/sat/members/disk-1.img'
+                metaslab_array: 134
+                metaslab_shift: 24
+                ashift: 12
+                asize: 263716864
+                min_alloc: 4096
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_leaf: 132
+                com.delphix:vdev_zap_top: 133
+        features_for_read:
+            com.delphix:hole_birth
+            com.delphix:embedded_data
+            com.klarasystems:vdev_zaps_v2

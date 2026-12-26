@@ -1,0 +1,55 @@
+{
+ "pool": "sat-stripe",
+ "image_tag": "sat-stripe-v1",
+ "source": "kernel",
+ "kernel": true,
+ "volumes": true,
+ "satellite": true,
+ "ashift": 12,
+ "tops": [
+  {
+   "index": 0,
+   "kind": "file",
+   "members": [
+    "t0-file-0"
+   ],
+   "groups": [
+    {
+     "kind": "file",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "kind": "file",
+   "members": [
+    "t1-file-0"
+   ],
+   "groups": [
+    {
+     "kind": "file",
+     "count": 1
+    }
+   ]
+  }
+ ],
+ "members": {
+  "t0-file-0": {
+   "file": "disk-0.img",
+   "guid": "12787513658359827760",
+   "top": 0,
+   "group": 0,
+   "group_kind": "file",
+   "index": 0
+  },
+  "t1-file-0": {
+   "file": "disk-1.img",
+   "guid": "11481953491398664736",
+   "top": 1,
+   "group": 0,
+   "group_kind": "file",
+   "index": 0
+  }
+ }
+}

@@ -1,0 +1,52 @@
+# How files.json and zpool-history-il.txt were captured
+
+builder: tests/golden/build-satellite.sh of zvolrescue (tests/golden/capture-files.py), right after the export
+host:    Linux 7.0.0-1024-azure x86_64
+openzfs: zfs-2.4.1-1ubuntu5.1 zfs-kmod-2.4.1-1ubuntu5.1 
+import:  zpool import -d members -o readonly=on -o cachefile=none -R ALTROOT -N sat-stripe
+keys:    zfs load-key -L file://oracle/keys/... for each encryption root
+mounts:  each filesystem alone, mount -t zfs -o ro,zfsutil, its snapshots under .zfs/snapshot
+
+  pool: sat-stripe
+ state: ONLINE
+config:
+
+	NAME                               STATE     READ WRITE CKSUM
+	sat-stripe                         ONLINE       0     0     0
+	  /var/tmp/sat/members/disk-0.img  ONLINE       0     0     0
+	  /var/tmp/sat/members/disk-1.img  ONLINE       0     0     0
+
+errors: No known data errors
+
+NAME                           MOUNTED  MOUNTPOINT                           USED  REFER
+sat-stripe                     no       /var/tmp/sat/altroot/sat-stripe     71.4M    96K
+sat-stripe@s0                  -        -                                      0B    96K
+sat-stripe@s1                  -        -                                      0B    96K
+sat-stripe@s2                  -        -                                      0B    96K
+sat-stripe@s3                  -        -                                      0B    96K
+sat-stripe/fs                  no       /var/tmp/sat/altroot/sat-stripe/fs  1.34M  1.09M
+sat-stripe/fs@s0               -        -                                     80K  1.03M
+sat-stripe/fs@s1               -        -                                     80K  1.05M
+sat-stripe/fs@s2               -        -                                     88K  1.07M
+sat-stripe/fs@s3               -        -                                      0B  1.09M
+sat-stripe/vm                  no       /var/tmp/sat/altroot/sat-stripe/vm  69.0M    96K
+sat-stripe/vm@s0               -        -                                      0B    96K
+sat-stripe/vm@s1               -        -                                      0B    96K
+sat-stripe/vm@s2               -        -                                      0B    96K
+sat-stripe/vm@s3               -        -                                      0B    96K
+sat-stripe/vm/disk-16k         -        -                                   19.6M  16.1M
+sat-stripe/vm/disk-16k@s0      -        -                                   1.14M  16.1M
+sat-stripe/vm/disk-16k@s1      -        -                                    144K  16.1M
+sat-stripe/vm/disk-16k@s2      -        -                                    144K  16.1M
+sat-stripe/vm/disk-16k@s3      -        -                                      0B  16.1M
+sat-stripe/vm/disk-8k          -        -                                   10.4M  8.23M
+sat-stripe/vm/disk-8k@s0       -        -                                    744K  8.23M
+sat-stripe/vm/disk-8k@s1       -        -                                    232K  8.23M
+sat-stripe/vm/disk-8k@s2       -        -                                    232K  8.23M
+sat-stripe/vm/disk-8k@s3       -        -                                      0B  8.23M
+sat-stripe/vm/disk-copies2     -        -                                   39.0M  32.2M
+sat-stripe/vm/disk-copies2@s0  -        -                                   2.25M  32.2M
+sat-stripe/vm/disk-copies2@s1  -        -                                    252K  32.2M
+sat-stripe/vm/disk-copies2@s2  -        -                                    252K  32.2M
+sat-stripe/vm/disk-copies2@s3  -        -                                      0B  32.2M
+members: unchanged after the export (their sums against members.sha256)

@@ -1,0 +1,27 @@
+== sat-stripe (sat-stripe-v1)
+Warning: volblocksize (8192) is less than the default minimum block size (16384).
+To reduce wasted space a volblocksize of 16384 is recommended.
+== initial fill
+== oracle
+== export
+split-capture: 3 MiB in 32 files, the largest mos (0 MiB)
+== vm/disk-copies2: 1024 data blocks of two copies, 0 with both on one disk
+== files and history, the pool imported read-only
+sat-stripe: 3 entries
+sat-stripe@s0: 3 entries, the same as sat-stripe
+sat-stripe@s1: 3 entries, the same as sat-stripe
+sat-stripe@s2: 3 entries, the same as sat-stripe
+sat-stripe@s3: 3 entries, the same as sat-stripe
+sat-stripe/fs: 61 entries
+sat-stripe/fs@s0: 49 entries
+sat-stripe/fs@s1: 53 entries
+sat-stripe/fs@s2: 57 entries
+sat-stripe/fs@s3: 61 entries, the same as sat-stripe/fs
+sat-stripe/vm: 1 entries
+sat-stripe/vm@s0: 1 entries, the same as sat-stripe/vm
+sat-stripe/vm@s1: 1 entries, the same as sat-stripe/vm
+sat-stripe/vm@s2: 1 entries, the same as sat-stripe/vm
+sat-stripe/vm@s3: 1 entries, the same as sat-stripe/vm
+15 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

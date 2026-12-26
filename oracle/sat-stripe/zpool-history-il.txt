@@ -1,0 +1,183 @@
+History for 'sat-stripe':
+2026-12-26.07:05:27 [txg:4] create pool version 5000; software version 1c702dd-dist; uts runnervmee2he 7.0.0-1024-azure #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 x86_64 [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set ashift=12 [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set autotrim=0 [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@async_destroy=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@empty_bpobj=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@lz4_compress=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@multi_vdev_crash_dump=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@spacemap_histogram=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@enabled_txg=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@hole_birth=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@extensible_dataset=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@embedded_data=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@bookmarks=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@filesystem_limits=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@large_blocks=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@large_dnode=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@sha512=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@skein=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@edonr=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@userobj_accounting=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@encryption=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@project_quota=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@device_removal=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@obsolete_counts=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@zpool_checkpoint=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@spacemap_v2=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@allocation_classes=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@resilver_defer=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@bookmark_v2=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@redaction_bookmarks=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@redacted_datasets=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@bookmark_written=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@log_spacemap=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@livelist=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@device_rebuild=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@zstd_compress=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@draid=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@zilsaxattr=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@head_errlog=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@blake3=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@block_cloning=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@vdev_zaps_v2=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@redaction_list_spill=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@raidz_expansion=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@fast_dedup=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@longname=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@large_microzap=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@dynamic_gang_header=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@block_cloning_endian=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:4] set feature@physical_rewrite=enabled [on runnervmee2he]
+2026-12-26.07:05:27 [txg:5] set sat-stripe (54) snapdev=1 [on runnervmee2he]
+2026-12-26.07:05:27 [txg:6] set sat-stripe (54) compression=15 [on runnervmee2he]
+2026-12-26.07:05:27 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-stripe /var/tmp/sat/members/disk-0.img /var/tmp/sat/members/disk-1.img [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 [txg:10] create sat-stripe/vm (146)   [on runnervmee2he]
+2026-12-26.07:05:28 (6ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 zfs create sat-stripe/vm [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 [txg:11] create sat-stripe/vm/disk-8k (68)   [on runnervmee2he]
+2026-12-26.07:05:28 [txg:12] set sat-stripe/vm/disk-8k (68) checksum=7 [on runnervmee2he]
+2026-12-26.07:05:28 [txg:12] set sat-stripe/vm/disk-8k (68) compression=15 [on runnervmee2he]
+2026-12-26.07:05:28 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            checksum: 7
+            compression: 15
+            volblocksize: 8192
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-stripe/vm/disk-8k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 [txg:13] create sat-stripe/vm/disk-16k (75)   [on runnervmee2he]
+2026-12-26.07:05:28 [txg:14] set sat-stripe/vm/disk-16k (75) checksum=8 [on runnervmee2he]
+2026-12-26.07:05:28 [txg:14] set sat-stripe/vm/disk-16k (75) compression=2 [on runnervmee2he]
+2026-12-26.07:05:28 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-stripe/vm/disk-16k [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 [txg:15] create sat-stripe/fs (262)   [on runnervmee2he]
+2026-12-26.07:05:28 (7ms) ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 zfs create sat-stripe/fs [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 [txg:16] create sat-stripe/vm/disk-copies2 (83)   [on runnervmee2he]
+2026-12-26.07:05:28 [txg:17] set sat-stripe/vm/disk-copies2 (83) checksum=8 [on runnervmee2he]
+2026-12-26.07:05:28 [txg:17] set sat-stripe/vm/disk-copies2 (83) compression=2 [on runnervmee2he]
+2026-12-26.07:05:28 [txg:17] set sat-stripe/vm/disk-copies2 (83) copies=2 [on runnervmee2he]
+2026-12-26.07:05:28 (13ms) ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+            copies: 2
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:28 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off -o copies=2 sat-stripe/vm/disk-copies2 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe@s0 (97)   [on runnervmee2he]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe/fs@s0 (99)   [on runnervmee2he]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe/vm@s0 (101)   [on runnervmee2he]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe/vm/disk-copies2@s0 (103)   [on runnervmee2he]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe/vm/disk-8k@s0 (105)   [on runnervmee2he]
+2026-12-26.07:05:29 [txg:99] snapshot sat-stripe/vm/disk-16k@s0 (107)   [on runnervmee2he]
+2026-12-26.07:05:29 (14ms) ioctl snapshot
+    input:
+        snaps:
+            sat-stripe@s0
+            sat-stripe/fs@s0
+            sat-stripe/vm@s0
+            sat-stripe/vm/disk-copies2@s0
+            sat-stripe/vm/disk-8k@s0
+            sat-stripe/vm/disk-16k@s0
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:29 zfs snapshot -r sat-stripe@s0 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe@s1 (398)   [on runnervmee2he]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe/fs@s1 (400)   [on runnervmee2he]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe/vm@s1 (402)   [on runnervmee2he]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe/vm/disk-copies2@s1 (404)   [on runnervmee2he]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe/vm/disk-8k@s1 (406)   [on runnervmee2he]
+2026-12-26.07:05:30 [txg:166] snapshot sat-stripe/vm/disk-16k@s1 (408)   [on runnervmee2he]
+2026-12-26.07:05:30 (14ms) ioctl snapshot
+    input:
+        snaps:
+            sat-stripe@s1
+            sat-stripe/fs@s1
+            sat-stripe/vm@s1
+            sat-stripe/vm/disk-copies2@s1
+            sat-stripe/vm/disk-8k@s1
+            sat-stripe/vm/disk-16k@s1
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:30 zfs snapshot -r sat-stripe@s1 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe@s2 (411)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe/fs@s2 (413)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe/vm@s2 (415)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe/vm/disk-copies2@s2 (417)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe/vm/disk-8k@s2 (419)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:233] snapshot sat-stripe/vm/disk-16k@s2 (421)   [on runnervmee2he]
+2026-12-26.07:05:31 (15ms) ioctl snapshot
+    input:
+        snaps:
+            sat-stripe@s2
+            sat-stripe/fs@s2
+            sat-stripe/vm@s2
+            sat-stripe/vm/disk-copies2@s2
+            sat-stripe/vm/disk-8k@s2
+            sat-stripe/vm/disk-16k@s2
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:31 zfs snapshot -r sat-stripe@s2 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe@s3 (169)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe/fs@s3 (171)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe/vm@s3 (173)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe/vm/disk-copies2@s3 (175)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe/vm/disk-8k@s3 (177)   [on runnervmee2he]
+2026-12-26.07:05:31 [txg:297] snapshot sat-stripe/vm/disk-16k@s3 (179)   [on runnervmee2he]
+2026-12-26.07:05:31 (14ms) ioctl snapshot
+    input:
+        snaps:
+            sat-stripe@s3
+            sat-stripe/fs@s3
+            sat-stripe/vm@s3
+            sat-stripe/vm/disk-copies2@s3
+            sat-stripe/vm/disk-8k@s3
+            sat-stripe/vm/disk-16k@s3
+        props:
+ [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:31 zfs snapshot -r sat-stripe@s3 [user 0 (root) on runnervmee2he:linux]
+2026-12-26.07:05:36 zpool export sat-stripe [user 0 (root) on runnervmee2he:linux]
+

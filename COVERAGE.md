@@ -15,42 +15,42 @@ is counted by its case alone, and a class that damages no member
 (the control; metadata, every case of which aims at a block) has no
 rows here. An empty cell (—) is a combination no manifest tests.
 
-240 manifests; not counted, their pool having no oracle here: control-sat-stripe, control-sat-ubuntu18, control-sat-ubuntu20, data-sat-stripe-block-of-one-copy, data-sat-stripe-one-disk-overwritten-copies2, data-sat-stripe-one-disk-overwritten, data-sat-ubuntu18-first-mirror-side, data-sat-ubuntu18-one-raidz1-member, data-sat-ubuntu18-two-raidz1-members, data-sat-ubuntu20-first-mirror-side, data-sat-ubuntu20-two-raidz2-members, labels-sat-stripe-rings-roots, labels-sat-stripe-vdev-phys-hints, labels-sat-ubuntu18-all-hints-roots, labels-sat-ubuntu18-rings-roots, labels-sat-ubuntu18-vdev-phys-hints, labels-sat-ubuntu20-all-hints-roots, labels-sat-ubuntu20-rings-roots, labels-sat-ubuntu20-vdev-phys-hints, member-sat-stripe-one-gone-copies2, member-sat-stripe-one-gone, member-sat-ubuntu18-one-of-each, member-sat-ubuntu18-two-raidz1-gone, member-sat-ubuntu20-one-of-each, metadata-sat-stripe-mos-one-copy, metadata-sat-ubuntu18-mos-one-copy, metadata-sat-ubuntu20-key-none, metadata-sat-ubuntu20-key-wrong, metadata-sat-ubuntu20-mos-one-copy.
+249 manifests; not counted, their pool having no oracle here: control-sat-ubuntu18, control-sat-ubuntu20, data-sat-ubuntu18-first-mirror-side, data-sat-ubuntu18-one-raidz1-member, data-sat-ubuntu18-two-raidz1-members, data-sat-ubuntu20-first-mirror-side, data-sat-ubuntu20-two-raidz2-members, labels-sat-ubuntu18-all-hints-roots, labels-sat-ubuntu18-rings-roots, labels-sat-ubuntu18-vdev-phys-hints, labels-sat-ubuntu20-all-hints-roots, labels-sat-ubuntu20-rings-roots, labels-sat-ubuntu20-vdev-phys-hints, member-sat-ubuntu18-one-of-each, member-sat-ubuntu18-two-raidz1-gone, member-sat-ubuntu20-one-of-each, metadata-sat-ubuntu18-mos-one-copy, metadata-sat-ubuntu20-key-none, metadata-sat-ubuntu20-key-wrong, metadata-sat-ubuntu20-mos-one-copy.
 
 ## Top-level vdevs, by class and position
 
-| Class | Position | `draid1` | `draid2` | `file (log)` | `mirror` | `mirror (dedup)` | `mirror (special)` | `raidz1` | `raidz2` | `raidz3` |
-|---|---|---|---|---|---|---|---|---|---|---|
-| labels | none | 9 | — | 1 | 33 | 3 | 3 | 22 | 22 | 2 |
-| labels | within | — | — | — | — | — | — | — | — | — |
-| labels | at | — | — | — | — | — | — | — | — | — |
-| labels | past | — | — | — | — | — | — | — | — | — |
-| labels | ? | — | 2 | — | — | — | — | — | 3 | — |
-| partition | none | — | — | — | — | — | — | 4 | 1 | — |
-| partition | within | — | — | — | — | — | — | — | — | — |
-| partition | at | — | — | — | — | — | — | — | — | — |
-| partition | past | — | — | — | — | — | — | — | — | — |
-| partition | ? | — | — | — | — | — | — | — | 3 | — |
-| data | none | — | — | — | — | — | — | — | — | — |
-| data | within | — | 2 | — | 1 | — | — | — | 8 | 2 |
-| data | at | 1 | 1 | — | 6 | — | 1 | 6 | 4 | 1 |
-| data | past | 1 | — | — | 2 | 1 | 1 | 2 | 1 | 1 |
-| data | ? | — | 2 | — | — | — | — | — | — | — |
-| member | none | — | — | — | — | — | — | — | — | — |
-| member | within | — | 2 | — | 1 | — | — | — | 2 | 2 |
-| member | at | 1 | 1 | — | 11 | — | 1 | 7 | 4 | 1 |
-| member | past | 1 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 1 |
-| member | ? | — | 10 | — | — | — | — | — | 2 | — |
-| older-self | none | — | — | — | — | — | — | — | — | — |
-| older-self | within | — | — | — | — | — | — | — | — | — |
-| older-self | at | — | — | — | — | — | — | — | — | — |
-| older-self | past | — | — | — | — | — | — | — | — | — |
-| older-self | ? | 1 | — | — | 2 | — | — | — | 1 | — |
-| combo | none | — | — | — | — | — | — | — | 2 | — |
-| combo | within | — | — | — | — | — | — | — | 12 | — |
-| combo | at | — | — | — | 2 | — | — | — | 5 | 1 |
-| combo | past | 1 | — | — | — | — | — | — | — | — |
-| combo | ? | — | — | — | — | — | — | — | 5 | — |
+| Class | Position | `draid1` | `draid2` | `file` | `file (log)` | `mirror` | `mirror (dedup)` | `mirror (special)` | `raidz1` | `raidz2` | `raidz3` |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| labels | none | 9 | — | 4 | 1 | 33 | 3 | 3 | 22 | 22 | 2 |
+| labels | within | — | — | — | — | — | — | — | — | — | — |
+| labels | at | — | — | — | — | — | — | — | — | — | — |
+| labels | past | — | — | — | — | — | — | — | — | — | — |
+| labels | ? | — | 2 | — | — | — | — | — | — | 3 | — |
+| partition | none | — | — | — | — | — | — | — | 4 | 1 | — |
+| partition | within | — | — | — | — | — | — | — | — | — | — |
+| partition | at | — | — | — | — | — | — | — | — | — | — |
+| partition | past | — | — | — | — | — | — | — | — | — | — |
+| partition | ? | — | — | — | — | — | — | — | — | 3 | — |
+| data | none | — | — | — | — | — | — | — | — | — | — |
+| data | within | — | 2 | — | — | 1 | — | — | — | 8 | 2 |
+| data | at | 1 | 1 | — | — | 6 | — | 1 | 6 | 4 | 1 |
+| data | past | 1 | — | 2 | — | 2 | 1 | 1 | 2 | 1 | 1 |
+| data | ? | — | 2 | — | — | — | — | — | — | — | — |
+| member | none | — | — | — | — | — | — | — | — | — | — |
+| member | within | — | 2 | — | — | 1 | — | — | — | 2 | 2 |
+| member | at | 1 | 1 | — | — | 11 | — | 1 | 7 | 4 | 1 |
+| member | past | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 1 | 1 | 1 |
+| member | ? | — | 10 | — | — | — | — | — | — | 2 | — |
+| older-self | none | — | — | — | — | — | — | — | — | — | — |
+| older-self | within | — | — | — | — | — | — | — | — | — | — |
+| older-self | at | — | — | — | — | — | — | — | — | — | — |
+| older-self | past | — | — | — | — | — | — | — | — | — | — |
+| older-self | ? | 1 | — | — | — | 2 | — | — | — | 1 | — |
+| combo | none | — | — | — | — | — | — | — | — | 2 | — |
+| combo | within | — | — | — | — | — | — | — | — | 12 | — |
+| combo | at | — | — | — | — | 2 | — | — | — | 5 | 1 |
+| combo | past | 1 | — | — | — | — | — | — | — | — | — |
+| combo | ? | — | — | — | — | — | — | — | — | 5 | — |
 
 ## Cases, by class
 
@@ -65,11 +65,11 @@ the pool at all).
 
 | Class | none | within | at | past | ? | outcome decided |
 |---|---|---|---|---|---|---|
-| labels | 55 | — | — | — | 5 | 2 |
+| labels | 57 | — | — | — | 5 | 2 |
 | partition | 5 | — | — | — | 3 | 5 |
-| metadata | 2 | — | — | — | 10 | 0 |
-| data | 1 | 13 | 19 | 8 | 12 | 41 |
-| member | 3 | 6 | 23 | 8 | 12 | 40 |
+| metadata | 2 | — | — | — | 11 | 0 |
+| data | 1 | 13 | 19 | 10 | 13 | 43 |
+| member | 3 | 6 | 23 | 10 | 12 | 42 |
 | older-self | — | — | — | — | 4 | 0 |
 | combo | 2 | 8 | 8 | 1 | 8 | 9 |
-| control | 24 | — | — | — | — | 0 |
+| control | 25 | — | — | — | — | 0 |
