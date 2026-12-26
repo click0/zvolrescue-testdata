@@ -1,0 +1,38 @@
+Dataset mos [META], ID 0, cr_txg 4, 1.44M, 172 objects
+Dataset sat-ubuntu20/enc/disk@s0 [ZVOL], ID 194, cr_txg 118, 17.3M, 2 objects
+Dataset sat-ubuntu20/enc/disk@s1 [ZVOL], ID 93, cr_txg 198, 17.3M, 2 objects
+Dataset sat-ubuntu20/enc/disk [ZVOL], ID 174, cr_txg 17, 17.3M, 2 objects
+Dataset sat-ubuntu20/enc/disk-lz4@s1 [ZVOL], ID 95, cr_txg 198, 10.6M, 2 objects
+Dataset sat-ubuntu20/enc/disk-lz4@s0 [ZVOL], ID 196, cr_txg 118, 10.6M, 2 objects
+Dataset sat-ubuntu20/enc/disk-lz4 [ZVOL], ID 80, cr_txg 19, 10.5M, 2 objects
+Dataset sat-ubuntu20/enc@s0 [ZPL], ID 192, cr_txg 118, 224K, 6 objects
+Dataset sat-ubuntu20/enc@s1 [ZPL], ID 91, cr_txg 198, 224K, 6 objects
+Dataset sat-ubuntu20/enc [ZPL], ID 167, cr_txg 15, 224K, 6 objects
+Dataset sat-ubuntu20/vm/disk-8k@s0 [ZVOL], ID 200, cr_txg 118, 11.2M, 2 objects
+Dataset sat-ubuntu20/vm/disk-8k@s1 [ZVOL], ID 99, cr_txg 198, 10.9M, 2 objects
+Dataset sat-ubuntu20/vm/disk-8k [ZVOL], ID 68, cr_txg 10, 10.9M, 2 objects
+Dataset sat-ubuntu20/vm/disk-gzip@s1 [ZVOL], ID 101, cr_txg 198, 11.2M, 2 objects
+Dataset sat-ubuntu20/vm/disk-gzip@s0 [ZVOL], ID 202, cr_txg 118, 11.2M, 2 objects
+Dataset sat-ubuntu20/vm/disk-gzip [ZVOL], ID 181, cr_txg 21, 11.0M, 2 objects
+Dataset sat-ubuntu20/vm/disk-16k@s0 [ZVOL], ID 204, cr_txg 118, 17.2M, 2 objects
+Dataset sat-ubuntu20/vm/disk-16k@s1 [ZVOL], ID 103, cr_txg 198, 17.2M, 2 objects
+Dataset sat-ubuntu20/vm/disk-16k [ZVOL], ID 74, cr_txg 12, 17.2M, 2 objects
+Dataset sat-ubuntu20/vm@s0 [ZPL], ID 198, cr_txg 118, 118K, 6 objects
+Dataset sat-ubuntu20/vm@s1 [ZPL], ID 97, cr_txg 198, 118K, 6 objects
+Dataset sat-ubuntu20/vm [ZPL], ID 154, cr_txg 8, 118K, 6 objects
+Dataset sat-ubuntu20/fs@s0 [ZPL], ID 206, cr_txg 118, 1.14M, 53 objects
+Dataset sat-ubuntu20/fs@s1 [ZPL], ID 105, cr_txg 198, 1.16M, 57 objects
+Dataset sat-ubuntu20/fs [ZPL], ID 161, cr_txg 14, 1.18M, 60 objects
+Dataset sat-ubuntu20@s0 [ZPL], ID 190, cr_txg 118, 128K, 9 objects
+Dataset sat-ubuntu20@s1 [ZPL], ID 89, cr_txg 198, 128K, 9 objects
+Dataset sat-ubuntu20 [ZPL], ID 54, cr_txg 1, 128K, 9 objects
+Verified large_blocks feature refcount of 0 is correct
+Verified large_dnode feature refcount of 0 is correct
+Verified sha512 feature refcount of 0 is correct
+Verified skein feature refcount of 0 is correct
+Verified edonr feature refcount of 0 is correct
+Verified userobj_accounting feature refcount of 12 is correct
+Verified encryption feature refcount of 9 is correct
+Verified project_quota feature refcount of 12 is correct
+Verified device_removal feature refcount of 0 is correct
+Verified indirect_refcount feature refcount of 0 is correct

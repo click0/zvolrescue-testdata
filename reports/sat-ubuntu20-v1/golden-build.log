@@ -1,0 +1,36 @@
+Warning: Permanently added '[127.0.0.1]:2222' (ED25519) to the list of known hosts.
+== sat-ubuntu20 (sat-ubuntu20-v1)
+== initial fill
+== oracle
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+== export
+split-capture: 6 MiB in 47 files, the largest head (0 MiB)
+== files and history, the pool imported read-only
+sat-ubuntu20: 4 entries
+sat-ubuntu20@s0: 4 entries, the same as sat-ubuntu20
+sat-ubuntu20@s1: 4 entries, the same as sat-ubuntu20
+sat-ubuntu20@s2: 4 entries, the same as sat-ubuntu20
+sat-ubuntu20@s3: 4 entries, the same as sat-ubuntu20
+sat-ubuntu20/enc: 1 entries
+sat-ubuntu20/enc@s0: 1 entries, the same as sat-ubuntu20/enc
+sat-ubuntu20/enc@s1: 1 entries, the same as sat-ubuntu20/enc
+sat-ubuntu20/enc@s2: 1 entries, the same as sat-ubuntu20/enc
+sat-ubuntu20/enc@s3: 1 entries, the same as sat-ubuntu20/enc
+sat-ubuntu20/fs: 61 entries
+sat-ubuntu20/fs@s0: 49 entries
+sat-ubuntu20/fs@s1: 53 entries
+sat-ubuntu20/fs@s2: 57 entries
+sat-ubuntu20/fs@s3: 61 entries, the same as sat-ubuntu20/fs
+sat-ubuntu20/vm: 1 entries
+sat-ubuntu20/vm@s0: 1 entries, the same as sat-ubuntu20/vm
+sat-ubuntu20/vm@s1: 1 entries, the same as sat-ubuntu20/vm
+sat-ubuntu20/vm@s2: 1 entries, the same as sat-ubuntu20/vm
+sat-ubuntu20/vm@s3: 1 entries, the same as sat-ubuntu20/vm
+20 filesystems and snapshots, 204 files
+== release files
+== done: /var/tmp/sat/release, /var/tmp/sat/oracle, /var/tmp/sat/IMAGE.md

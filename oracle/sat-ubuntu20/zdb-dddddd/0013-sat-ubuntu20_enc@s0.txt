@@ -1,0 +1,130 @@
+Dataset sat-ubuntu20/enc@s0 [ZPL], ID 192, cr_txg 118, 224K, 6 objects, rootbp DVA[0]=<1:413b000:3000> DVA[1]=<0:1063000:1000> [L0 DMU objset] fletcher4 uncompressed authenticated LE contiguous unique double size=1000L/1000P birth=15L/15P fill=6 cksum=1dd04eeb00:53844a5b6f09:7a9363d6f39fa4:7cdd4e261c93070b
+
+    Deadlist: 0 (0/0 comp)
+
+    mintxg 0 -> obj 157: object 157, 0 blkptrs, 0
+
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         0    6   128K    16K   116K     512    32K    9.38  DMU dnode (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 1
+		(object encrypted)
+Indirect blocks:
+               0 L5      1:8a000:3000 0:2e000:1000 20000L/1000P F=6 B=15/15 cksum=38114e01fe88a49:4ef4072259f398a7:253c033720a1400:eee0247d35665601
+               0  L4     1:c096000:3000 0:3032000:1000 20000L/1000P F=6 B=15/15 cksum=386eacf8ba373d8:55b5fcd44ce50ff5:3de115d7336076f5:29414648494ec79e
+               0   L3    1:87000:3000 0:2d000:1000 20000L/1000P F=6 B=15/15 cksum=3975ef7edb9c8f1:6c9d8bc645238f03:b0b59d9b891c89e9:b88a4ca5d57c7605
+               0    L2   1:810b000:3000 0:2059000:1000 20000L/1000P F=6 B=15/15 cksum=38f34ed96393cf0:61d8ecbb70920f7f:5aaa6f599922b34c:16447e43e08645cc
+               0     L1  1:8108000:3000 0:2058000:1000 20000L/1000P F=6 B=15/15 cksum=3c8e6becfe8683b:99765900959dabdc:79dc3a960251bc25:1dd57bb6bc47e581
+               0      L0 1:4120000:9000 0:1003000:4000 4000L/4000P F=1 B=15/15 cksum=fda312f6456738:128218de38dc11b6:c8ae90554a97c532:8ee63f171eea7374
+            4000      L0 1:4129000:9000 0:1007000:4000 4000L/4000P F=5 B=15/15 cksum=1ca939c88a49a43c:75d8431a1d3c87e9:d1fd208d681d2499:d392e56cfcf525b4
+
+		segment [0000000000000200, 0000000000000400) size   512
+		segment [0000000000004000, 0000000000004a00) size 2.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -1    1   128K    512    10K     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:4135000:3000 0:1061000:1000 200L/200P F=1 B=15/15 cksum=2d3a28ea5bf89:5d486fc433648c:eeac6c6bbd0cf2b6:ddfaed903bb651db
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -2    1   128K    512    10K     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:4138000:3000 0:1062000:1000 200L/200P F=1 B=15/15 cksum=291cbf261aff5:556b8affe3982d:79da359df2ae7703:b4f1fd2eb05da898
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        -3    1   128K    512    10K     512    512  100.00  ZFS user/group/project used (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:c099000:3000 0:3033000:1000 200L/200P F=1 B=15/15 cksum=2b23b577c2fa6:57dfe77b2ee5ff:31bbad669e31b4f0:c328e65a51fe12af
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+         1    1   128K    512    10K     512    512  100.00  ZFS master node (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+	microzap: 512 bytes, 7 entries
+
+		SA_ATTRS = 32 
+		DELETE_QUEUE = 33 
+		utf8only = 0 
+		ROOT = 34 
+		normalization = 0 
+		casesensitivity = 0 
+		VERSION = 5 
+Indirect blocks:
+               0 L0 1:411d000:3000 0:105f000:1000 200L/200P F=1 B=15/15 cksum=5fc15087df08:c949045bbea62:9bb1aaa005f9211e:40588e409f1375
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        32    1   128K    512    10K     512    512  100.00  SA master node (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:8102000:3000 0:2056000:1000 200L/200P F=1 B=15/15 cksum=2f2fa8f96c748:626a1fbb77eb76:66c455beaeb9a793:d2ed5f95462f36e
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        33    1   128K    512    10K     512    512  100.00  ZFS delete queue (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:8105000:3000 0:2057000:1000 200L/200P F=1 B=15/15 cksum=2b25d05b0392b:587f4cdc4f2870:57edbd04309f8d1d:5cf07c3d6b16f709
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        34    1   128K    512    10K     512    512  100.00  ZFS directory (K=inherit) (Z=inherit)
+                                               176   bonus  System attributes
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+		(bonus encrypted)
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:411a000:3000 0:105e000:1000 200L/200P F=1 B=15/15 cksum=2de3c8709774f:5e51ecdd98066d:e343d4eefb2669f5:fdb69edd691bd1c3
+
+		segment [0000000000000000, 0000000000000200) size   512
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        35    1   128K  1.50K    10K     512  1.50K  100.00  SA attr registration (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 0
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:84000:3000 0:2c000:1000 600L/600P F=1 B=15/15 cksum=4ec5191a3ef2c5:1e31cf3525cef914:53edb92835a02624:c3c38b4a0fe984be
+
+		segment [0000000000000000, 0000000000000600) size 1.50K
+
+    Object  lvl   iblk   dblk  dsize  dnsize  lsize   %full  type
+        36    1   128K    16K  19.5K     512    32K  100.00  SA attr layouts (K=inherit) (Z=inherit)
+	dnode flags: USED_BYTES USERUSED_ACCOUNTED USEROBJUSED_ACCOUNTED 
+	dnode maxblkid: 1
+		(object encrypted)
+Indirect blocks:
+               0 L0 1:80fc000:3000 0:2054000:1000 4000L/1000P F=1 B=15/15 cksum=55c1ba7093435db:65d4373ae6f95f54:d3e31b0b328d74b0:6d8810f43a45c659
+            4000 L0 1:80ff000:3000 0:2055000:1000 4000L/1000P F=1 B=15/15 cksum=545017969c56501:4c02d45a1d414cee:e03a61d659f38bba:d78c1ae63778fc74
+
+		segment [0000000000000000, 0000000000008000) size   32K
+
+    Dnode slots:
+	Total used:             6
+	Max used:              36
+	Percent empty:  83.333333
+

@@ -1,0 +1,223 @@
+History for 'sat-ubuntu20':
+2026-12-26.07:04:44 [txg:4] create pool version 5000; software version unknown; uts sat 5.4.0-216-generic #236-Ubuntu SMP Fri Apr 11 19:53:21 UTC 2025 x86_64 [on sat]
+2026-12-26.07:04:44 [txg:4] set ashift=12 [on sat]
+2026-12-26.07:04:44 [txg:4] set autotrim=0 [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@async_destroy=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@empty_bpobj=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@lz4_compress=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@multi_vdev_crash_dump=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@spacemap_histogram=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@enabled_txg=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@hole_birth=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@extensible_dataset=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@embedded_data=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@bookmarks=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@filesystem_limits=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@large_blocks=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@large_dnode=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@sha512=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@skein=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@edonr=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@userobj_accounting=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@encryption=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@project_quota=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@device_removal=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@obsolete_counts=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@zpool_checkpoint=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@spacemap_v2=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@allocation_classes=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@resilver_defer=enabled [on sat]
+2026-12-26.07:04:44 [txg:4] set feature@bookmark_v2=enabled [on sat]
+2026-12-26.07:04:44 [txg:5] set sat-ubuntu20 (54) snapdev=1 [on sat]
+2026-12-26.07:04:44 [txg:6] set sat-ubuntu20 (54) compression=15 [on sat]
+2026-12-26.07:04:44 zpool create -f -o ashift=12 -o autotrim=off -O compression=lz4 -O snapdev=visible sat-ubuntu20 mirror /var/tmp/sat/members/mirror-0a.img /var/tmp/sat/members/mirror-0b.img raidz2 /var/tmp/sat/members/raidz2-0.img /var/tmp/sat/members/raidz2-1.img /var/tmp/sat/members/raidz2-2.img /var/tmp/sat/members/raidz2-3.img [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:8] create sat-ubuntu20/vm (154)  [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create sat-ubuntu20/vm [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:10] create sat-ubuntu20/vm/disk-8k (68)  [on sat]
+2026-12-26.07:04:44 [txg:11] set sat-ubuntu20/vm/disk-8k (68) checksum=7 [on sat]
+2026-12-26.07:04:44 [txg:11] set sat-ubuntu20/vm/disk-8k (68) compression=15 [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 8192
+            checksum: 7
+            compression: 15
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-ubuntu20/vm/disk-8k [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:12] create sat-ubuntu20/vm/disk-16k (74)  [on sat]
+2026-12-26.07:04:44 [txg:13] set sat-ubuntu20/vm/disk-16k (74) checksum=8 [on sat]
+2026-12-26.07:04:44 [txg:13] set sat-ubuntu20/vm/disk-16k (74) compression=2 [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-ubuntu20/vm/disk-16k [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:14] create sat-ubuntu20/fs (161)  [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create sat-ubuntu20/fs [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:15] create sat-ubuntu20/enc (167)  [on sat]
+2026-12-26.07:04:44 [txg:16] set sat-ubuntu20/enc (167) keylocation=file:///var/tmp/sat/oracle/keys/passphrase.txt [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 2
+        props:
+            encryption: 5
+            keyformat: 3
+            keylocation: 'file:///var/tmp/sat/oracle/keys/passphrase.txt'
+            pbkdf2salt: 2537595935125777397
+            pbkdf2iters: 350000
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create -o encryption=aes-256-ccm -o keyformat=passphrase -o keylocation=file:///var/tmp/sat/oracle/keys/passphrase.txt sat-ubuntu20/enc [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:17] create sat-ubuntu20/enc/disk (174)  [on sat]
+2026-12-26.07:04:44 [txg:18] set sat-ubuntu20/enc/disk (174) checksum=8 [on sat]
+2026-12-26.07:04:44 [txg:18] set sat-ubuntu20/enc/disk (174) compression=2 [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 16384
+            checksum: 8
+            compression: 2
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create -s -V 24M -b 16K -o checksum=sha256 -o compression=off sat-ubuntu20/enc/disk [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:19] create sat-ubuntu20/enc/disk-lz4 (80)  [on sat]
+2026-12-26.07:04:44 [txg:20] set sat-ubuntu20/enc/disk-lz4 (80) checksum=7 [on sat]
+2026-12-26.07:04:44 [txg:20] set sat-ubuntu20/enc/disk-lz4 (80) compression=15 [on sat]
+2026-12-26.07:04:44 ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 8192
+            checksum: 7
+            compression: 15
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=lz4 sat-ubuntu20/enc/disk-lz4 [user 0 (root) on sat:linux]
+2026-12-26.07:04:44 [txg:21] create sat-ubuntu20/vm/disk-gzip (181)  [on sat]
+2026-12-26.07:04:45 [txg:22] set sat-ubuntu20/vm/disk-gzip (181) checksum=7 [on sat]
+2026-12-26.07:04:45 [txg:22] set sat-ubuntu20/vm/disk-gzip (181) compression=10 [on sat]
+2026-12-26.07:04:45 ioctl create
+    input:
+        type: 3
+        props:
+            volsize: 25165824
+            volblocksize: 8192
+            checksum: 7
+            compression: 10
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:45 zfs create -s -V 24M -b 8K -o checksum=fletcher4 -o compression=gzip sat-ubuntu20/vm/disk-gzip [user 0 (root) on sat:linux]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20@s0 (190)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/enc@s0 (192)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/enc/disk@s0 (194)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/enc/disk-lz4@s0 (196)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/vm@s0 (198)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/vm/disk-8k@s0 (200)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/vm/disk-gzip@s0 (202)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/vm/disk-16k@s0 (204)  [on sat]
+2026-12-26.07:04:49 [txg:118] snapshot sat-ubuntu20/fs@s0 (206)  [on sat]
+2026-12-26.07:04:49 ioctl snapshot
+    input:
+        snaps:
+            sat-ubuntu20@s0
+            sat-ubuntu20/enc@s0
+            sat-ubuntu20/enc/disk@s0
+            sat-ubuntu20/enc/disk-lz4@s0
+            sat-ubuntu20/vm@s0
+            sat-ubuntu20/vm/disk-8k@s0
+            sat-ubuntu20/vm/disk-gzip@s0
+            sat-ubuntu20/vm/disk-16k@s0
+            sat-ubuntu20/fs@s0
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:49 zfs snapshot -r sat-ubuntu20@s0 [user 0 (root) on sat:linux]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20@s1 (89)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/enc@s1 (91)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/enc/disk@s1 (93)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/enc/disk-lz4@s1 (95)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/vm@s1 (97)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/vm/disk-8k@s1 (99)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/vm/disk-gzip@s1 (101)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/vm/disk-16k@s1 (103)  [on sat]
+2026-12-26.07:04:52 [txg:198] snapshot sat-ubuntu20/fs@s1 (105)  [on sat]
+2026-12-26.07:04:52 ioctl snapshot
+    input:
+        snaps:
+            sat-ubuntu20@s1
+            sat-ubuntu20/enc@s1
+            sat-ubuntu20/enc/disk@s1
+            sat-ubuntu20/enc/disk-lz4@s1
+            sat-ubuntu20/vm@s1
+            sat-ubuntu20/vm/disk-8k@s1
+            sat-ubuntu20/vm/disk-gzip@s1
+            sat-ubuntu20/vm/disk-16k@s1
+            sat-ubuntu20/fs@s1
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:52 zfs snapshot -r sat-ubuntu20@s1 [user 0 (root) on sat:linux]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20@s2 (218)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/enc@s2 (220)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/enc/disk@s2 (222)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/enc/disk-lz4@s2 (224)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/vm@s2 (226)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/vm/disk-8k@s2 (228)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/vm/disk-gzip@s2 (230)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/vm/disk-16k@s2 (232)  [on sat]
+2026-12-26.07:04:54 [txg:275] snapshot sat-ubuntu20/fs@s2 (234)  [on sat]
+2026-12-26.07:04:54 ioctl snapshot
+    input:
+        snaps:
+            sat-ubuntu20@s2
+            sat-ubuntu20/enc@s2
+            sat-ubuntu20/enc/disk@s2
+            sat-ubuntu20/enc/disk-lz4@s2
+            sat-ubuntu20/vm@s2
+            sat-ubuntu20/vm/disk-8k@s2
+            sat-ubuntu20/vm/disk-gzip@s2
+            sat-ubuntu20/vm/disk-16k@s2
+            sat-ubuntu20/fs@s2
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:54 zfs snapshot -r sat-ubuntu20@s2 [user 0 (root) on sat:linux]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20@s3 (122)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/enc@s3 (124)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/enc/disk@s3 (126)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/enc/disk-lz4@s3 (256)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/vm@s3 (258)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/vm/disk-8k@s3 (260)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/vm/disk-gzip@s3 (262)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/vm/disk-16k@s3 (264)  [on sat]
+2026-12-26.07:04:56 [txg:358] snapshot sat-ubuntu20/fs@s3 (266)  [on sat]
+2026-12-26.07:04:56 ioctl snapshot
+    input:
+        snaps:
+            sat-ubuntu20@s3
+            sat-ubuntu20/enc@s3
+            sat-ubuntu20/enc/disk@s3
+            sat-ubuntu20/enc/disk-lz4@s3
+            sat-ubuntu20/vm@s3
+            sat-ubuntu20/vm/disk-8k@s3
+            sat-ubuntu20/vm/disk-gzip@s3
+            sat-ubuntu20/vm/disk-16k@s3
+            sat-ubuntu20/fs@s3
+        props:
+ [user 0 (root) on sat:linux]
+2026-12-26.07:04:56 zfs snapshot -r sat-ubuntu20@s3 [user 0 (root) on sat:linux]
+2026-12-26.07:05:03 zpool export sat-ubuntu20 [user 0 (root) on sat:linux]
+

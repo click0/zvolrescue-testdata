@@ -1,0 +1,42 @@
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+------------------------------------
+LABEL 0
+------------------------------------
+    version: 5000
+    name: 'sat-ubuntu20'
+    state: 1
+    txg: 379
+    pool_guid: 9437020329754490163
+    errata: 0
+    hostid: 1857824837
+    hostname: 'sat'
+    top_guid: 18087169076205382301
+    guid: 2971488162668218786
+    vdev_children: 2
+    vdev_tree:
+        type: 'mirror'
+        id: 0
+        guid: 18087169076205382301
+        metaslab_array: 146
+        metaslab_shift: 24
+        ashift: 12
+        asize: 263716864
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 2971488162668218786
+            path: '/var/tmp/sat/members/mirror-0a.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 9812824960402572728
+            path: '/var/tmp/sat/members/mirror-0b.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+    labels = 0 1 2 3 

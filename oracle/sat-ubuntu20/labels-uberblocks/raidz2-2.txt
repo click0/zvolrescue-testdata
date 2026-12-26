@@ -1,0 +1,406 @@
+WARNING: ignoring tunable zfs_arc_max (using 1027569664 instead)
+------------------------------------
+LABEL 0
+------------------------------------
+    version: 5000
+    name: 'sat-ubuntu20'
+    state: 1
+    txg: 379
+    pool_guid: 9437020329754490163
+    errata: 0
+    hostid: 1857824837
+    hostname: 'sat'
+    top_guid: 16535861207980553040
+    guid: 16006917899980732034
+    vdev_children: 2
+    vdev_tree:
+        type: 'raidz'
+        id: 1
+        guid: 16535861207980553040
+        nparity: 2
+        metaslab_array: 137
+        metaslab_shift: 26
+        ashift: 12
+        asize: 1054867456
+        is_log: 0
+        create_txg: 4
+        children[0]:
+            type: 'file'
+            id: 0
+            guid: 9540533794172362020
+            path: '/var/tmp/sat/members/raidz2-0.img'
+            create_txg: 4
+        children[1]:
+            type: 'file'
+            id: 1
+            guid: 15719472246908036494
+            path: '/var/tmp/sat/members/raidz2-1.img'
+            create_txg: 4
+        children[2]:
+            type: 'file'
+            id: 2
+            guid: 16006917899980732034
+            path: '/var/tmp/sat/members/raidz2-2.img'
+            create_txg: 4
+        children[3]:
+            type: 'file'
+            id: 3
+            guid: 14117476712956155364
+            path: '/var/tmp/sat/members/raidz2-3.img'
+            create_txg: 4
+    features_for_read:
+        com.delphix:hole_birth
+        com.delphix:embedded_data
+    labels = 0 1 2 3 
+    Uberblock[0]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 320
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[1]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 257
+	guid_sum = 1548299948771193234
+	timestamp = 1798268693 UTC = Sat Dec 26 07:04:53 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[2]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 226
+	guid_sum = 1548299948771193234
+	timestamp = 1798268693 UTC = Sat Dec 26 07:04:53 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[3]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 355
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[4]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 324
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[5]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 261
+	guid_sum = 1548299948771193234
+	timestamp = 1798268693 UTC = Sat Dec 26 07:04:53 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[6]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 358
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[7]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 359
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[8]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 328
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[9]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 297
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[10]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 170
+	guid_sum = 1548299948771193234
+	timestamp = 1798268691 UTC = Sat Dec 26 07:04:51 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[11]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 267
+	guid_sum = 1548299948771193234
+	timestamp = 1798268694 UTC = Sat Dec 26 07:04:54 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[12]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 332
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[13]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 333
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[14]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 238
+	guid_sum = 1548299948771193234
+	timestamp = 1798268693 UTC = Sat Dec 26 07:04:53 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[15]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 111
+	guid_sum = 1548299948771193234
+	timestamp = 1798268689 UTC = Sat Dec 26 07:04:49 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[16]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 272
+	guid_sum = 1548299948771193234
+	timestamp = 1798268694 UTC = Sat Dec 26 07:04:54 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[17]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 305
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[18]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 370
+	guid_sum = 1548299948771193234
+	timestamp = 1798268703 UTC = Sat Dec 26 07:05:03 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[19]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 275
+	guid_sum = 1548299948771193234
+	timestamp = 1798268694 UTC = Sat Dec 26 07:04:54 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[20]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 276
+	guid_sum = 1548299948771193234
+	timestamp = 1798268694 UTC = Sat Dec 26 07:04:54 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[21]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 341
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[22]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 246
+	guid_sum = 1548299948771193234
+	timestamp = 1798268693 UTC = Sat Dec 26 07:04:53 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[23]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 151
+	guid_sum = 1548299948771193234
+	timestamp = 1798268691 UTC = Sat Dec 26 07:04:51 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[24]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 24
+	guid_sum = 1548299948771193234
+	timestamp = 1798268685 UTC = Sat Dec 26 07:04:45 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[25]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 345
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[26]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 346
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[27]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 379
+	guid_sum = 1548299948771193234
+	timestamp = 1798268703 UTC = Sat Dec 26 07:05:03 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[28]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 92
+	guid_sum = 1548299948771193234
+	timestamp = 1798268689 UTC = Sat Dec 26 07:04:49 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[29]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 317
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[30]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 286
+	guid_sum = 1548299948771193234
+	timestamp = 1798268695 UTC = Sat Dec 26 07:04:55 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 
+    Uberblock[31]
+	magic = 0000000000bab10c
+	version = 5000
+	txg = 351
+	guid_sum = 1548299948771193234
+	timestamp = 1798268696 UTC = Sat Dec 26 07:04:56 2026
+	mmp_magic = 00000000a11cea11
+	mmp_delay = 0
+	mmp_valid = 0
+	checkpoint_txg = 0
+        labels = 0 1 2 3 

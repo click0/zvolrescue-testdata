@@ -1,0 +1,85 @@
+
+MOS Configuration:
+        version: 5000
+        name: 'sat-ubuntu20'
+        state: 0
+        txg: 4
+        pool_guid: 9437020329754490163
+        errata: 0
+        hostid: 1857824837
+        hostname: 'sat'
+        com.delphix:has_per_vdev_zaps
+        vdev_children: 2
+        vdev_tree:
+            type: 'root'
+            id: 0
+            guid: 9437020329754490163
+            create_txg: 4
+            children[0]:
+                type: 'mirror'
+                id: 0
+                guid: 18087169076205382301
+                metaslab_array: 146
+                metaslab_shift: 24
+                ashift: 12
+                asize: 263716864
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_top: 129
+                children[0]:
+                    type: 'file'
+                    id: 0
+                    guid: 2971488162668218786
+                    path: '/var/tmp/sat/members/mirror-0a.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 130
+                children[1]:
+                    type: 'file'
+                    id: 1
+                    guid: 9812824960402572728
+                    path: '/var/tmp/sat/members/mirror-0b.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 131
+            children[1]:
+                type: 'raidz'
+                id: 1
+                guid: 16535861207980553040
+                nparity: 2
+                metaslab_array: 137
+                metaslab_shift: 26
+                ashift: 12
+                asize: 1054867456
+                is_log: 0
+                create_txg: 4
+                com.delphix:vdev_zap_top: 132
+                children[0]:
+                    type: 'file'
+                    id: 0
+                    guid: 9540533794172362020
+                    path: '/var/tmp/sat/members/raidz2-0.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 133
+                children[1]:
+                    type: 'file'
+                    id: 1
+                    guid: 15719472246908036494
+                    path: '/var/tmp/sat/members/raidz2-1.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 134
+                children[2]:
+                    type: 'file'
+                    id: 2
+                    guid: 16006917899980732034
+                    path: '/var/tmp/sat/members/raidz2-2.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 135
+                children[3]:
+                    type: 'file'
+                    id: 3
+                    guid: 14117476712956155364
+                    path: '/var/tmp/sat/members/raidz2-3.img'
+                    create_txg: 4
+                    com.delphix:vdev_zap_leaf: 136
+        features_for_read:
+            com.delphix:hole_birth
+            com.delphix:embedded_data

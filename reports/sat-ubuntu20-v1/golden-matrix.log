@@ -1,0 +1,12 @@
+sat-ubuntu20-v1 pass       control-sat-ubuntu20             expected bit-exact      actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-ubuntu20-v1 pass       data-sat-ubuntu20-first-mirror-side expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu20-v1 pass       data-sat-ubuntu20-two-raidz2-members expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu20-v1 pass       labels-sat-ubuntu20-all-hints-roots expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu20-v1 pass       labels-sat-ubuntu20-rings-roots  expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu20-v1 pass       labels-sat-ubuntu20-vdev-phys-hints expected bit-exact | reconstructed actual bit-exact  files bit-exact  timeline bit-exact  datasets bit-exact  scan refused  report bit-exact
+sat-ubuntu20-v1 pass       member-sat-ubuntu20-one-of-each  expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu20-v1 pass       metadata-sat-ubuntu20-key-none   expected refused | partial actual refused  files refused  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-ubuntu20-v1 pass       metadata-sat-ubuntu20-key-wrong  expected refused | partial actual refused  files refused  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact  carve bit-exact
+sat-ubuntu20-v1 pass       metadata-sat-ubuntu20-mos-one-copy expected bit-exact | reconstructed actual reconstructed  files reconstructed  timeline bit-exact  datasets bit-exact  scan bit-exact  report bit-exact
+sat-ubuntu20-v1: 259 manifest(s) written for another pool, not run here
+sat-ubuntu20-v1: 10 pass

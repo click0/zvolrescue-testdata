@@ -1,0 +1,926 @@
+[
+ {
+  "id": "control-sat-ubuntu20",
+  "description": "Nothing damaged and nothing told, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8: every volume, every file of every filesystem and snapshot, the history",
+  "expected": "bit-exact",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/enc@s0": "ok",
+    "sat-ubuntu20/enc@s1": "ok",
+    "sat-ubuntu20/enc@s2": "ok",
+    "sat-ubuntu20/enc@s3": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/fs@s0": "ok",
+    "sat-ubuntu20/fs@s1": "ok",
+    "sat-ubuntu20/fs@s2": "ok",
+    "sat-ubuntu20/fs@s3": "ok",
+    "sat-ubuntu20/vm": "ok",
+    "sat-ubuntu20/vm@s0": "ok",
+    "sat-ubuntu20/vm@s1": "ok",
+    "sat-ubuntu20/vm@s2": "ok",
+    "sat-ubuntu20/vm@s3": "ok",
+    "sat-ubuntu20@s0": "ok",
+    "sat-ubuntu20@s1": "ok",
+    "sat-ubuntu20@s2": "ok",
+    "sat-ubuntu20@s3": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok",
+    "txg 370": "ok",
+    "txg 370 features": "ok",
+    "txg 359": "ok",
+    "txg 359 features": "ok",
+    "txg 358": "ok",
+    "txg 358 features": "ok",
+    "txg 355": "ok",
+    "txg 355 features": "ok",
+    "txg 351": "ok",
+    "txg 351 features": "ok",
+    "txg 346": "ok",
+    "txg 346 features": "ok",
+    "txg 345": "ok",
+    "txg 345 features": "ok",
+    "txg 341": "ok",
+    "txg 341 features": "ok",
+    "txg 333": "ok",
+    "txg 333 features": "ok",
+    "txg 332": "ok",
+    "txg 332 features": "ok",
+    "txg 328": "ok",
+    "txg 328 features": "ok",
+    "txg 324": "ok",
+    "txg 324 features": "ok",
+    "txg 320": "ok",
+    "txg 320 features": "ok",
+    "txg 317": "ok",
+    "txg 317 features": "ok",
+    "txg 305": "ok",
+    "txg 305 features": "ok",
+    "txg 297": "ok",
+    "txg 297 features": "ok",
+    "txg 286": "ok",
+    "txg 286 features": "ok",
+    "txg 276": "ok",
+    "txg 276 features": "ok",
+    "txg 275": "ok",
+    "txg 275 features": "ok",
+    "txg 272": "ok",
+    "txg 272 features": "ok",
+    "txg 267": "ok",
+    "txg 267 features": "ok",
+    "txg 261": "ok",
+    "txg 261 features": "ok",
+    "txg 257": "ok",
+    "txg 257 features": "ok"
+   },
+   "txgs": [
+    257,
+    261,
+    267,
+    272,
+    275,
+    276,
+    286,
+    297,
+    305,
+    317,
+    320,
+    324,
+    328,
+    332,
+    333,
+    341,
+    345,
+    346,
+    351,
+    355,
+    358,
+    359,
+    370,
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok",
+    "verify tampered": "ok"
+   }
+  },
+  "carve": {
+   "expected": "every volume",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20/vm/disk-16k": "ok",
+    "sat-ubuntu20/vm/disk-8k": "ok",
+    "sat-ubuntu20/vm/disk-gzip": "ok"
+   },
+   "detail": {
+    "sat-ubuntu20/vm/disk-16k": [
+     "c0015, born at txg 345"
+    ],
+    "sat-ubuntu20/vm/disk-8k": [
+     "c0025, born at txg 341"
+    ],
+    "sat-ubuntu20/vm/disk-gzip": [
+     "c0032, born at txg 351"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "data-sat-ubuntu20-first-mirror-side",
+  "description": "The written space of the mirror's first member overwritten with garbage, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "data-sat-ubuntu20-two-raidz2-members",
+  "description": "The written space of two raidz2 members overwritten with garbage at once, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8: two columns of every block there, those of its encrypted volumes among them",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu20-all-hints-roots",
+  "description": "Every label of every member zeroed whole on the mirror beside a raidz2 that Ubuntu 20.04 made with ZFS on Linux 0.8 \u2014 configuration and rings \u2014 the layout given by hand and the pool read at the object-set headers zvolcarve roots finds",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout",
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t1-raidz2-0": "refused",
+    "label t1-raidz2-1": "refused",
+    "label t1-raidz2-2": "refused",
+    "label t1-raidz2-3": "refused",
+    "uberblock txg 359": "refused",
+    "uberblock txg 379": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t1-raidz2-0": "refused",
+    "rings t1-raidz2-1": "refused",
+    "rings t1-raidz2-2": "refused",
+    "rings t1-raidz2-3": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu20-rings-roots",
+  "description": "The uberblock rings of every member zeroed on the mirror beside a raidz2 that Ubuntu 20.04 made with ZFS on Linux 0.8, and the pool read at the object-set headers zvolcarve roots finds in raw space",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "object-set headers from zvolcarve roots"
+  ],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "refused",
+    "uberblock txg 379": "refused",
+    "rings t0-mirror-0": "refused",
+    "rings t0-mirror-1": "refused",
+    "rings t1-raidz2-0": "refused",
+    "rings t1-raidz2-1": "refused",
+    "rings t1-raidz2-2": "refused",
+    "rings t1-raidz2-3": "refused",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "labels-sat-ubuntu20-vdev-phys-hints",
+  "description": "The configuration of every label of every member zeroed on the mirror beside a raidz2 that Ubuntu 20.04 made with ZFS on Linux 0.8, and the layout given by hand as an operator who knew the pool would give it",
+  "expected": "bit-exact | reconstructed",
+  "notes": [
+   "hints from the oracle's layout"
+  ],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "refused",
+    "label t0-mirror-1": "refused",
+    "label t1-raidz2-0": "refused",
+    "label t1-raidz2-1": "refused",
+    "label t1-raidz2-2": "refused",
+    "label t1-raidz2-3": "refused",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "bit-exact",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "member-sat-ubuntu20-one-of-each",
+  "description": "One half of the mirror and one member of the raidz2 absent, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "metadata-sat-ubuntu20-key-none",
+  "description": "Nothing damaged, and the volumes ZFS on Linux 0.8 encrypted asked for with no key at all",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/enc/disk": "refused",
+   "refused_detail": {
+    "sat-ubuntu20/enc/disk": "exit 1: zvolrescue: sat-ubuntu20/enc/disk is encrypted (aes-256-ccm, keyformat passphrase, keylocation file:///var/tmp/sat/oracle/keys/passphrase.txt); supply --key raw:FILE | hex:HEX | passphrase:FILE | prom",
+    "sat-ubuntu20/enc/disk-lz4": "exit 1: zvolrescue: sat-ubuntu20/enc/disk-lz4 is encrypted (aes-256-ccm, keyformat passphrase, keylocation file:///var/tmp/sat/oracle/keys/passphrase.txt); supply --key raw:FILE | hex:HEX | passphrase:FILE | "
+   },
+   "sat-ubuntu20/enc/disk-lz4": "refused"
+  },
+  "files": {
+   "expected": "refused | partial",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "refused",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "carve": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20/vm/disk-16k": "ok",
+    "sat-ubuntu20/vm/disk-8k": "ok",
+    "sat-ubuntu20/vm/disk-gzip": "ok"
+   },
+   "detail": {
+    "sat-ubuntu20/vm/disk-16k": [
+     "c0015, born at txg 345"
+    ],
+    "sat-ubuntu20/vm/disk-8k": [
+     "c0025, born at txg 341"
+    ],
+    "sat-ubuntu20/vm/disk-gzip": [
+     "c0032, born at txg 351"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "refused",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "metadata-sat-ubuntu20-key-wrong",
+  "description": "Nothing damaged, and the volumes ZFS on Linux 0.8 encrypted asked for with a passphrase that is not theirs",
+  "expected": "refused | partial",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/enc/disk": "refused",
+   "refused_detail": {
+    "sat-ubuntu20/enc/disk": "exit 1: zvolrescue: sat-ubuntu20/enc/disk: MAC does not verify: wrong key or damaged data",
+    "sat-ubuntu20/enc/disk-lz4": "exit 1: zvolrescue: sat-ubuntu20/enc/disk-lz4: MAC does not verify: wrong key or damaged data"
+   },
+   "sat-ubuntu20/enc/disk-lz4": "refused"
+  },
+  "files": {
+   "expected": "refused | partial",
+   "actual": "refused",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "refused",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "carve": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20/vm/disk-16k": "ok",
+    "sat-ubuntu20/vm/disk-8k": "ok",
+    "sat-ubuntu20/vm/disk-gzip": "ok"
+   },
+   "detail": {
+    "sat-ubuntu20/vm/disk-16k": [
+     "c0015, born at txg 345"
+    ],
+    "sat-ubuntu20/vm/disk-8k": [
+     "c0025, born at txg 341"
+    ],
+    "sat-ubuntu20/vm/disk-gzip": [
+     "c0032, born at txg 351"
+    ]
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "refused",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ },
+ {
+  "id": "metadata-sat-ubuntu20-mos-one-copy",
+  "description": "One copy of the MOS's header overwritten with garbage, on a pool made on Ubuntu 20.04 by ZFS on Linux 0.8",
+  "expected": "bit-exact | reconstructed",
+  "notes": [],
+  "outcomes": {
+   "sat-ubuntu20/vm/disk-8k": "ok",
+   "sat-ubuntu20/vm/disk-16k": "ok",
+   "sat-ubuntu20/enc/disk": "ok",
+   "sat-ubuntu20/enc/disk-lz4": "ok",
+   "sat-ubuntu20/vm/disk-gzip": "ok"
+  },
+  "files": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "reconstructed",
+   "verdict": "pass",
+   "outcomes": {
+    "sat-ubuntu20": "ok",
+    "sat-ubuntu20/enc": "ok",
+    "sat-ubuntu20/fs": "ok",
+    "sat-ubuntu20/vm": "ok"
+   }
+  },
+  "datasets": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "newest": "ok",
+    "newest features": "ok"
+   },
+   "txgs": [
+    379
+   ]
+  },
+  "report": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "report": "ok",
+    "verify": "ok"
+   }
+  },
+  "scan": {
+   "expected": "not defect",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcomes": {
+    "label t0-mirror-0": "ok",
+    "label t0-mirror-1": "ok",
+    "label t1-raidz2-0": "ok",
+    "label t1-raidz2-1": "ok",
+    "label t1-raidz2-2": "ok",
+    "label t1-raidz2-3": "ok",
+    "uberblock txg 359": "ok",
+    "uberblock txg 379": "ok",
+    "rings t0-mirror-0": "ok",
+    "rings t0-mirror-1": "ok",
+    "rings t1-raidz2-0": "ok",
+    "rings t1-raidz2-1": "ok",
+    "rings t1-raidz2-2": "ok",
+    "rings t1-raidz2-3": "ok",
+    "pool": "ok"
+   }
+  },
+  "timeline": {
+   "expected": "bit-exact | reconstructed",
+   "actual": "bit-exact",
+   "verdict": "pass",
+   "outcome": "ok"
+  },
+  "inputs_unchanged": true,
+  "actual": "reconstructed",
+  "verdict": "pass",
+  "image": "sat-ubuntu20-v1"
+ }
+]
